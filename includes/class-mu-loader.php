@@ -181,7 +181,7 @@ final class Mu_Loader {
 		if ( ! is_file( $path ) ) {
 			return false;
 		}
-		// The owner saves the copy (from the settings page or `loader install > file`): line endings
+		// The owner saves the loader from the settings page or `loader install > file`; line endings
 		// and trailing blank lines come from the editor or shell, they do not make another loader.
 		$saved = (string) file_get_contents( $path ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local file.
 		return self::normalize( $saved ) === self::normalize( $source );

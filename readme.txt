@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.0.20
+Stable tag: 1.0.21
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -138,6 +138,9 @@ If you want the uploads folder to match the backup exactly (for example to remov
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.0.21 =
+* Fixed: a code comment no longer trips the WordPress.org review check on the must-use loader.
 
 = 1.0.20 =
 * Fix: the loader saved with 'wp zinn-backups loader install > file' is now recognised as installed (the empty file the shell creates first is no longer taken for someone else's file, and a trailing newline or Windows line endings no longer make the copy look out of date).
