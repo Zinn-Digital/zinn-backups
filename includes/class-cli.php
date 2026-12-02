@@ -457,7 +457,9 @@ final class Cli {
 					$result = Mu_Loader::sync();
 					if ( 'install' === $args[0] && true !== $result && '' === Mu_Loader::blocked_reason() ) {
 						// The plugin never writes the loader: print it for the site owner to save.
-						\WP_CLI::line( Mu_Loader::source() );
+						// WP_CLI::line() adds a newline and the source already ends in one, so
+						// printed as-is a saved copy ended in a blank line and never counted as current.
+						\WP_CLI::line( rtrim( Mu_Loader::source(), "\n" ) );
 						\WP_CLI::warning( $result );
 						return;
 					}

@@ -151,7 +151,7 @@ final class Mu_Loader {
 			}
 		}
 		$path = self::path();
-		if ( is_file( $path ) && ! self::is_ours( (string) file_get_contents( $path ) ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local file.
+		if ( is_file( $path ) && ! self::is_empty_target( $path ) && ! self::is_ours( (string) file_get_contents( $path ) ) ) { // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local file.
 			return __( 'Another file named zinn-backups-loader.php is already in the must-use plugins folder; it was left alone.', 'zinn-backups' );
 		}
 		return '';
@@ -178,7 +178,34 @@ final class Mu_Loader {
 			return false;
 		}
 		$path = self::path();
-		return is_file( $path ) && (string) file_get_contents( $path ) === $source; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local file.
+		if ( ! is_file( $path ) ) {
+			return false;
+		}
+		// The owner saves the copy (from the settings page or `loader install > file`): line endings
+		// and trailing blank lines come from the editor or shell, they do not make another loader.
+		$saved = (string) file_get_contents( $path ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local file.
+		return self::normalize( $saved ) === self::normalize( $source );
+	}
+
+	/**
+	 * Whether the file is empty: what `wp zinn-backups loader install > file` leaves while WP-CLI
+	 * runs (the shell creates the file first), so it is the owner's copy in progress, not a foreign file.
+	 *
+	 * @param string $path File path.
+	 * @return bool
+	 */
+	private static function is_empty_target( string $path ): bool {
+		return '' === trim( (string) file_get_contents( $path ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- a local file.
+	}
+
+	/**
+	 * A loader's text without Windows line endings or trailing whitespace.
+	 *
+	 * @param string $text Loader text.
+	 * @return string
+	 */
+	private static function normalize( string $text ): string {
+		return rtrim( str_replace( "\r\n", "\n", $text ) );
 	}
 
 	/**
@@ -211,6 +238,10 @@ final class Mu_Loader {
 	 * @return bool Whether no loader of ours remains.
 	 */
 	public static function remove(): bool {
+		if ( is_file( self::path() ) && self::is_empty_target( self::path() ) ) {
+			wp_delete_file( self::path() );
+			return ! is_file( self::path() );
+		}
 		if ( ! self::installed() ) {
 			return true;
 		}
