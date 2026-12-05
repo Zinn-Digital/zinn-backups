@@ -1,0 +1,1300 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: zinn-backups\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=3; plural=(((((((0 == 0)) && ((((n == 0)) == 0))) && (((n % 1000000) == 0))) && ((0 == 0))) || ((((0 >= 0 && 0 <= 5)) == 0))) ? 1 : (((n == 1)) && ((0 == 0))) ? 0 : 2);\n"
+"X-Domain: zinn-backups\n"
+"X-Generator: scripts/wp-i18n-translate.py\n"
+
+#. Plugin Name of the plugin
+#: zinn-backups.php
+#: includes/class-admin.php:50
+msgid "Zinn® Backups"
+msgstr "Zinn® Backups"
+
+#. Plugin URI of the plugin
+#: zinn-backups.php
+msgid "https://zinndigital.com/wordpress-plugins/zinn-backups"
+msgstr "https://zinndigital.com/wordpress-plugins/zinn-backups"
+
+#. Description of the plugin
+#: zinn-backups.php
+msgid "Backs up your WordPress files and database to your own storage — Dropbox, Google Drive, Cloudflare R2, Amazon S3 or any S3-compatible bucket — restores them in one go, and imports backups made by other backup and migration plugins."
+msgstr "Cria cópias de segurança dos seus ficheiros e base de dados do WordPress para o seu próprio armazenamento — Dropbox, Google Drive, Cloudflare R2, Amazon S3 ou qualquer contentor compatível com S3 —, restaura-os de uma só vez e importa cópias de segurança criadas por outros plugins de cópia de segurança e migração."
+
+#. Author of the plugin
+#: zinn-backups.php
+msgid "Neil Lock — CEO, Zinn Digital® Ltd"
+msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
+
+#. Author URI of the plugin
+#: zinn-backups.php
+msgid "https://zinndigital.com"
+msgstr "https://zinndigital.com"
+
+#: includes/class-admin.php:69
+#: includes/class-admin.php:174
+msgid "Backups"
+msgstr "Cópias de segurança"
+
+#: includes/class-admin.php:73
+msgid "Get Pro: schedules, several storages, encryption"
+msgstr "Obtenha a versão Pro: agendamentos, múltiplos armazenamentos, encriptação"
+
+#: includes/class-admin.php:110
+msgid "Working…"
+msgstr "A processar…"
+
+#: includes/class-admin.php:111
+#: includes/class-admin.php:389
+msgid "Finished"
+msgstr "Terminado"
+
+#: includes/class-admin.php:112
+#: includes/class-admin.php:390
+msgid "Failed"
+msgstr "Falhou"
+
+#: includes/class-admin.php:113
+#: includes/class-admin.php:391
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: includes/class-admin.php:114
+#: includes/class-admin.php:271
+#: includes/class-admin.php:319
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/class-admin.php:115
+#: includes/class-admin.php:313
+#: includes/class-admin.php:319
+#: includes/class-restore-job.php:139
+msgid "Restore"
+msgstr "Restaurar"
+
+#: includes/class-admin.php:116
+msgid "Delete"
+msgstr "Eliminar"
+
+#: includes/class-admin.php:117
+msgid "Delete this backup from your storage? This cannot be undone."
+msgstr "Eliminar esta cópia de segurança do seu armazenamento? Esta ação não pode ser anulada."
+
+#: includes/class-admin.php:118
+msgid "No backups yet. Press “Back up now” to make the first one."
+msgstr "Ainda não existem cópias de segurança. Prima “Criar cópia de segurança agora” para criar a primeira."
+
+#: includes/class-admin.php:119
+msgid "Reading your storage…"
+msgstr "A ler o seu armazenamento…"
+
+#: includes/class-admin.php:120
+msgctxt "a complete backup, as opposed to an incremental one"
+msgid "Full backup"
+msgstr "Cópia de segurança completa"
+
+#: includes/class-admin.php:121
+msgctxt "a backup holding only what changed since an earlier one"
+msgid "Incremental backup"
+msgstr "Cópia de segurança incremental"
+
+#: includes/class-admin.php:122
+msgid "Encrypted"
+msgstr "Encriptado"
+
+#: includes/class-admin.php:123
+msgid "From another site"
+msgstr "De outro site"
+
+#: includes/class-admin.php:124
+msgid "Database"
+msgstr "Base de dados"
+
+#: includes/class-admin.php:125
+msgid "Files"
+msgstr "Ficheiros"
+
+#. translators: 1: file name, 2: percentage uploaded.
+#: includes/class-admin.php:127
+#, php-format
+msgid "Uploading %1$s: %2$s%%"
+msgstr "A carregar %1$s: %2$s%%"
+
+#: includes/class-admin.php:128
+msgid "Sign in to Dropbox in the window that opened, then paste the code Dropbox shows you:"
+msgstr "Inicie sessão no Dropbox na janela que se abriu e, em seguida, cole o código que o Dropbox lhe apresentar:"
+
+#: includes/class-admin.php:129
+msgid "Saved."
+msgstr "Guardado."
+
+#: includes/class-admin.php:130
+msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
+msgstr "Remover este destino do plugin? As cópias de segurança armazenadas nele não são eliminadas."
+
+#: includes/class-admin.php:131
+msgid "Reload the page to see the restored site."
+msgstr "Recarregue a página para ver o site restaurado."
+
+#: includes/class-admin.php:175
+msgid "Storage"
+msgstr "Armazenamento"
+
+#: includes/class-admin.php:176
+msgid "Import & migrate"
+msgstr "Importar e migrar"
+
+#: includes/class-admin.php:177
+msgid "Settings"
+msgstr "Definições"
+
+#: includes/class-admin.php:203
+msgid "Sections"
+msgstr "Secções"
+
+#: includes/class-admin.php:251
+msgid "Google Drive is connected."
+msgstr "O Google Drive está ligado."
+
+#: includes/class-admin.php:255
+msgid "Google Drive could not be connected."
+msgstr "Não foi possível ligar o Google Drive."
+
+#: includes/class-admin.php:270
+msgid "Details"
+msgstr "Detalhes"
+
+#: includes/class-admin.php:283
+#: includes/class-admin.php:302
+msgid "Back up now"
+msgstr "Criar cópia de segurança agora"
+
+#. translators: %s: link to the Storage tab.
+#: includes/class-admin.php:288
+#, php-format
+msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
+msgstr "As cópias de segurança vão para o seu próprio armazenamento, e não para este servidor. <a href=\"%s\">Ligue o seu armazenamento</a> primeiro."
+
+#: includes/class-admin.php:296
+msgid "What to back up"
+msgstr "O que incluir na cópia de segurança"
+
+#: includes/class-admin.php:297
+#: includes/class-admin.php:313
+#: includes/class-admin.php:500
+msgid "Files and database"
+msgstr "Ficheiros e base de dados"
+
+#: includes/class-admin.php:298
+#: includes/class-admin.php:313
+#: includes/class-admin.php:500
+msgid "Database only"
+msgstr "Apenas base de dados"
+
+#: includes/class-admin.php:299
+#: includes/class-admin.php:313
+#: includes/class-admin.php:500
+msgid "Files only"
+msgstr "Apenas ficheiros"
+
+#: includes/class-admin.php:301
+msgid "Note (optional)"
+msgstr "Nota (opcional)"
+
+#: includes/class-admin.php:304
+msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
+msgstr "Cada parte é carregada para o seu armazenamento e removida deste servidor antes de a seguinte ser criada, pelo que a cópia de segurança nunca ocupa espaço no seu alojamento."
+
+#: includes/class-admin.php:307
+msgid "Your backups"
+msgstr "As suas cópias de segurança"
+
+#: includes/class-admin.php:307
+msgid "Refresh"
+msgstr "Atualizar"
+
+#: includes/class-admin.php:311
+msgid "Restore this backup"
+msgstr "Restaurar esta cópia de segurança"
+
+#: includes/class-admin.php:314
+msgid "Passphrase"
+msgstr "Frase-passe"
+
+#: includes/class-admin.php:316
+msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
+msgstr "Compreendo que isto substitui os ficheiros e a base de dados deste site pelos da cópia de segurança. Os ficheiros na pasta uploads que não estejam na cópia de segurança são ELIMINADOS (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS está definido); outros ficheiros que não estejam na cópia de segurança são mantidos."
+
+#: includes/class-admin.php:317
+msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
+msgstr "Compreendo que isto substitui os ficheiros e a base de dados deste site pelos da cópia de segurança. Os ficheiros que não constam da cópia de segurança são mantidos."
+
+#: includes/class-admin.php:324
+msgid "Recent activity"
+msgstr "Atividade recente"
+
+#: includes/class-admin.php:330
+#: includes/class-backup-job.php:104
+msgid "Backup"
+msgstr "Cópia de segurança"
+
+#: includes/class-admin.php:330
+msgid "Restore / import"
+msgstr "Restaurar / importar"
+
+#. translators: %s: number of files.
+#: includes/class-admin.php:357
+#, php-format
+msgid "%s file left out"
+msgid_plural "%s files left out"
+msgstr[0] "%s ficheiro excluído"
+msgstr[1] "%s ficheiros ignorados"
+msgstr[2] "%s ficheiros ignorados"
+
+#: includes/class-admin.php:361
+msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
+msgstr "Estes ficheiros não puderam ser lidos, pelo que não estão nesta cópia de segurança. Geralmente, as suas permissões impedem o WordPress de os ler, ou foram eliminados enquanto a cópia de segurança era executada. Peça ao seu alojamento (ou utilize o seu gestor de ficheiros) para os tornar legíveis pelo servidor web e, em seguida, crie novamente a cópia de segurança."
+
+#. translators: %s: number of further files not listed.
+#: includes/class-admin.php:373
+#, php-format
+msgid "And %s more file."
+msgid_plural "And %s more files."
+msgstr[0] "E mais %s ficheiro."
+msgstr[1] "E mais %s ficheiros."
+msgstr[2] "E mais %s ficheiros."
+
+#: includes/class-admin.php:392
+msgid "Running"
+msgstr "Em execução"
+
+#: includes/class-admin.php:404
+msgid "Your storage"
+msgid_plural "Your storage destinations"
+msgstr[0] "O seu armazenamento"
+msgstr[1] "Os seus destinos de armazenamento"
+msgstr[2] "Os seus destinos de armazenamento"
+
+#: includes/class-admin.php:406
+msgid "No storage yet. Choose where your backups go below."
+msgstr "Ainda sem armazenamento. Escolha abaixo para onde vão as suas cópias de segurança."
+
+#: includes/class-admin.php:416
+msgid "Ready"
+msgstr "Pronto"
+
+#: includes/class-admin.php:416
+msgid "Not connected"
+msgstr "Não ligado"
+
+#: includes/class-admin.php:417
+msgid "Connect"
+msgstr "Ligar"
+
+#: includes/class-admin.php:418
+msgid "Test"
+msgstr "Testar"
+
+#: includes/class-admin.php:419
+msgid "Edit"
+msgstr "Editar"
+
+#: includes/class-admin.php:420
+msgid "Remove"
+msgstr "Remover"
+
+#: includes/class-admin.php:426
+msgid "Add storage"
+msgstr "Adicionar armazenamento"
+
+#: includes/class-admin.php:430
+msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
+msgstr "As cópias de segurança vão para um único destino de armazenamento. Para utilizar um destino diferente, edite ou remova o destino acima."
+
+#: includes/class-admin.php:441
+msgid "Kind of storage"
+msgstr "Tipo de armazenamento"
+
+#: includes/class-admin.php:446
+msgid "Name (for you)"
+msgstr "Nome (para si)"
+
+#: includes/class-admin.php:448
+msgid "Provider"
+msgstr "Fornecedor"
+
+#: includes/class-admin.php:453
+msgid "Cloudflare account id"
+msgstr "ID da conta Cloudflare"
+
+#: includes/class-admin.php:454
+msgid "Endpoint address"
+msgstr "Endereço do endpoint"
+
+#: includes/class-admin.php:455
+msgid "Region"
+msgstr "Região"
+
+#: includes/class-admin.php:456
+msgid "Bucket"
+msgstr "Bucket"
+
+#: includes/class-admin.php:457
+msgid "Access key id"
+msgstr "ID da chave de acesso"
+
+#: includes/class-admin.php:458
+msgid "Secret access key"
+msgstr "Chave de acesso secreta"
+
+#: includes/class-admin.php:458
+msgid "Leave empty to keep the saved key"
+msgstr "Deixe em branco para manter a chave guardada"
+
+#: includes/class-admin.php:459
+msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
+msgstr "Para o Cloudflare R2: no painel do Cloudflare abra o R2, crie um bucket, depois «Gerir tokens de API do R2» → crie um token com Leitura e Escrita de Objetos para esse bucket e copie o ID da chave de acesso e o segredo para aqui."
+
+#: includes/class-admin.php:462
+msgid "Dropbox app key"
+msgstr "Chave da aplicação Dropbox"
+
+#: includes/class-admin.php:463
+msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
+msgstr "Crie uma aplicação em dropbox.com/developers/apps (Scoped access, App folder) com as permissões files.content.read, files.content.write e files.metadata.read e copie a respetiva App key para aqui. Guarde e, em seguida, prima Ligar."
+
+#: includes/class-admin.php:465
+msgid "OAuth client id"
+msgstr "ID de cliente OAuth"
+
+#: includes/class-admin.php:466
+msgid "OAuth client secret"
+msgstr "Segredo do cliente OAuth"
+
+#: includes/class-admin.php:466
+msgid "Leave empty to keep the saved secret"
+msgstr "Deixe em branco para manter o segredo guardado"
+
+#: includes/class-admin.php:467
+msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
+msgstr "Na Google Cloud Console, ative a Google Drive API e, em seguida, crie um cliente OAuth do tipo “Aplicação Web” com este endereço como um URI de redirecionamento autorizado:"
+
+#: includes/class-admin.php:467
+msgid "Save, then press Connect. The plugin only sees the files it creates."
+msgstr "Guarde e, em seguida, prima Ligar. O plugin apenas vê os ficheiros que cria."
+
+#: includes/class-admin.php:469
+msgid "Folder inside the storage (optional)"
+msgstr "Pasta dentro do armazenamento (opcional)"
+
+#: includes/class-admin.php:470
+msgid "Save storage"
+msgstr "Poupe armazenamento"
+
+#: includes/class-admin.php:480
+msgid "Import a backup from another plugin or host"
+msgstr "Importar uma cópia de segurança de outro plugin ou alojamento"
+
+#: includes/class-admin.php:481
+msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
+msgstr "Importe um site a partir de uma cópia de segurança criada por UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate ou qualquer arquivo zip/tar de um site WordPress com o respetivo dump .sql. O conteúdo é colocado em wp-content e a base de dados substitui a deste site; os endereços são alterados automaticamente para os deste site."
+
+#: includes/class-admin.php:483
+msgid "Upload from your computer"
+msgstr "Carregar a partir do seu computador"
+
+#: includes/class-admin.php:483
+msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
+msgstr "Escolha todos os ficheiros da cópia de segurança de uma só vez (o UpdraftPlus cria vários). Os ficheiros grandes são enviados em pequenos pedaços, pelo que o limite de carregamento do seu alojamento não se aplica."
+
+#: includes/class-admin.php:484
+msgid "Or from links (Google Drive, Dropbox or any download address)"
+msgstr "Ou a partir de ligações (Google Drive, Dropbox ou qualquer endereço de transferência)"
+
+#: includes/class-admin.php:484
+msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
+msgstr "Um link por linha. Para o Google Drive e o Dropbox, partilhe o ficheiro com “qualquer pessoa com o link” e cole esse link; desative a partilha novamente depois."
+
+#: includes/class-admin.php:486
+msgid "Or a file already on this server"
+msgstr "Ou um ficheiro já existente neste servidor"
+
+#. translators: %s: folder path.
+#: includes/class-admin.php:494
+#, php-format
+msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
+msgstr "Envie os ficheiros comprimidos por FTP ou pelo gestor de ficheiros do seu alojamento para %s e recarregue esta página."
+
+#: includes/class-admin.php:499
+msgid "Or a deploy code from another site"
+msgstr "Ou um código de implementação de outro site"
+
+#: includes/class-admin.php:499
+msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
+msgstr "Se outro site lhe forneceu um código de implementação do Zinn® Backups, cole-o aqui para copiar essa cópia de segurança para este site sem partilhar as respetivas chaves de armazenamento. O código funciona durante algumas horas; trate-o como uma palavra-passe."
+
+#: includes/class-admin.php:499
+msgid "Passphrase (only if that backup is encrypted)"
+msgstr "Frase-passe (apenas se essa cópia de segurança estiver encriptada)"
+
+#: includes/class-admin.php:500
+#: includes/class-admin.php:502
+msgid "Import"
+msgstr "Importar"
+
+#: includes/class-admin.php:501
+msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
+msgstr "Compreendo que a importação substitui o conteúdo e a base de dados deste site. Após a mesma, inicie sessão com uma conta do site importado."
+
+#: includes/class-admin.php:504
+msgid "Moving to Zinn® hosting?"
+msgstr "A mudar para o alojamento da Zinn®?"
+
+#: includes/class-admin.php:504
+msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
+msgstr "A Zinn Digital® pode migrar o seu site do seu alojamento antigo por si. Se o seu alojamento antigo não lhe der acesso a FTP, SSH ou painel de controlo, instale o Zinn® Migrate no site antigo; este cria um arquivo que pode importar aqui ou entregar à Zinn®."
+
+#: includes/class-admin.php:514
+msgid "What goes into a backup"
+msgstr "O que é incluído numa cópia de segurança"
+
+#: includes/class-admin.php:515
+msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
+msgstr "Incluir os próprios ficheiros do WordPress (wp-admin, wp-includes). Geralmente não é necessário: o WordPress pode sempre ser reinstalado."
+
+#: includes/class-admin.php:516
+msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
+msgstr "Exclua também estas pastas ou ficheiros (um por linha, relativamente à pasta do WordPress)"
+
+#: includes/class-admin.php:517
+msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
+msgstr "Sempre excluído: caches, espaço temporário de atualizações e as próprias pastas de arquivo de outros plugins de cópia de segurança:"
+
+#: includes/class-admin.php:518
+msgid "Size of each part (MB)"
+msgstr "Tamanho de cada parte (MB)"
+
+#: includes/class-admin.php:519
+#: includes/class-plugin.php:116
+msgid "Keep backups running when the plugin is switched off"
+msgstr "Manter as cópias de segurança em execução quando o plugin for desativado"
+
+#: includes/class-admin.php:520
+msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
+msgstr "Desativado, a menos que o ative. Mantém as cópias de segurança, os restauros e os comandos WP-CLI em execução se este plugin for desativado, ou se uma base de dados restaurada já não o listar como ativo. Utiliza um pequeno carregador que copia para a pasta de plugins obrigatórios (must-use)."
+
+#: includes/class-admin.php:526
+msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
+msgstr "O carregador ainda não está no sítio. O Zinn® Backups não escreve na pasta de plugins must-use por si próprio: copie o código abaixo para um novo ficheiro neste caminho (o WP-CLI apresenta-o com: wp zinn-backups loader install)."
+
+#: includes/class-admin.php:532
+msgid "Save settings"
+msgstr "Guardar definições"
+
+#: includes/class-archiver.php:59
+msgid "A backup part could not be opened for writing. Check that wp-content has free space."
+msgstr "Não foi possível abrir uma parte da cópia de segurança para escrita. Verifique se o wp-content tem espaço livre."
+
+#: includes/class-archiver.php:123
+msgid "A backup part could not be written. Check that wp-content has free space."
+msgstr "Não foi possível escrever uma parte da cópia de segurança. Verifique se wp-content tem espaço livre."
+
+#. translators: %s: number of files.
+#: includes/class-archiver.php:180
+#, php-format
+msgid "%s file could not be read and is NOT in this backup. Usually its permissions stop WordPress reading it, or it was deleted while the backup ran. Ask your host (or use your file manager) to make it readable by the web server, then back up again."
+msgid_plural "%s files could not be read and are NOT in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
+msgstr[0] "O ficheiro %s não pôde ser lido e NÃO está nesta cópia de segurança. Geralmente, as suas permissões impedem o WordPress de o ler, ou foi eliminado enquanto a cópia de segurança era executada. Peça ao seu alojamento (ou utilize o seu gestor de ficheiros) para o tornar legível pelo servidor web e, em seguida, crie novamente uma cópia de segurança."
+msgstr[1] "Não foi possível ler %s ficheiros e estes NÃO constam desta cópia de segurança. Geralmente, as respetivas permissões impedem o WordPress de os ler, ou foram eliminados durante a execução da cópia de segurança. Peça ao seu alojamento (ou utilize o seu gestor de ficheiros) para os tornar legíveis pelo servidor web e, em seguida, crie novamente uma cópia de segurança."
+msgstr[2] "Não foi possível ler %s ficheiros e estes NÃO constam desta cópia de segurança. Geralmente, as respetivas permissões impedem o WordPress de os ler, ou foram eliminados durante a execução da cópia de segurança. Peça ao seu alojamento (ou utilize o seu gestor de ficheiros) para os tornar legíveis pelo servidor web e, em seguida, crie novamente uma cópia de segurança."
+
+#. translators: 1: comma-separated file paths, 2: number of further files not named.
+#: includes/class-archiver.php:195
+#, php-format
+msgid "Left out: %1$s (and %2$s more file)."
+msgid_plural "Left out: %1$s (and %2$s more files)."
+msgstr[0] "Excluído: %1$s (e mais %2$s ficheiro)."
+msgstr[1] "Omitido: %1$s (e mais %2$s ficheiros)."
+msgstr[2] "Omitido: %1$s (e mais %2$s ficheiros)."
+
+#. translators: %s: comma-separated file paths.
+#: includes/class-archiver.php:201
+#, php-format
+msgid "Left out: %s."
+msgstr "Omitido: %s."
+
+#: includes/class-backup-job.php:42
+msgid "Connect a storage destination on the Storage tab first: backups are kept in your own storage, not on this server."
+msgstr "Ligue primeiro um destino de armazenamento no separador Armazenamento: as cópias de segurança são guardadas no seu próprio armazenamento, não neste servidor."
+
+#: includes/class-backup-job.php:45
+#: includes/class-restore-job.php:110
+msgid "Multisite networks are not supported yet."
+msgstr "As redes multisite ainda não são suportadas."
+
+#: includes/class-backup-job.php:48
+msgid "This server’s PHP has no ZipArchive extension. Ask your host to enable it."
+msgstr "O PHP deste servidor não tem a extensão ZipArchive. Peça ao seu alojamento para a ativar."
+
+#: includes/class-backup-job.php:98
+msgid "Starting"
+msgstr "A iniciar"
+
+#: includes/class-backup-job.php:99
+msgid "Listing files"
+msgstr "A listar ficheiros"
+
+#: includes/class-backup-job.php:100
+msgid "Backing up the database"
+msgstr "A criar uma cópia de segurança da base de dados"
+
+#: includes/class-backup-job.php:101
+msgid "Packing files"
+msgstr "A empacotar ficheiros"
+
+#: includes/class-backup-job.php:102
+msgid "Uploading to your storage"
+msgstr "A carregar para o seu armazenamento"
+
+#: includes/class-backup-job.php:103
+msgid "Finishing"
+msgstr "A concluir"
+
+#: includes/class-backup-job.php:123
+msgid "The backup reached an unknown stage."
+msgstr "A cópia de segurança atingiu uma fase desconhecida."
+
+#. translators: %s: backup id.
+#: includes/class-backup-job.php:143
+#, php-format
+msgid "Backup %s started."
+msgstr "Cópia de segurança %s iniciada."
+
+#. translators: 1: number of files, 2: total size.
+#: includes/class-backup-job.php:168
+#, php-format
+msgid "Found %1$s files (%2$s)."
+msgstr "Encontrados %1$s ficheiros (%2$s)."
+
+#. translators: 1: number of tables, 2: number of rows, 3: size.
+#: includes/class-backup-job.php:209
+#, php-format
+msgid "Database: %1$d tables, %2$s rows, %3$s compressed."
+msgstr "Base de dados: %1$d tabelas, %2$s linhas, %3$s comprimido."
+
+#. translators: 1: size of the backup, 2: number of destinations.
+#: includes/class-backup-job.php:478
+#, php-format
+msgid "Backup complete: %1$s stored in %2$d destination."
+msgid_plural "Backup complete: %1$s stored in %2$d destinations."
+msgstr[0] "Cópia de segurança concluída: %1$s guardada em %2$d destino."
+msgstr[1] "Cópia de segurança concluída: %1$s guardada em %2$d destinos."
+msgstr[2] "Cópia de segurança concluída: %1$s guardada em %2$d destinos."
+
+#. translators: %s: number of files.
+#: includes/class-backup-job.php:485
+#, php-format
+msgid "%s file was left out because it could not be read; see Details."
+msgid_plural "%s files were left out because they could not be read; see Details."
+msgstr[0] "O ficheiro %s foi ignorado porque não pôde ser lido; veja os Detalhes."
+msgstr[1] "%s ficheiros foram excluídos porque não puderam ser lidos; veja os Detalhes."
+msgstr[2] "%s ficheiros foram excluídos porque não puderam ser lidos; veja os Detalhes."
+
+#: includes/class-backup-job.php:515
+msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
+msgstr "Algumas partes já carregadas não puderam ser removidas do seu armazenamento; encontram-se numa pasta de cópia de segurança incompleta e nunca são disponibilizadas para restauro."
+
+#: includes/class-backup-job.php:532
+msgid "A storage destination was removed while the backup was running."
+msgstr "Um destino de armazenamento foi removido enquanto a cópia de segurança estava em execução."
+
+#: includes/class-catalog.php:134
+msgid "That is not a backup folder."
+msgstr "Essa pasta não é de cópias de segurança."
+
+#: includes/class-catalog.php:138
+#: includes/class-restore-job.php:190
+msgid "That storage destination is no longer saved on this site."
+msgstr "Esse destino de armazenamento já não está guardado neste site."
+
+#: includes/class-catalog.php:141
+msgid "Later incremental backups are built on this one. Delete those first."
+msgstr "As cópias de segurança incrementais posteriores dependem desta. Elimine essas primeiro."
+
+#: includes/class-cli.php:313
+#: includes/class-connection-keys.php:182
+#: includes/class-settings.php:241
+msgid "No destination with that id. See: wp zinn-backups destination list"
+msgstr "Nenhum destino com esse id. Consulte: wp zinn-backups destination list"
+
+#: includes/class-cli.php:391
+msgid "Use: wp zinn-backups key set|get|remove [<name>]"
+msgstr "Uso: wp zinn-backups key set|get|remove [<name>]"
+
+#: includes/class-cli.php:395
+msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
+msgstr "Não coloque uma chave na linha de comandos. Envie-a através do STDIN ou indique uma variável de ambiente com --from-env."
+
+#. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
+#: includes/class-cli.php:414
+#, php-format
+msgid "Saved %1$s for destination %2$s: %3$s"
+msgstr "Guardou %1$s para o destino %2$s: %3$s"
+
+#. translators: 1: key name, 2: destination id.
+#: includes/class-cli.php:420
+#, php-format
+msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
+msgstr "Remover %1$s do destino %2$s? As cópias de segurança para o mesmo serão interrompidas até que seja definido um novo."
+
+#. translators: 1: key name, 2: destination id.
+#: includes/class-cli.php:425
+#, php-format
+msgid "Removed %1$s from destination %2$s."
+msgstr "%1$s removido do destino %2$s."
+
+#: includes/class-cli.php:469
+msgid "The loader is in place."
+msgstr "O carregador está no lugar."
+
+#: includes/class-cli.php:469
+msgid "The loader is removed."
+msgstr "O carregador foi removido."
+
+#: includes/class-cli.php:497
+msgid "Use: wp zinn-backups loader status|install|remove"
+msgstr "Utilização: wp zinn-backups loader status|install|remove"
+
+#: includes/class-cli.php:515
+msgid "That environment variable is not set or is empty."
+msgstr "Essa variável de ambiente não está definida ou está vazia."
+
+#. translators: 1: key name typed, 2: the valid key names, comma separated.
+#: includes/class-connection-keys.php:107
+#, php-format
+msgid "This destination has no key called “%1$s”. Its keys: %2$s."
+msgstr "Este destino não tem nenhuma chave chamada “%1$s”. As suas chaves: %2$s."
+
+#: includes/class-connection-keys.php:142
+msgid "No key was given. Pipe it in on STDIN or name an environment variable with --from-env."
+msgstr "Nenhuma chave foi fornecida. Envie-a através do STDIN ou indique uma variável de ambiente com --from-env."
+
+#. translators: %s: key name, e.g. secret-key.
+#: includes/class-connection-keys.php:148
+#, php-format
+msgid "That does not look like a valid %s (wrong length, or characters a key of this kind never contains). Nothing was saved."
+msgstr "Isso não parece ser um(a) %s válido(a) (comprimento incorreto ou carateres que uma chave deste tipo nunca contém). Nada foi guardado."
+
+#: includes/class-connection-keys.php:191
+msgid "There is no storage destination yet. Add one first: wp zinn-backups destination add"
+msgstr "Ainda não existe nenhum destino de armazenamento. Adicione um primeiro: wp zinn-backups destination add"
+
+#: includes/class-connection-keys.php:193
+msgid "There is more than one destination: choose one with --id. See: wp zinn-backups destination list"
+msgstr "Existe mais do que um destino: escolha um com --id. Consulte: wp zinn-backups destination list"
+
+#: includes/class-connection-keys.php:212
+msgid "(not set)"
+msgstr "(não definido)"
+
+#: includes/class-crypto.php:88
+msgid "This file is not an encrypted Zinn® Backups file."
+msgstr "Este ficheiro não é um ficheiro encriptado do Zinn® Backups."
+
+#: includes/class-crypto.php:103
+msgid "The backup could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "Não foi possível desencriptar a cópia de segurança: a frase-passe está incorreta ou o ficheiro está danificado."
+
+#: includes/class-crypto.php:112
+msgid "The encrypted backup file is incomplete."
+msgstr "O ficheiro de cópia de segurança encriptado está incompleto."
+
+#: includes/class-database-dumper.php:67
+msgid "The database file could not be written. Check that wp-content has free space."
+msgstr "Não foi possível escrever o ficheiro da base de dados. Verifique se wp-content tem espaço livre."
+
+#: includes/class-deploy-code.php:41
+msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
+msgstr "Isto não é um código de implementação. Um código de implementação começa com zbdeploy1."
+
+#: includes/class-deploy-code.php:46
+#: includes/class-deploy-code.php:67
+#: includes/class-deploy-code.php:76
+msgid "That deploy code is damaged. Copy it again from the other site."
+msgstr "Esse código de implementação está danificado. Copie-o novamente a partir do outro site."
+
+#: includes/class-deploy-code.php:56
+msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
+msgstr "O código de implementação expirou ou a sua cópia de segurança foi eliminada. Gere um novo código no outro site."
+
+#: includes/class-deploy-code.php:60
+msgid "That deploy code does not point at a Zinn® Backups backup."
+msgstr "Esse código de implementação não aponta para uma cópia de segurança do Zinn® Backups."
+
+#: includes/class-deploy-code.php:63
+msgid "The deploy code has expired. Make a new code on the other site."
+msgstr "O código de implementação expirou. Crie um novo código no outro site."
+
+#: includes/class-downloader.php:83
+msgid "The server stopped honouring partial downloads. Start the import again."
+msgstr "O servidor deixou de aceitar transferências parciais. Inicie a importação novamente."
+
+#: includes/class-downloader.php:87
+msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
+msgstr "A ligação abriu uma página web em vez de um ficheiro. Para o Google Drive e o Dropbox, partilhe o ficheiro com «qualquer pessoa com a ligação» e cole essa ligação."
+
+#. translators: %d: HTTP status code.
+#: includes/class-downloader.php:96
+#, php-format
+msgid "The link answered with HTTP %d."
+msgstr "A ligação respondeu com HTTP %d."
+
+#: includes/class-file-scanner.php:56
+msgid "The file list could not be written."
+msgstr "Não foi possível escrever a lista de ficheiros."
+
+#: includes/class-gz.php:32
+msgid "This site's PHP cannot read or write compressed files (zlib is missing or gzopen is disabled by the host), so this backup step could not run."
+msgstr "O PHP deste site não consegue ler nem escrever ficheiros comprimidos (o zlib está em falta ou o gzopen foi desativado pelo alojamento), pelo que este passo da cópia de segurança não pôde ser executado."
+
+#: includes/class-gz.php:36
+msgid "A compressed backup file could not be opened. Check that wp-content has free space."
+msgstr "Não foi possível abrir um ficheiro de cópia de segurança comprimido. Verifique se a pasta wp-content tem espaço livre."
+
+#. translators: %s: the network error message.
+#: includes/class-http.php:46
+#, php-format
+msgid "The storage service could not be reached: %s"
+msgstr "Não foi possível contactar o serviço de armazenamento: %s"
+
+#. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
+#: includes/class-http.php:78
+#, php-format
+msgid "%1$s answered with HTTP %2$d: %3$s"
+msgstr "%1$s respondeu com o código HTTP %2$d: %3$s"
+
+#: includes/class-http.php:113
+msgid "no details given"
+msgstr "sem detalhes fornecidos"
+
+#: includes/class-mu-loader.php:150
+msgid "On a multisite network the loader is only used when Zinn® Backups is network-activated, because a must-use plugin runs on every site."
+msgstr "Numa rede multissite, o carregador só é utilizado quando o Zinn® Backups está ativado na rede, porque um plugin de utilização obrigatória é executado em todos os sites."
+
+#: includes/class-mu-loader.php:155
+msgid "Another file named zinn-backups-loader.php is already in the must-use plugins folder; it was left alone."
+msgstr "Já existe outro ficheiro com o nome zinn-backups-loader.php na pasta de plugins obrigatórios (must-use); foi deixado inalterado."
+
+#. translators: %s: the full path the loader file goes to.
+#: includes/class-mu-loader.php:232
+#, php-format
+msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
+msgstr "Copie o código do carregador para um novo ficheiro em %s (a página de definições mostra-o; a WP-CLI imprime-o com: wp zinn-backups loader install)."
+
+#: includes/class-mu-loader.php:262
+msgid "The loader could not be removed."
+msgstr "Não foi possível remover o carregador."
+
+#: includes/class-plugin.php:116
+msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
+msgstr "O Zinn® Backups pode manter uma cópia de segurança ou um restauro em curso, bem como os seus comandos WP-CLI, em funcionamento mesmo que o plugin seja desativado. Fá-lo com um pequeno carregador que copia para a pasta de plugins de utilização obrigatória (must-use); a página de definições mostra o código."
+
+#: includes/class-plugin.php:116
+msgid "No thanks"
+msgstr "Não, obrigado"
+
+#: includes/class-plugin.php:127
+#: includes/class-plugin.php:144
+#: includes/class-plugin.php:173
+#: includes/class-plugin.php:211
+msgid "You are not allowed to manage backups."
+msgstr "Não tem permissão para gerir cópias de segurança."
+
+#: includes/class-plugin.php:163
+msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
+msgstr "O Zinn® Backups está desativado, mas o seu carregador na pasta de plugins obrigatórios (must-use) mantém em funcionamento qualquer cópia de segurança ou restauro em curso, bem como os seus comandos WP-CLI."
+
+#: includes/class-plugin.php:163
+msgid "Stop it running in the background"
+msgstr "Impedir a execução em segundo plano"
+
+#: includes/class-plugin.php:311
+msgid "Tick the box to confirm that the restore replaces this site’s files and database."
+msgstr "Assinale a caixa para confirmar que o restauro substitui os ficheiros e a base de dados deste site."
+
+#: includes/class-plugin.php:386
+#: includes/class-plugin.php:405
+msgid "Save the destination first."
+msgstr "Guarde primeiro o destino."
+
+#: includes/class-plugin.php:389
+msgid "Connected: a test file was written and removed."
+msgstr "Ligado: um ficheiro de teste foi escrito e removido."
+
+#: includes/class-plugin.php:421
+msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
+msgstr "Introduza primeiro a chave da aplicação da sua aplicação Dropbox (consulte os passos ao lado do formulário)."
+
+#: includes/class-plugin.php:434
+msgid "This kind of storage does not sign in."
+msgstr "Este tipo de armazenamento não inicia sessão."
+
+#: includes/class-plugin.php:451
+msgid "The sign-in expired. Press Connect again."
+msgstr "A sessão expirou. Prima Ligar novamente."
+
+#: includes/class-plugin.php:457
+msgid "Dropbox is connected."
+msgstr "O Dropbox está ligado."
+
+#. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
+#: includes/class-plugin.php:530
+#, php-format
+msgid "Settings saved. The background loader: %s"
+msgstr "Definições guardadas. O carregador em segundo plano: %s"
+
+#: includes/class-plugin.php:532
+msgid "Settings saved."
+msgstr "Definições guardadas."
+
+#: includes/class-plugin.php:548
+#: includes/class-runner.php:70
+msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
+msgstr "Outra cópia de segurança, restauro ou importação está em execução. Aguarde que termine ou cancele o processo."
+
+#: includes/class-plugin.php:574
+msgid "The upload was not started properly. Start again."
+msgstr "O carregamento não foi iniciado corretamente. Comece de novo."
+
+#: includes/class-plugin.php:578
+msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
+msgstr "O fragmento não chegou. O seu servidor pode limitar os tamanhos de carregamento; tente novamente."
+
+#: includes/class-plugin.php:602
+msgid "Tick the box to confirm that the import replaces this site’s content and database."
+msgstr "Assinale a caixa para confirmar que a importação substitui o conteúdo e a base de dados deste site."
+
+#: includes/class-plugin.php:668
+msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
+msgstr "Escolha um arquivo para importar: carregue-o, cole uma ligação ou escolha um da pasta de importação."
+
+#. translators: 1: a percentage, e.g. 50. 2: a Pro plugin's name.
+#: includes/class-pro-discount.php:132
+#, php-format
+msgid "Hosting customer? Get %1$d%% off %2$s"
+msgstr "Cliente de alojamento? Obtenha %1$d%% de desconto em %2$s"
+
+#. translators: %d: a percentage, e.g. 50.
+#: includes/class-pro-discount.php:141
+#, php-format
+msgid "As a Zinn Digital® hosting customer you get a personal code for %d%% off your first payment. Renewals are at the normal price."
+msgstr "Como cliente de alojamento da Zinn Digital®, obtém um código pessoal com %d%% de desconto no seu primeiro pagamento. As renovações são ao preço normal."
+
+#. translators: %d: a percentage, e.g. 50.
+#: includes/class-pro-discount.php:156
+#, php-format
+msgid "Get my %d%% code and go to checkout"
+msgstr "Obter o meu código de %d%% e avançar para o checkout"
+
+#: includes/class-pro-discount.php:171
+msgid "Sorry, you are not allowed to do that."
+msgstr "Não tem autorização para fazer isso."
+
+#: includes/class-pro-discount.php:222
+msgid "This discount is for customers with a paid hosting plan in good standing. Free trials do not qualify."
+msgstr "Este desconto destina-se a clientes com um plano de alojamento pago e em situação regular. Os períodos de teste gratuitos não são elegíveis."
+
+#: includes/class-pro-discount.php:225
+msgid "You have already used your hosting-customer discount for this plugin."
+msgstr "Já utilizou o seu desconto de cliente de alojamento para este plugin."
+
+#: includes/class-pro-discount.php:228
+msgid "We could not get your code just now. Please try again in a few minutes."
+msgstr "Não foi possível obter o seu código neste momento. Por favor, tente novamente dentro de alguns minutos."
+
+#: includes/class-restore-job.php:130
+msgid "Reading the backup"
+msgstr "A ler a cópia de segurança"
+
+#: includes/class-restore-job.php:131
+msgid "Downloading the archive"
+msgstr "A transferir o arquivo"
+
+#: includes/class-restore-job.php:132
+msgid "Recognising the archive"
+msgstr "A reconhecer o arquivo"
+
+#: includes/class-restore-job.php:133
+msgid "Restoring files"
+msgstr "A restaurar ficheiros"
+
+#: includes/class-restore-job.php:134
+msgid "Deleting uploads that are not in the backup"
+msgstr "A eliminar carregamentos que não estão na cópia de segurança"
+
+#: includes/class-restore-job.php:135
+msgid "Downloading the database"
+msgstr "A transferir a base de dados"
+
+#: includes/class-restore-job.php:136
+msgid "Restoring the database"
+msgstr "A restaurar a base de dados"
+
+#: includes/class-restore-job.php:137
+msgid "Updating the site address"
+msgstr "A atualizar o endereço do site"
+
+#: includes/class-restore-job.php:138
+msgid "Switching to the restored database"
+msgstr "A mudar para a base de dados restaurada"
+
+#: includes/class-restore-job.php:162
+msgid "The restore reached an unknown stage."
+msgstr "O restauro atingiu uma etapa desconhecida."
+
+#: includes/class-restore-job.php:205
+msgid "This folder has no complete Zinn® Backups backup in it (the manifest is missing)."
+msgstr "Esta pasta não contém nenhuma cópia de segurança completa do Zinn® Backups (o manifesto está em falta)."
+
+#: includes/class-restore-job.php:208
+msgid "This backup is encrypted. Enter its passphrase to restore it."
+msgstr "Esta cópia de segurança está encriptada. Introduza a respetiva frase-passe para a restaurar."
+
+#. translators: %s: backup id.
+#: includes/class-restore-job.php:223
+#, php-format
+msgid "This incremental backup needs backup %s, which is no longer in the storage."
+msgstr "Esta cópia de segurança incremental necessita da cópia de segurança %s, que já não se encontra no armazenamento."
+
+#. translators: 1: backup date, 2: number of parts.
+#: includes/class-restore-job.php:270
+#, php-format
+msgid "Restoring the backup of %1$s (%2$d file parts)."
+msgstr "A restaurar a cópia de segurança de %1$s (%2$d partes do ficheiro)."
+
+#: includes/class-restore-job.php:342
+msgid "Leftover uploads were not deleted: the uploads folder is outside the WordPress folder."
+msgstr "Os ficheiros carregados restantes não foram eliminados: a pasta de carregamentos está fora da pasta do WordPress."
+
+#. translators: 1: number of files deleted, 2: number that could not be deleted.
+#: includes/class-restore-job.php:365
+#, php-format
+msgid "Deleted %1$d file(s) from the uploads folder that are not in the backup (%2$d could not be deleted)."
+msgstr "Foram eliminados %1$d ficheiro(s) da pasta de carregamentos que não constam na cópia de segurança (não foi possível eliminar %2$d)."
+
+#. translators: 1: number of files, 2: example paths.
+#: includes/class-restore-job.php:388
+#, php-format
+msgid "%1$s file could not be overwritten because this site is not allowed to change it, and was left as it is: %2$s"
+msgid_plural "%1$s files could not be overwritten because this site is not allowed to change them, and were left as they are: %2$s"
+msgstr[0] "O ficheiro %1$s não pôde ser substituído porque este site não tem permissão para o alterar, tendo sido mantido como está: %2$s"
+msgstr[1] "Não foi possível substituir %1$s ficheiros porque este site não tem permissão para os alterar, tendo ficado como estão: %2$s"
+msgstr[2] "Não foi possível substituir %1$s ficheiros porque este site não tem permissão para os alterar, tendo ficado como estão: %2$s"
+
+#. translators: %s: number of files.
+#: includes/class-restore-job.php:407
+#, php-format
+msgid "Restored %s files."
+msgstr "Restaurados %s ficheiros."
+
+#. translators: %s: file name.
+#: includes/class-restore-job.php:470
+#, php-format
+msgid "%s did not match its checksum after downloading. The copy in storage may be damaged."
+msgstr "%s não correspondeu à sua soma de verificação após a transferência. A cópia no armazenamento pode estar danificada."
+
+#. translators: %s: file name.
+#: includes/class-restore-job.php:541
+#, php-format
+msgid "%s did not arrive. Upload it again."
+msgstr "%s não chegou. Carregue-o novamente."
+
+#. translators: %s: list of backup formats.
+#: includes/class-restore-job.php:563
+#, php-format
+msgid "Recognised: %s."
+msgstr "Reconhecido: %s."
+
+#. translators: 1: number of files, 2: number of files skipped.
+#: includes/class-restore-job.php:590
+#, php-format
+msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
+msgstr "Foram importados %1$s ficheiros para wp-content (%2$s deixados de fora: pastas de caches, drop-ins e outros plugins de cópias de segurança)."
+
+#: includes/class-restore-job.php:636
+msgid "The archive has no database dump, so only files were imported."
+msgstr "O arquivo não contém nenhum dump da base de dados, pelo que apenas foram importados ficheiros."
+
+#. translators: %d: number of tables.
+#: includes/class-restore-job.php:646
+#, php-format
+msgid "Database restored into %d temporary tables."
+msgstr "Base de dados restaurada em %d tabelas temporárias."
+
+#. translators: %s: file name.
+#: includes/class-restore-job.php:663
+#, php-format
+msgid "%s has no WordPress tables in it and was skipped."
+msgstr "%s não contém tabelas do WordPress e foi ignorado."
+
+#: includes/class-restore-job.php:701
+#: includes/class-table-swap.php:237
+msgid "The backup’s database has no WordPress tables, so nothing was replaced."
+msgstr "A base de dados da cópia de segurança não tem tabelas do WordPress, pelo que nada foi substituído."
+
+#: includes/class-restore-job.php:706
+msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
+msgstr "Esta cópia de segurança é de uma rede multissite. O restauro de uma rede num site individual não é suportado."
+
+#. translators: 1: old address, 2: this site's address.
+#: includes/class-restore-job.php:731
+#, php-format
+msgid "Moving the content from %1$s to %2$s."
+msgstr "A mover o conteúdo de %1$s para %2$s."
+
+#: includes/class-restore-job.php:859
+msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
+msgstr "Restauro concluído. Se a sua sessão tiver sido terminada, inicie sessão com uma conta do site restaurado."
+
+#: includes/class-restore-job.php:860
+msgid "Restore complete."
+msgstr "Restauro concluído."
+
+#. translators: 1: error message, 2: seconds until the retry.
+#: includes/class-runner.php:167
+#, php-format
+msgid "%1$s — trying again in %2$d seconds."
+msgstr "%1$s — a tentar novamente dentro de %2$d segundos."
+
+#: includes/class-runner.php:196
+msgid "Cancelled."
+msgstr "Cancelado."
+
+#: includes/class-settings.php:165
+msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
+msgstr "As cópias de segurança vão para um destino de armazenamento. Edite ou remova o atual para utilizar um diferente."
+
+#: includes/class-sql-importer.php:90
+msgid "The database file could not be opened."
+msgstr "Não foi possível abrir o ficheiro da base de dados."
+
+#. translators: 1: database error, 2: start of the statement.
+#: includes/class-sql-importer.php:284
+#, php-format
+msgid "The database refused a statement from the backup: %1$s (%2$s…)"
+msgstr "A base de dados recusou uma instrução da cópia de segurança: %1$s (%2$s…)"
+
+#. translators: %s: database error.
+#: includes/class-table-swap.php:256
+#, php-format
+msgid "The restored tables could not be swapped in: %s. Your site is unchanged."
+msgstr "Não foi possível substituir as tabelas restauradas: %s. O seu site não foi alterado."
+
+#: includes/class-uploads-pruner.php:83
+msgid "The backup’s file list could not be read, so no leftover uploads were deleted."
+msgstr "Não foi possível ler a lista de ficheiros da cópia de segurança, pelo que nenhum carregamento restante foi eliminado."
+
+#: includes/class-work-dir.php:43
+msgid "There is no writable folder for temporary backup files. Make wp-content writable and try again."
+msgstr "Não existe nenhuma pasta com permissões de escrita para os ficheiros temporários de cópia de segurança. Dê permissões de escrita a wp-content e tente novamente."
+
+#: includes/class-work-dir.php:87
+msgid "Could not create a folder for this job."
+msgstr "Não foi possível criar uma pasta para esta tarefa."
+
+#. translators: %s: the Zinn Digital trade mark, which is not translated.
+#: includes/class-zinn-backups-promo.php:363
+#: includes/class-zinn-backups-promo.php:421
+#, php-format
+msgid "%s — guides and services"
+msgstr "%s — guias e serviços"
+
+#: includes/class-zinn-backups-promo.php:378
+msgid "User guides"
+msgstr "Guias do utilizador"
+
+#. translators: %s: this plugin's name, e.g. "Zinn® Cache".
+#: includes/class-zinn-backups-promo.php:428
+#, php-format
+msgid "Read the %s user guide"
+msgstr "Leia o guia do utilizador do %s"
+
+#: includes/class-zinn-backups-promo.php:436
+msgid "Hide this"
+msgstr "Ocultar isto"
+
+#: includes/class-zinn-backups-promo.php:550
+msgid "Zinn® Pro Membership: every Pro plugin, one licence"
+msgstr "Adesão Zinn® Pro: todos os plugins Pro, uma licença"
+
+#. translators: %s: the lowest yearly price with its currency sign, e.g. "$149".
+#: includes/class-zinn-backups-promo.php:553
+#, php-format
+msgid "The Pro versions of Page Builder Sandwich, Tranzly, Zinn® SEO, Zinn® Cache and Zinn® Backups, and every Pro plugin we release next, from %s a year. A second membership adds Zinn® Chat Pro."
+msgstr "As versões Pro do Page Builder Sandwich, do Tranzly, do Zinn® SEO, do Zinn® Cache e do Zinn® Backups, e cada plugin Pro que lançarmos a seguir, a partir de %s por ano. Uma segunda subscrição adiciona o Zinn® Chat Pro."
+
+#: includes/class-zinn-backups-promo.php:562
+msgid "Zinn® hosting for WordPress"
+msgstr "Alojamento Zinn® para WordPress"
+
+#: includes/class-zinn-backups-promo.php:563
+msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
+msgstr "LiteSpeed, cópias de segurança diárias, migração gratuita e um painel de controlo concebido para quem gere mais do que um site."
+
+#: includes/class-zinn-backups-promo.php:569
+msgid "The Zinn® marketplace"
+msgstr "O marketplace da Zinn®"
+
+#: includes/class-zinn-backups-promo.php:570
+msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
+msgstr "Compre e venda sites estabelecidos, domínios e colocações de hiperligações, com o dinheiro guardado em segurança até que ambas as partes estejam satisfeitas."
+
+#: includes/class-zinn-backups-promo.php:617
+msgid "Zinn Hub® — hire people who do this for a living"
+msgstr "Zinn Hub® — contrate pessoas que fazem disto profissão"
+
+#: includes/class-zinn-backups-promo.php:618
+msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
+msgstr "O nosso mercado global de freelancers: explore mais de 10 000 serviços prontos a utilizar de redatores, designers, programadores e especialistas em SEO, ou publique um projeto e deixe-os fazer propostas."
+
+#: includes/class-zinn-backups-updater.php:253
+msgid "See the Zinn Digital® release notes."
+msgstr "Consulte as notas de lançamento do Zinn Digital®."
+
+#: includes/class-zinn-backups-updater.php:302
+msgid "The Zinn® update service did not issue a download link for this update. Check that this site can reach the Zinn® platform, then try again."
+msgstr "O serviço de atualizações Zinn® não forneceu uma ligação de descarregamento para esta atualização. Verifique se este site consegue comunicar com a plataforma Zinn® e tente novamente."
+
+#. translators: %s: the download error reported by WordPress.
+#: includes/class-zinn-backups-updater.php:316
+#, php-format
+msgid "The update could not be downloaded from the Zinn® update service (%s). Try again in a few minutes."
+msgstr "Não foi possível transferir a atualização a partir do serviço de atualizações da Zinn® (%s). Tente novamente dentro de alguns minutos."
+
+#: includes/class-zinn-backups-updater.php:330
+msgid "The downloaded update failed its integrity check and was not installed."
+msgstr "A atualização descarregada falhou a verificação de integridade e não foi instalada."
+
+#: includes/import/class-archive-reader.php:147
+msgid "The zip archive could not be opened. It may be damaged or incomplete."
+msgstr "Não foi possível abrir o arquivo zip. Poderá estar danificado ou incompleto."
+
+#: includes/import/class-archive-reader.php:311
+msgid "This .wpress file uses a format we cannot read (it may be compressed or encrypted by All-in-One WP Migration). Export it again without encryption."
+msgstr "Este ficheiro .wpress utiliza um formato que não conseguimos ler (pode estar comprimido ou encriptado pelo All-in-One WP Migration). Exporte-o novamente sem encriptação."
+
+#: includes/import/class-formats.php:66
+msgid "This is a Duplicator “DupArchive” (.daf) file. In Duplicator, build the package again with the archive format set to ZIP, then import that."
+msgstr "Este é um ficheiro “DupArchive” (.daf) do Duplicator. No Duplicator, crie novamente o pacote com o formato de arquivo definido para ZIP e, em seguida, importe-o."
+
+#: includes/import/class-formats.php:69
+msgid "This UpdraftPlus database backup is encrypted. Decrypt it in UpdraftPlus (or turn off database encryption and back up again), then import it."
+msgstr "Esta cópia de segurança da base de dados do UpdraftPlus está encriptada. Desencripte-a no UpdraftPlus (ou desative a encriptação da base de dados e crie uma nova cópia de segurança) e, em seguida, importe-a."
+
+#: includes/import/class-formats.php:76
+msgid "Database dump"
+msgstr "Cópia de segurança da base de dados"
+
+#. translators: %s: file name.
+#: includes/import/class-formats.php:93
+#, php-format
+msgid "%s is not a backup archive we can read (zip, tar, tar.gz, .wpress, .sql or .sql.gz)."
+msgstr "%s não é um arquivo de cópia de segurança legível (zip, tar, tar.gz, .wpress, .sql ou .sql.gz)."
+
+#: includes/import/class-formats.php:99
+msgid "Website archive"
+msgstr "Arquivo do site"
+
+#. translators: %s: file name.
+#: includes/import/class-formats.php:123
+#, php-format
+msgid "%s has no WordPress content (no wp-content folder and no database dump) in it."
+msgstr "%s não contém conteúdo do WordPress (sem pasta wp-content e sem cópia de segurança da base de dados)."
+
+#: includes/import/class-formats.php:155
+msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
+msgstr "Este ficheiro .wpress está encriptado ou comprimido pelo All-in-One WP Migration. Exporte-o novamente com a encriptação e a compressão desativadas e, em seguida, importe-o."
+
+#: includes/storage/class-destinations.php:62
+msgid "Other S3-compatible storage"
+msgstr "Outro armazenamento compatível com S3"
+
+#: includes/storage/class-destinations.php:77
+msgid "Cloudflare R2, Amazon S3 or S3-compatible"
+msgstr "Cloudflare R2, Amazon S3 ou compatível com S3"
+
+#: includes/storage/class-destinations.php:100
+msgid "The storage keys could not be read on this site. Enter the secret key again on the Storage tab."
+msgstr "Não foi possível ler as chaves de armazenamento neste site. Introduza novamente a chave secreta no separador Armazenamento."
+
+#: includes/storage/class-destinations.php:116
+msgid "This kind of storage is not known."
+msgstr "Este tipo de armazenamento não é conhecido."
+
+#: includes/storage/class-destinations.php:168
+msgid "Choose a kind of storage."
+msgstr "Escolha um tipo de armazenamento."
+
+#: includes/storage/class-destinations.php:187
+msgid "Enter the bucket name and the access key."
+msgstr "Introduza o nome do bucket e a chave de acesso."
+
+#: includes/storage/class-destinations.php:190
+msgid "Enter your Cloudflare account id (or the full R2 endpoint)."
+msgstr "Introduza o ID da sua conta Cloudflare (ou o endpoint R2 completo)."
+
+#: includes/storage/class-destinations.php:193
+msgid "Enter the endpoint address of your storage."
+msgstr "Introduza o endereço do endpoint do seu armazenamento."
+
+#: includes/storage/class-destinations.php:202
+msgid "Enter the OAuth client id from your Google Cloud project."
+msgstr "Introduza o ID de cliente OAuth do seu projeto Google Cloud."
+
+#: includes/storage/class-dropbox.php:94
+msgid "Dropbox did not return a refresh token. Start the connection again."
+msgstr "O Dropbox não devolveu um token de atualização. Inicie a ligação novamente."
+
+#: includes/storage/class-dropbox.php:369
+msgid "Dropbox is not connected. Connect it again on the Storage tab."
+msgstr "O Dropbox não está ligado. Ligue-o novamente no separador Armazenamento."
+
+#: includes/storage/class-google-drive.php:114
+msgid "Google did not return a refresh token. Remove this site from your Google account’s third-party access and connect again."
+msgstr "A Google não devolveu um token de atualização. Remova este site do acesso de terceiros da sua conta Google e volte a associar."
+
+#: includes/storage/class-google-drive.php:308
+msgid "That file is not in Google Drive any more."
+msgstr "Esse ficheiro já não se encontra no Google Drive."
+
+#: includes/storage/class-google-drive.php:477
+msgid "Google Drive is not connected. Connect it again on the Storage tab."
+msgstr "O Google Drive não está ligado. Ligue-o novamente no separador Armazenamento."
+
+#: includes/storage/class-s3.php:85
+msgid "The storage service did not start the upload."
+msgstr "O serviço de armazenamento não iniciou o carregamento."
+
+#: includes/storage/class-s3.php:352
+msgid "The storage service sent a reply that could not be read."
+msgstr "O serviço de armazenamento enviou uma resposta que não foi possível ler."
+
+#: includes/storage/class-s3.php:380
+msgid "A temporary backup file could not be read."
+msgstr "Não foi possível ler um ficheiro de cópia de segurança temporário."
+
+#: includes/storage/class-url-source.php:71
+msgid "A deploy link is read-only."
+msgstr "Uma hiperligação de implementação é só de leitura."
+
+#: includes/storage/class-url-source.php:106
+msgid "The deploy code has no link for a file this backup needs."
+msgstr "O código de implementação não tem uma ligação para um ficheiro de que esta cópia de segurança necessita."
+
+#: includes/storage/class-url-source.php:115
+msgid "The deploy link"
+msgstr "A ligação de implementação"
