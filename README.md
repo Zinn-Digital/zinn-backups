@@ -6,10 +6,7 @@ Built and maintained by **Neil Lock — CEO, Zinn Digital® Ltd** — https://zi
 
 ## Download
 
-- **[Download the latest version from zinndigital.com](https://zinndigital.com/wordpress-plugins)** — always current, no account needed.
-- Or take the zip from [Releases](../../releases/latest) here on GitHub.
-
-Both are the same file. The download page is the canonical one: it is served from our own infrastructure and is what the plugin's own updater checks against.
+- **[Download the latest release](../../releases/latest)** — the zip is attached to every release here.
 
 ## Zinn® Backups Pro
 
@@ -53,7 +50,7 @@ On a site we host this plugin keeps itself up to date. On your own WordPress it 
 - **[zinn-seo](https://github.com/Zinn-Digital/zinn-seo)** — Complete search engine and AI visibility optimisation for WordPress, built for speed: nothing added to your visitors' pages except the tags search engines read, every setting in one place, a guided setup, SEO roles, settings export and import, and AI agent (MCP) access to every setting.
 - **[zinn-translate](https://github.com/Zinn-Digital/zinn-translate)** — Publish a WordPress site in 58 languages on their own web addresses — translated slugs, SEO metadata, menus, WooCommerce and hreflang — translated with a Zinn Digital® plan or the site owner's own provider key. · [Install from WordPress.org](https://wordpress.org/plugins/zinn-translate/)
 
-All of them are free to download from https://zinndigital.com/wordpress-plugins.
+All of them are free, and each has its zip attached to its latest release.
 
 ## Languages
 
