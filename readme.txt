@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.24
+Stable tag: 1.0.25
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,8 @@ Credentials are encrypted before they are saved in your database.
 = Restore safely =
 
 The backup's database is loaded into temporary tables first and swapped in with one atomic step at the very end. If anything goes wrong on the way, your site's database is untouched. Your storage settings are kept across the restore, so you are never locked out of your own backups.
+
+If the site is down and WordPress will not start, the standalone extractor in the plugin's `bin` folder opens a backup on any computer or host with PHP: `php zinn-backups-extract.php extract <backup folder> <destination>`. It checks every part against the manifest, decrypts encrypted backups, follows an incremental backup back to the earlier backups it needs and writes the database out as `database.sql`. WordPress is not needed.
 
 = Import from other backup and migration plugins =
 
@@ -131,6 +133,16 @@ They are kept. A restore writes the backup's files over the site's; it never del
 
 If you want the uploads folder to match the backup exactly (for example to remove media added after the backup, or a file someone dropped into uploads), add `define( 'ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS', true );` to wp-config.php. After the files are restored, every file in the uploads folder that the backup does not list is deleted. Files outside the uploads folder, symbolic links and every folder a backup leaves out (caches, the plugin's own work folder, your "leave out" list) are never touched, and the restore dialog says so before you start.
 
+= My site is down. Can I get my files out of a backup without WordPress? =
+
+Yes. Download the backup folder (the one with `manifest.json`, plus the earlier backups an incremental one names) from your storage, then run the standalone extractor that ships in the plugin's `bin` folder (it is also in the plugin's public GitHub repository):
+
+`php zinn-backups-extract.php info <backup folder>` shows what the backup holds and which earlier backups it needs.
+`php zinn-backups-extract.php list <backup folder>` lists every file.
+`php zinn-backups-extract.php extract <backup folder> <destination>` writes the files and `database.sql`. Add `--only=wp-content/uploads/` to take one folder.
+
+For an encrypted backup, set the `ZINN_BACKUPS_PASSPHRASE` environment variable or type the passphrase when asked. It needs PHP 8.2 or later with the zip extension; opened in a web browser, the file does nothing.
+
 == Screenshots ==
 
 1. The Backups tab with a backup running and the list of backups in your storage.
@@ -138,6 +150,9 @@ If you want the uploads folder to match the backup exactly (for example to remov
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.0.25 =
+* New: a standalone extractor (`bin/zinn-backups-extract.php`) lists, checks and extracts a backup without WordPress, including encrypted and incremental backups, for a site that is down.
 
 = 1.0.24 =
 * Tested up to WordPress 7.2.

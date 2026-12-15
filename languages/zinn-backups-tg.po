@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: tg\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Domain: zinn-backups\n"
 "X-Generator: scripts/wp-i18n-translate.py\n"
 
@@ -35,6 +35,157 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "Дар %s ягон manifest.json нест. Папкаи пурраи нусхаи эҳтиётиро аз анбори худ зеркашӣ намоед; папкаи бе manifest нусхаи эҳтиётии нотамом аст."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s манифести Zinn® Backups нест."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "Ин нусхаи эҳтиётӣ рамзгузорӣ шудааст. Тағйирёбандаи муҳити ZINN_BACKUPS_PASSPHRASE-ро таъйин кунед, ё барои ворид кардани ибораи рамзӣ барномаи истихроҷро дар терминал иҷро кунед."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "Ибораи гузарвожаи рамзгузорӣ:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "Ин нусхаи эҳтиётӣ рамзгузорӣ шудааст ва ин PHP ягон васеъшавии sodium надорад. Истихроҷкунандаро бо PHP-е, ки дорои sodium аст, оғоз кунед (он аз PHP 7.2 инҷониб ворид сохта шудааст)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s файли рамзгузоришудаи Zinn® Backups нест."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "%s кушода нашуд: ибораи гузарвожа нодуруст аст ё файл вайрон шудааст."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s нопурра аст: лутфан онро дубора зеркашӣ кунед."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%1$s дар %2$s ёфт намешавад. Онро аз анбори худ ба он ҷузвдон боргирӣ намуда, истихроҷкунандаро аз нав ба кор дароред."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s бо маблағи назоратӣ (checksum)-и дар манифест буда мувофиқат намекунад: лутфан, онро дубора зеркашӣ намоед."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "Ин PHP файлҳои фишурдаро хонда наметавонад (zlib мавҷуд нест), бинобар ин феҳристи нусхаи эҳтиётӣ хонда нашуд."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "Ин PHP васеъшавии zip надорад. php-zip-ро насб кунед (ё PHP-еро истифода баред, ки онро дорад) ва истихроҷкунандаро дубора ба кор дароред."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s файли zip-и хондашаванда нест: лутфан онро дубора боргирӣ кунед."
+
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr "Истифодабарӣ: php zinn-backups-extract.php info|list <backup folder>"
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for tg: ['backup', 'destination', 'path'] -> []
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "Нусхаи эҳтиётӣ %1$s (%2$s), сохта шуд %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "Сомона: %1$s (WordPress %2$s, пешванди ҷадвал %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "Файлҳо: %1$d дар %2$d қисм; рамзгузоришуда: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "Не"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "Ҳа"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "Инчунин ҷузвдони пешинаи нусхаи эҳтиётӣ %s дар паҳлӯи ин лозим аст."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d файл, инчунин пойгоҳи додаҳо."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "Ҷойи таъйиноти %s сохта нашуд."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%1$s дар %2$s намерасад."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "Ин PHP файлҳои фишурдаро хонда наметавонад (zlib нест), бинобар ин пойгоҳи додаҳоро берун овардан имконнопазир буд."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "Пойгоҳи додаҳо ба %s навишта шуд"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "%d файл бо роҳи ноамн навишта нашуданд."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "%1$d файл ба %2$s навишта шуд"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +200,17 @@ msgid "Working…"
 msgstr "Иҷро шуда истодааст…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "Анҷом ёфт"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "Қатъ гардид"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "Бекор карда шуд"
 
@@ -185,19 +336,19 @@ msgstr "Чиро нусхабардорӣ кардан лозим аст"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "Файлҳо ва пойгоҳи додаҳо"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "Танҳо пойгоҳи додаҳо"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "Танҳо файлҳо"
 
@@ -233,259 +384,268 @@ msgstr "Ман мефаҳмам, ки ин файлҳо ва пойгоҳи до
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Ман мефаҳмам, ки ин амал файлҳо ва пойгоҳи додаҳои ин сомонаро бо файлҳо ва пойгоҳи додаҳои нусхаи эҳтиётӣ иваз мекунад. Файлҳое, ки дар нусхаи эҳтиётӣ нестанд, нигоҳ дошта мешаванд."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "Агар ин сомона аз кор монад ҳам, шумо метавонед нусхаи эҳтиётӣ-ро бе WordPress кушоед: ҷузвдони нусхаи эҳтиётӣ-ро аз анбор-и худ нусхабардорӣ кунед ва истихроҷкунандаи мустақили %1$s-ро бо PHP дар дилхоҳ компютер иҷро кунед, масалан %2$s. Он нусхаҳои эҳтиётӣ-и рамзгузоришуда ва афзояндаро дастгирӣ мекунад."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "Фаъолияти охирин"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Нусхаи эҳтиётӣ"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "Барқароркунӣ / воридот"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s файл сарфи назар шуд"
+msgstr[1] "%s файл сарфи назар шуд"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Ин файлҳо хонда нашуданд, бинобар ин онҳо дар ин нусхаи эҳтиётӣ нестанд. Одатан, иҷозатҳои онҳо монеи хондани онҳо аз ҷониби WordPress мешаванд ё онҳо ҳангоми иҷрои нусхабардорӣ нест карда шудаанд. Аз мизбони худ хоҳиш намоед (ё мудири файлҳои худро истифода баред), то онҳоро барои хондани веб-сервер дастрас созад, сипас дубора нусхаи эҳтиётӣ гиред."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "Ва боз %s файли дигар."
+msgstr[1] "Ва боз %s файли дигар."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "Дар ҳоли иҷро"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Анбори шумо"
+msgstr[1] "Ҷойгиршавиҳои анбори Шумо"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Ҳанӯз анборе нест. Дар зер интихоб кунед, ки нусхаҳои эҳтиётии шумо ба куҷо мераванд."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "Омода"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "Пайваст нест"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "Пайваст шавед"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "Санҷиш"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "Вироиш"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "Нест кардан"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "Илова кардани анборгоҳ"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Нусхаҳои эҳтиётӣ ба як макони нигоҳдорӣ мераванд. Барои истифодаи дигараш, маълумоти болоро таҳрир кунед ё нест намоед."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "Навъи захирагоҳ"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "Ном (барои шумо)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "Провайдер"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "ID-и ҳисоби Cloudflare"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "Суроғаи нуқтаи ниҳоӣ"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "Минтақа"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "Бакет"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "Идентификатори калиди дастрасӣ"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "Калиди дастрасии махфӣ"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "Барои нигоҳ доштани калиди сабтшуда холӣ гузоред"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Барои Cloudflare R2: дар панели идораи Cloudflare R2-ро кушоед, сатил (bucket) созед, сипас ба “Manage R2 API tokens” гузаред → барои он сатил нишонае бо иҷозати Object Read & Write созед ва шиносаи калиди дастрасӣ (access key id) ва калиди махфиро ба ин ҷо нусхабардорӣ намоед."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Калиди барномаи Dropbox"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Дар dropbox.com/developers/apps (Scoped access, App folder) бо иҷозатҳои files.content.read, files.content.write ва files.metadata.read як барнома созед ва App key-и онро ба ин ҷо нусхабардорӣ кунед. Сабт кунед, сипас Пайваст карданро зер кунед."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "ID-и мизоҷи OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "Сирри мизоҷи OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "Барои нигоҳ доштани сирри захирашуда холӣ гузоред"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Дар Google Cloud Console, Google Drive API-ро фаъол созед, сипас муштарии OAuth-и намуди «Web application»-ро бо ин нишонӣ ҳамчун URI-и ваколатдори боздиҳӣ эҷод кунед:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Захира кунед ва сипас «Пайваст шудан»-ро пахш намоед. Васлкунак танҳо файлҳоеро мебинад, ки худаш эҷод кардааст."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "Ҷузвдони дохили анбор (ихтиёрӣ)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "Сарфаи фазои нигоҳдорӣ"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "Воридоти нусхаи эҳтиётӣ аз дигар васлкунак ё мизбон"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Сомонаро аз нусхаи эҳтиётие, ки тавассути UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate ё дигар архиви zip/tar-и сомонаи WordPress бо партови .sql-и он сохта шудааст, ворид кунед. Мундариҷа ба wp-content ворид мешавад ва пойгоҳи додаҳо пойгоҳи додаҳои ин сомонаро иваз мекунад; суроғаҳо ба таври худкор ба суроғаҳои ин сомона иваз карда мешаванд."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "Аз компютери худ боргузорӣ кунед"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Ҳамаи файлҳои нусхаи эҳтиётиро якбора интихоб кунед (UpdraftPlus якчанд файл эҷод мекунад). Файлҳои калон қисм-қисм фиристода мешаванд, бинобар ин маҳдудияти боркунии хостинги шумо татбиқ намегардад."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "Ё аз пайвандҳо (Google Drive, Dropbox ё дигар нишонии боргирӣ)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Дар ҳар сатр як пайванд. Барои Google Drive ва Dropbox, файлро бо «ҳар касе, ки пайванд дорад» мубодила кунед ва он пайвандро гузоред; пас аз он мубодиларо дубора хомӯш кунед."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "Ё файле, ки аллакай дар ин сервер мавҷуд аст"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Бойгониҳоро тавассути FTP ё мудири файлҳои мизбони худ ба %s боргузорӣ намоед ва ин саҳифаро аз нав бор кунед."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "Ё коди ҷойгиркунӣ аз сомонаи дигар"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Агар сомонаи дигар ба Шумо рамзи густариши Zinn® Backups-ро дода бошад, онро дар ин ҷо гузоред, то он нусхаи эҳтиётиро бе мубодилаи калидҳои нигоҳдории он ба ин сомона нусхабардорӣ кунед. Рамз танҳо чанд соат кор мекунад; бо он мисли парол муносибат кунед."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Ибораи рамзӣ (танҳо дар сурате, ки он нусхаи эҳтиётӣ рамзгузорӣ шуда бошад)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "Воридот"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Ман мефаҳмам, ки воридот муҳтаво ва пойгоҳи додаҳои ин сомонаро иваз мекунад. Пас аз он, бо ҳисоби сомонаи воридшуда ворид шавед."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Ба хостинги Zinn® мегузаред?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® метавонад сомонаи шуморо аз мизбони пешинаатон кӯчонад. Агар мизбони пешина ба шумо дастрасӣ ба FTP, SSH ё панели идоракуниро надиҳад, Zinn® Migrate-ро дар сомонаи пешина насб кунед; он як бойгоние месозад, ки шумо метавонед онро дар ин ҷо ворид кунед ё ба Zinn® супоред."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "Ба нусхаи эҳтиётӣ чӣ дохил мешавад"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Файлҳои худи WordPress-ро дохил кунед (wp-admin, wp-includes). Одатан лозим нест: WordPress-ро ҳамеша метавон аз нав насб кард."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Инчунин ин ҷузвдонҳо ё файлҳоро сарфи назар кунед (дар як сатр яктогӣ, нисбат ба ҷузвдони WordPress)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Ҳамеша истисно мешаванд: кэшҳо, фазои муваққатии навсозӣ ва ҷузвдонҳои бойгонии худи дигар васлкунакҳои нусхабардорӣ:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "Андозаи ҳар як қисм (МБ)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Идома додани нусхабардории эҳтиётӣ ҳангоми хомӯш будани плагин"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Хомӯш аст, магар ин ки шумо онро фаъол созед. Нусхаҳои эҳтиётӣ, барқароркуниҳо ва фармонҳои WP-CLI-ро идома медиҳад, агар ин васлкунак хомӯш карда шавад ё пойгоҳи додаҳои барқароршуда онро дигар ҳамчун фаъол нишон надиҳад. Он боркунаки хурдеро истифода мебарад, ки шумо ба ҷузвдони васлкунакҳои must-use нусхабардорӣ мекунед."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Боркунанда ҳанӯз дар ҷои худ нест. Zinn® Backups худаш ба ҷузвдони плагинҳои ҳатмӣ наменависад: рамзи зеринро ба файли нав дар ин роҳ нусхабардорӣ намоед (WP-CLI онро бо чунин чоп мекунад: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "Танзимотро сабт кунед"
 
@@ -502,14 +662,16 @@ msgstr "Қисми нусхаи эҳтиётӣ сабт нашуд. Санҷед
 #, php-format
 msgid "%s file could not be read and is NOT in this backup. Usually its permissions stop WordPress reading it, or it was deleted while the backup ran. Ask your host (or use your file manager) to make it readable by the web server, then back up again."
 msgid_plural "%s files could not be read and are NOT in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
-msgstr[0] "Файли %s хонда нашуд ва дар ин нусхаи эҳтиётӣ мавҷуд НЕСТ. Одатан иҷозатҳои он ба хондани он тавассути WordPress монеъ мешаванд, ё он ҳангоми сохтани нусхаи эҳтиётӣ нест карда шудааст. Аз хостинги худ хоҳиш кунед (ё мудири файлҳои худро истифода баред), то онро барои сервери веб хонданибоб гардонад, сипас дубора нусхаи эҳтиётӣ бардоред."
+msgstr[0] "Файли %s хонда нашуд ва дар ин нусхаи эҳтиётӣ НЕСТ. Одатан иҷозатҳои он намегузоранд, ки WordPress онро бихонад ё ҳангоми иҷрои нусхабардории эҳтиётӣ нест карда шудааст. Аз мизбони худ хоҳиш кунед (ё мудири файлҳои худро истифода баред), то онро барои сервери веб қобили хондан гардонад, сипас дубора нусхаи эҳтиётӣ гиред."
+msgstr[1] "%s файл хонда нашуд ва дар ин нусхаи эҳтиётӣ НЕСТ. Одатан иҷозатҳои онҳо монеи хондани онҳо аз ҷониби WordPress мешаванд ё онҳо ҳангоми иҷрои нусхаи эҳтиётӣ нест карда шудаанд. Аз хостинги худ хоҳиш кунед (ё мудири файлҳои худро истифода баред), то онҳоро барои хондани веб-сервер дастрас кунад, сипас дубора нусхаи эҳтиётӣ гиред."
 
 #. translators: 1: comma-separated file paths, 2: number of further files not named.
 #: includes/class-archiver.php:195
 #, php-format
 msgid "Left out: %1$s (and %2$s more file)."
 msgid_plural "Left out: %1$s (and %2$s more files)."
-msgstr[0] "Берун монда: %1$s (ва боз %2$s парванда)."
+msgstr[0] "Партофта шуд: %1$s (ва боз %2$s файл)."
+msgstr[1] "Берун мондааст: %1$s (ва боз %2$s файл)."
 
 #. translators: %s: comma-separated file paths.
 #: includes/class-archiver.php:201
@@ -581,14 +743,16 @@ msgstr "Пойгоҳи додаҳо: %1$d ҷадвал, %2$s сатр, %3$s фи
 #, php-format
 msgid "Backup complete: %1$s stored in %2$d destination."
 msgid_plural "Backup complete: %1$s stored in %2$d destinations."
-msgstr[0] "Нусхабардорӣ анҷом ёфт: %1$s дар %2$d макони таъйиншуда нигоҳ дошта шуд."
+msgstr[0] "Нусхабардорӣ ба анҷом расид: %1$s дар %2$d макон нигоҳ дошта шуд."
+msgstr[1] "Нусхаи эҳтиётӣ ба анҷом расид: %1$s дар %2$d макон нигоҳ дошта шуд."
 
 #. translators: %s: number of files.
 #: includes/class-backup-job.php:485
 #, php-format
 msgid "%s file was left out because it could not be read; see Details."
 msgid_plural "%s files were left out because they could not be read; see Details."
-msgstr[0] "Файли %s баромада рафт, чунки он хонда нашуд; ба Бахши ҷузъиёт нигаред."
+msgstr[0] "%s файл сарфи назар карда шуд, зеро хонда нашуд; ба «Тафсилот» нигаред."
+msgstr[1] "%s файл партофта шуд, зеро хондани онҳо имконнопазир буд; Бахши «Тафсилот»-ро бинед."
 
 #: includes/class-backup-job.php:515
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
@@ -643,19 +807,19 @@ msgstr "%1$s аз таъйиноти %2$s нест карда шавад? Нус
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s аз таъиноти %2$s нест карда шуд."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "Боркунанда дар ҷои худ аст."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "Боркунанда нест карда шуд."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Истифода: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "Он тағйирёбандаи муҳит таъин нашудааст ё холӣ аст."
 
@@ -776,12 +940,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "Файли дигаре бо номи zinn-backups-loader.php аллакай дар ҷузвдони плагинҳои ҳатмӣ (must-use plugins) мавҷуд аст; он бетағйир боқӣ монд."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Рамзи боркунандаро ба файли нав дар %s нусхабардорӣ намоед (саҳифаи танзимот онро нишон медиҳад; WP-CLI онро бо ин фармон чоп мекунад: wp zinn-backups loader install)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "Боркунандаро нест кардан имконнопазир аст."
 
@@ -977,7 +1141,8 @@ msgstr "Аз ҷузвдони боргириҳо %1$d файл(ҳо), ки да�
 #, php-format
 msgid "%1$s file could not be overwritten because this site is not allowed to change it, and was left as it is: %2$s"
 msgid_plural "%1$s files could not be overwritten because this site is not allowed to change them, and were left as they are: %2$s"
-msgstr[0] "Файли %1$s рӯйнавис нашуд, зеро ин сомона иҷозати тағйир додани онро надорад ва он чуноне ҳаст боқӣ гузошта шуд: %2$s"
+msgstr[0] "Файли %1$s рӯйнавис нашуд, зеро ин сомона иҷозати тағйир додани онро надорад ва он бетағйир гузошта шуд: %2$s"
+msgstr[1] "%1$s файл рӯйнавис карда нашуданд, чунки ин сомона барои тағйир додани онҳо иҷозат надорад ва онҳо тавре ҳастанд боқӣ гузошта шуданд: %2$s"
 
 #. translators: %s: number of files.
 #: includes/class-restore-job.php:407

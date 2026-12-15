@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "ບໍ່ມີ manifest.json ໃນ %s. ດາວໂຫຼດໂຟນເດີການສຳຮອງຂໍ້ມູນທັງໝົດຈາກພື້ນທີ່ຈັດເກັບຂໍ້ມູນຂອງທ່ານ; ໂຟນເດີທີ່ບໍ່ມີ manifest ແມ່ນການສຳຮອງຂໍ້ມູນທີ່ຍັງບໍ່ສຳເລັດ."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s ບໍ່ແມ່ນມານີເຟສຂອງ Zinn® Backups."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "ການສຳຮອງຂໍ້ມູນນີ້ຖືກເຂົ້າລະຫັດໄວ້. ຕັ້ງຄ່າຕົວປ່ຽນສະພາບແວດລ້ອມ ZINN_BACKUPS_PASSPHRASE, ຫຼື ເປີດໃຊ້ງານເຄື່ອງມືແຍກຂໍ້ມູນໃນ terminal ເພື່ອພິມລະຫັດຜ່ານ."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "ວະລີຜ່ານການເຂົ້າລະຫັດ:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "ການສຳຮອງຂໍ້ມູນນີ້ຖືກເຂົ້າລະຫັດໄວ້ ແລະ PHP ນີ້ບໍ່ມີສ່ວນຂະຫຍາຍ sodium. ກະລຸນາເປີດໃຊ້ຕົວແຍກຂໍ້ມູນດ້ວຍ PHP ທີ່ມີ sodium (ມັນຖືກຕິດຕັ້ງມາພ້ອມຕັ້ງແຕ່ PHP 7.2)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s ບໍ່ແມ່ນໄຟລ໌ Zinn® Backups ທີ່ຖືກເຂົ້າລະຫັດໄວ້."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "ບໍ່ສາມາດຖອດລະຫັດ %s ໄດ້: ຂໍ້ຄວາມລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ ຫຼື ໄຟລ໌ເສຍຫາຍ."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s ບໍ່ສົມບູນ: ກະລຸນາດາວໂຫຼດອີກຄັ້ງ."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%1$s ຂາດຫາຍໄປຈາກ %2$s. ດາວໂຫຼດມັນຈາກ ພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ຂອງທ່ານໄປໃສ່ໂຟນເດີນັ້ນ ແລ້ວເປີດໃຊ້ຕົວແຍກຂໍ້ມູນອີກຄັ້ງ."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s ບໍ່ກົງກັບ checksum ໃນ manifest: ກະລຸນາດາວໂຫຼດໃໝ່ອີກຄັ້ງ."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "PHP ນີ້ບໍ່ສາມາດອ່ານໄຟລ໌ທີ່ຖືກບີບອັດໄດ້ (zlib ຂາດຫາຍໄປ), ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດອ່ານດັດຊະນີການສຳຮອງຂໍ້ມູນໄດ້."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "PHP ນີ້ບໍ່ມີສ່ວນຂະຫຍາຍ zip. ຕິດຕັ້ງ php-zip (ຫຼື ໃຊ້ PHP ທີ່ມີມັນ) ແລະ ເປີດໃຊ້ຕົວສະກັດອີກຄັ້ງ."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s ບໍ່ແມ່ນໄຟລ໌ zip ທີ່ສາມາດອ່ານໄດ້: ກະລຸນາດາວໂຫຼດອີກຄັ້ງ."
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for lo: ['backup'] -> []
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for lo: ['backup', 'destination', 'path'] -> []
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "ການສຳຮອງຂໍ້ມູນ %1$s (%2$s), ສ້າງເມື່ອ %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "ເວັບໄຊ: %1$s (WordPress %2$s, ຄຳນຳໜ້າຕາຕະລາງ %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "ໄຟລ໌: %1$d ໃນ %2$d ສ່ວນ; ເຂົ້າລະຫັດ: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "ບໍ່"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "ແມ່ນ"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "ຍັງຕ້ອງການໂຟນເດີການສຳຮອງຂໍ້ມູນກ່ອນໜ້າ %s ຢູ່ຂ້າງອັນນີ້ເຊັ່ນກັນ."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d ໄຟລ໌, ບວກກັບຖານຂໍ້ມູນ."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "ບໍ່ສາມາດສ້າງປາຍທາງ %s ໄດ້."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%1$s ຂາດຫາຍໄປຈາກ %2$s."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "PHP ນີ້ບໍ່ສາມາດອ່ານໄຟລ໌ທີ່ຖືກບີບອັດໄດ້ (ບໍ່ມີ zlib), ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດແຕກຖານຂໍ້ມູນອອກມາໄດ້."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "ຂຽນຖານຂໍ້ມູນໃສ່ %s ແລ້ວ"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "%d ໄຟລ໌ທີ່ມີເສັ້ນທາງທີ່ບໍ່ປອດໄພບໍ່ໄດ້ຖືກຂຽນ."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "ຂຽນ %1$d ໄຟລ໌ລົງໃນ %2$s ແລ້ວ"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "ກຳລັງເຮັດວຽກ…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "ສຳເລັດແລ້ວ"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "ຫຼົ້ມເຫຼວ"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "ຍົກເລີກແລ້ວ"
 
@@ -185,19 +337,19 @@ msgstr "ສິ່ງທີ່ຈະສຳຮອງຂໍ້ມູນ"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "ໄຟລ໌ ແລະ ຖານຂໍ້ມູນ"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "ຖານຂໍ້ມູນເທົ່ານັ້ນ"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "ສະເພາະໄຟລ໌"
 
@@ -233,259 +385,265 @@ msgstr "ຂ້າພະເຈົ້າເຂົ້າໃຈວ່າສິ່ງ
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "ຂ້ອຍເຂົ້າໃຈວ່ານີ້ຈະແທນທີ່ໄຟລ໌ ແລະ ຖານຂໍ້ມູນຂອງເວັບໄຊນີ້ດ້ວຍໄຟລ໌ ແລະ ຖານຂໍ້ມູນຂອງການສຳຮອງຂໍ້ມູນ. ໄຟລ໌ທີ່ບໍ່ມີຢູ່ໃນການສຳຮອງຂໍ້ມູນຈະຖືກເກັບຮັກສາໄວ້."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "ຖ້າ ເວັບໄຊ ນີ້ໃຊ້ການບໍ່ໄດ້, ທ່ານຍັງສາມາດເປີດ ການສຳຮອງຂໍ້ມູນ ໄດ້ໂດຍບໍ່ຕ້ອງມີ WordPress: ສຳເນົາໂຟນເດີ ການສຳຮອງຂໍ້ມູນ ຈາກ ພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ຂອງທ່ານ ແລະ ເປີດໃຊ້ຕົວແຍກໄຟລ໌ແບບສະແຕນອາໂລນ %1$s ດ້ວຍ PHP ໃນຄອມພິວເຕີໃດກໍໄດ້, ຕົວຢ່າງ %2$s. ມັນຮອງຮັບ ການສຳຮອງຂໍ້ມູນ ທີ່ເຂົ້າລະຫັດໄວ້ ແລະ ແບບເພີ່ມຂຶ້ນ."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "ກິດຈະກຳຫຼ້າສຸດ"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "ສຳຮອງຂໍ້ມູນ"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "ກູ້ຄືນ / ນຳເຂົ້າ"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "ຂ້າມ %s ໄຟລ໌"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "ບໍ່ສາມາດອ່ານໄຟລ໌ເຫຼົ່ານີ້ໄດ້, ດັ່ງນັ້ນພວກມັນຈຶ່ງບໍ່ມີຢູ່ໃນການສຳຮອງຂໍ້ມູນນີ້. ໂດຍປົກກະຕິແລ້ວ ການອະນຸຍາດຂອງພວກມັນຈະຂັດຂວາງ WordPress ບໍ່ໃຫ້ນຳອ່ານ, ຫຼື ພວກມັນຖືກລຶບອອກໃນຂະນະທີ່ກຳລັງສຳຮອງຂໍ້ມູນ. ຂໍໃຫ້ໂຮສຂອງທ່ານ (ຫຼື ໃຊ້ຕົວຈັດການໄຟລ໌ຂອງທ່ານ) ເຮັດໃຫ້ເວັບເຊີບເວີສາມາດອ່ານພວກມັນໄດ້, ຈາກນັ້ນໃຫ້ສຳຮອງຂໍ້ມູນອີກຄັ້ງ."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "ແລະ ອີກ %s ໄຟລ໌."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "ກຳລັງເຮັດວຽກ"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "ບ່ອນເກັບຂໍ້ມູນຂອງທ່ານ"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "ຍັງບໍ່ມີບ່ອນຈັດເກັບເທື່ອ. ເລືອກບ່ອນທີ່ຈະບັນທຶກຂໍ້ມູນສຳຮອງຂອງທ່ານຢູ່ລຸ່ມນີ້."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "ພ້ອມແລ້ວ"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "ບໍ່ໄດ້ເຊື່ອມຕໍ່"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "ເຊື່ອມຕໍ່"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "ທົດສອບ"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "ແກ້ໄຂ"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "ເອົາອອກ"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "ເພີ່ມພື້ນທີ່ຈັດເກັບຂໍ້ມູນ"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "ການສຳຮອງຂໍ້ມູນຈະໄປຍັງບ່ອນຈັດເກັບຂໍ້ມູນດຽວ. ເພື່ອໃຊ້ບ່ອນອື່ນ, ໃຫ້ແກ້ໄຂ ຫຼື ລຶບບ່ອນຢູ່ຂ້າງເທິງອອກ."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "ປະເພດບ່ອນຈັດເກັບຂໍ້ມູນ"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "ຊື່ (ສຳລັບທ່ານ)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "ຜູ້ໃຫ້ບໍລິການ"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "ID ບັນຊີ Cloudflare"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "ທີ່ຢູ່ຈຸດເຊື່ອມຕໍ່"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "ພາກພື້ນ"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "ຖັງ"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "ID ລະຫັດການເຂົ້າເຖິງ"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "ກະແຈເຂົ້າເຖິງລັບ"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "ປະຫວ່າງໄວ້ເພື່ອຮັກສາຄີທີ່ບັນທຶກໄວ້"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "ສຳລັບ Cloudflare R2: ໃນໜ້າຄວບຄຸມ Cloudflare ໃຫ້ເປີດ R2, ສ້າງ bucket, ຈາກນັ້ນ “Manage R2 API tokens” → ສ້າງ token ທີ່ມີ Object Read & Write ສຳລັບ bucket ນັ້ນ, ແລະ ສຳເນົາ access key id ແລະ secret ໃສ່ບ່ອນນີ້."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "ຄີແອັບ Dropbox"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "ສ້າງແອັບຢູ່ dropbox.com/developers/apps (Scoped access, App folder) ພ້ອມກັບການອະນຸຍາດ files.content.read, files.content.write ແລະ files.metadata.read, ແລ້ວສຳເນົາ App key ຂອງມັນໃສ່ບ່ອນນີ້. ບັນທຶກ, ຈາກນັ້ນກົດ Connect."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "ID ລູກຄ້າ OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "ລະຫັດລັບລູກຄ້າ OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "ປະຫວ່າງໄວ້ເພື່ອຮັກສາຄວາມລັບທີ່ບັນທຶກໄວ້"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "ໃນ Google Cloud Console, ໃຫ້ເປີດໃຊ້ Google Drive API, ຈາກນັ້ນສ້າງ OAuth client ປະເພດ \"Web application\" ໂດຍໃຊ້ທີ່ຢູ່ນີ້ເປັນ URI ປ່ຽນເສັ້ນທາງທີ່ໄດ້ຮັບອະນຸຍາດ:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "ບັນທຶກ, ຈາກນັ້ນກົດ ເຊື່ອມຕໍ່. ປລັກອິນຈະເຫັນສະເພາະໄຟລ໌ທີ່ມັນສ້າງຂຶ້ນເອງເທົ່ານັ້ນ."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "ໂຟນເດີພາຍໃນບ່ອນຈັດເກັບຂໍ້ມູນ (ເລືອກໄດ້)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "ປະຢັດພື້ນທີ່ຈັດເກັບຂໍ້ມູນ"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "ນຳເຂົ້າການສຳຮອງຂໍ້ມູນຈາກປລັກອິນ ຫຼື ໂຮສຕ໌ອື່ນ"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "ນຳເຂົ້າເວັບໄຊຈາກການສຳຮອງຂໍ້ມູນທີ່ສ້າງຂຶ້ນໂດຍ UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, ຫຼື ໄຟລ໌ zip/tar ໃດໜຶ່ງຂອງເວັບໄຊ WordPress ພ້ອມກັບ .sql dump ຂອງມັນ. ເນື້ອຫາຈະເຂົ້າໄປໃນ wp-content ແລະຖານຂໍ້ມູນຈະປ່ຽນແທນຂອງເວັບໄຊນີ້; ທີ່ຢູ່ຈະຖືກປ່ຽນເປັນຂອງເວັບໄຊນີ້ໂດຍອັດຕະໂນມັດ."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "ອັບໂຫຼດຈາກຄອມພິວເຕີຂອງທ່ານ"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "ເລືອກທຸກໄຟລ໌ຂອງການສຳຮອງຂໍ້ມູນພ້ອມກັນໃນຄັ້ງດຽວ (UpdraftPlus ສ້າງຂຶ້ນຫຼາຍໄຟລ໌). ໄຟລ໌ຂະໜາດໃຫຍ່ຈະຖືກສົ່ງເປັນສ່ວນນ້ອຍໆ, ດັ່ງນັ້ນຂີດຈຳກັດການອັບໂຫຼດຂອງໂຮສຕ໌ຂອງທ່ານຈຶ່ງບໍ່ມີຜົນນຳໃຊ້."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "ຫຼື ຈາກລິ້ງ (Google Drive, Dropbox ຫຼື ທີ່ຢູ່ດາວໂຫຼດໃດກໍໄດ້)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "ໜຶ່ງລິ້ງຕໍ່ແຖວ. ສຳລັບ Google Drive ແລະ Dropbox, ໃຫ້ແບ່ງປັນໄຟລ໌ກັບ \"ທຸກຄົນທີ່ມີລິ້ງ\" ແລະ ວາງລິ້ງນັ້ນ; ປິດການແບ່ງປັນອີກຄັ້ງໃນພາຍຫຼັງ."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "ຫຼື ໄຟລ໌ທີ່ມີຢູ່ແລ້ວໃນເຊີບເວີນີ້"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "ອັບໂຫຼດບ່ອນຈັດເກັບຜ່ານ FTP ຫຼື ຕົວຈັດການໄຟລ໌ຂອງໂຮສຕ໌ຂອງທ່ານໃສ່ %s ແລະ ໂຫຼດໜ້ານີ້ຄືນໃໝ່."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "ຫຼື ລະຫັດການນຳໃຊ້ຈາກເວັບໄຊອື່ນ"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "ຖ້າເວັບໄຊອື່ນໃຫ້ລະຫັດນຳໃຊ້ Zinn® Backups ແກ່ທ່ານ, ໃຫ້ວາງມັນໃສ່ທີ່ນີ້ເພື່ອສຳເນົາການສຳຮອງຂໍ້ມູນນັ້ນມາຍັງເວັບໄຊນີ້ໂດຍບໍ່ຕ້ອງແບ່ງປັນລະຫັດບ່ອນຈັດເກັບຂໍ້ມູນຂອງມັນ. ລະຫັດໃຊ້ໄດ້ສອງສາມຊົ່ວໂມງ; ໃຫ້ປະຕິບັດກັບມັນຄືກັບລະຫັດຜ່ານ."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "ວະລີລະຫັດຜ່ານ (ສະເພາະກໍລະນີທີ່ການສຳຮອງຂໍ້ມູນນັ້ນຖືກເຂົ້າລະຫັດໄວ້ເທົ່ານັ້ນ)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "ນຳເຂົ້າ"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "ຂ້ອຍເຂົ້າໃຈວ່າການນຳເຂົ້າຈະປ່ຽນແທນເນື້ອຫາ ແລະ ຖານຂໍ້ມູນຂອງເວັບໄຊນີ້. ຫຼັງຈາກນັ້ນ, ໃຫ້ເຂົ້າສູ່ລະບົບດ້ວຍບັນຊີຈາກເວັບໄຊທີ່ນຳເຂົ້າ."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "ກຳລັງຍ້າຍໄປໃຊ້ບໍລິການໂຮສຕິ້ງ Zinn® ແມ່ນບໍ?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® ສາມາດຍ້າຍເວັບໄຊຂອງທ່ານຈາກໂຮສເກົ່າໃຫ້ທ່ານໄດ້. ຖ້າໂຮສເກົ່າຂອງທ່ານບໍ່ໃຫ້ສິດເຂົ້າເຖິງ FTP, SSH ຫຼື ແຜງຄວບຄຸມແກ່ທ່ານ, ໃຫ້ຕິດຕັ້ງ Zinn® Migrate ຢູ່ເວັບໄຊເກົ່າ; ມັນຈະສ້າງໄຟລ໌ຈັດເກັບອັນດຽວທີ່ທ່ານສາມາດນຳເຂົ້າຢູ່ນີ້ ຫຼື ສົ່ງໃຫ້ Zinn® ໄດ້."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "ສິ່ງທີ່ລວມຢູ່ໃນການສຳຮອງຂໍ້ມູນ"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "ຮວມໄຟລ໌ຂອງ WordPress ເອງ (wp-admin, wp-includes). ໂດຍປົກກະຕິແລ້ວບໍ່ຈຳເປັນ: WordPress ສາມາດຕິດຕັ້ງໃໝ່ໄດ້ຕະຫຼອດເວລາ."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "ຍົກເວັ້ນໂຟນເດີ ຫຼື ໄຟລ໌ເຫຼົ່ານີ້ເຊັ່ນກັນ (ແຖວລະໜຶ່ງ, ທຽບກັບໂຟນເດີ WordPress)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "ຖືກຍົກເວັ້ນສະເໝີ: ແຄຊ໌, ພື້ນທີ່ຊົ່ວຄາວສຳລັບການອັບເດດ ແລະ ໂຟນເດີຈັດເກັບຂອງປລັກອິນສຳຮອງຂໍ້ມູນອື່ນໆ:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "ຂະໜາດຂອງແຕ່ລະສ່ວນ (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ສືບຕໍ່ສຳຮອງຂໍ້ມູນໄວ້ເມື່ອປລັກອິນຖືກປິດ"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "ປິດຢູ່ ເວັ້ນເສຍແຕ່ທ່ານຈະເປີດມັນ. ຮັກສາການສຳຮອງຂໍ້ມູນ, ການກູ້ຄືນ ແລະ ຄຳສັ່ງ WP-CLI ໃຫ້ເຮັດວຽກຕໍ່ໄປ ຖ້າປລັກອິນນີ້ຖືກປິດໄວ້, ຫຼື ຖ້າຖານຂໍ້ມູນທີ່ກູ້ຄືນມາບໍ່ໄດ້ລະບຸວ່າມັນເປີດໃຊ້ງານຢູ່ຕໍ່ໄປ. ມັນໃຊ້ຕົວໂຫຼດຂະໜາດນ້ອຍທີ່ທ່ານສຳເນົາໃສ່ໃນໂຟນເດີປລັກອິນ must-use."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "ຕົວໂຫຼດຍັງບໍ່ທັນຢູ່ໃນຕຳແໜ່ງ. Zinn® Backups ບໍ່ໄດ້ຂຽນໃສ່ໂຟນເດີປລັກອິນທີ່ຈຳເປັນຕ້ອງໃຊ້ດ້ວຍຕົວມັນເອງ: ສຳເນົາລະຫັດລຸ່ມນີ້ໃສ່ໄຟລ໌ໃໝ່ຕາມເສັ້ນທາງນີ້ (WP-CLI ສະແດງຜົນມັນດ້ວຍ: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "ບັນທຶກການຕັ້ງຄ່າ"
 
@@ -643,19 +801,19 @@ msgstr "ລຶບ %1$s ອອກຈາກປາຍທາງ %2$s ບໍ່? ກ�
 msgid "Removed %1$s from destination %2$s."
 msgstr "ລຶບ %1$s ອອກຈາກປາຍທາງ %2$s ແລ້ວ."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "ຕົວໂຫຼດຢູ່ໃນຕຳແໜ່ງແລ້ວ."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "ຕົວໂຫຼດຖືກລຶບອອກແລ້ວ."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "ວິທີໃຊ້: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "ຕົວແປສະພາບແວດລ້ອມນັ້ນບໍ່ໄດ້ຖືກຕັ້ງຄ່າ ຫຼື ຫວ່າງເປົ່າ."
 
@@ -776,12 +934,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "ມີໄຟລ໌ອື່ນທີ່ມີຊື່ວ່າ zinn-backups-loader.php ຢູ່ໃນໂຟນເດີ must-use plugins ແລ້ວ; ມັນຖືກປະໄວ້ຄືເກົ່າໂດຍບໍ່ມີການປ່ຽນແປງ."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "ສຳເນົາລະຫັດຕົວໂຫລດລົງໃນໄຟລ໌ໃໝ່ທີ່ %s (ໜ້າການຕັ້ງຄ່າສະແດງມັນ; WP-CLI ພິມມັນດ້ວຍ: wp zinn-backups loader install)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "ບໍ່ສາມາດລຶບຕົວໂຫລດໄດ້."
 

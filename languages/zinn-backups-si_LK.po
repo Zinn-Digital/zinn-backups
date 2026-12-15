@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "%s හි manifest.json නොමැත. ඔබගේ ආචයනයෙන් සම්පූර්ණ උපස්ථ ෆෝල්ඩරය බාගන්න; manifest රහිත ෆෝල්ඩරයක් යනු අසම්පූර්ණ උපස්ථයකි."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s යනු Zinn® Backups ප්‍රකාශනයක් නොවේ."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "මෙම උපස්ථය සංකේතනය කර ඇත. ZINN_BACKUPS_PASSPHRASE පරිසර විචල්‍යය සකසන්න, නැතහොත් මුරපද වැකිය ටයිප් කිරීමට ටර්මිනලයක නිස්සාරකය ක්‍රියාත්මක කරන්න."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "ගුප්තකේතන මුරවැකිය:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "මෙම උපස්ථය සංකේතනය කර ඇති අතර මෙම PHP සතුව sodium දිගුවක් නොමැත. sodium ඇති PHP එකක් සමඟ එක්ස්ට්‍රැක්ටරය ධාවනය කරන්න (එය PHP 7.2 සිට සවි කර ඇත)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s සංකේතනය කළ Zinn® Backups ගොනුවක් නොවේ."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "%s විකේතනය කිරීමට නොහැකි විය: මුරවැකිය වැරදියි හෝ ගොනුව හානි වී ඇත."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s අසම්පූර්ණයි: කරුණාකර එය නැවත බාගන්න."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%2$s වෙතින් %1$s අස්ථානගත වී ඇත. එය ඔබගේ ආචයනය වෙතින් එම ෆෝල්ඩරයට බාගත කර නැවත එක්ස්ට්‍රැක්ටරය ක්‍රියාත්මක කරන්න."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s මැනිෆෙස්ට් හි ඇති පිරික්සුම් එකතුව (checksum) සමඟ නොගැළපේ: කරුණාකර එය නැවත බාගන්න."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "මෙම PHP වලට සම්පීඩිත ගොනු කියවිය නොහැක (zlib නොමැත), එබැවින් උපස්ථයේ සුචිය කියවිය නොහැකි විය."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "මෙම PHP හි zip දිගුව නොමැත. php-zip ස්ථාපනය කරන්න (හෝ එය ඇති PHP එකක් භාවිතා කරන්න) සහ නිස්සාරකය නැවත ධාවනය කරන්න."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s කියවිය හැකි zip ගොනුවක් නොවේ: කරුණාකර එය නැවත බාගන්න."
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for si: ['backup'] -> []
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for si: ['backup', 'destination', 'path'] -> []
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "උපස්ථය %1$s (%2$s), %3$s සාදන ලදී"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "අඩවිය: %1$s (WordPress %2$s, වගු උපසර්ගය %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "ගොනු: කොටස් %2$d කින් %1$d; සංකේතනය කර ඇත: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "නැත"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "ඔව්"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "මෙයට අමතරව මීට පෙර පැවති %s උපස්ථ ෆෝල්ඩරයද මේ අසල තිබිය යුතුය."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "ගොනු %dක්, තවද දත්ත සමුදාය."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "%s ගමනාන්තය සෑදීමට නොහැකි විය."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%2$s වෙතින් %1$s අස්ථානගත වී ඇත."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "මෙම PHP වලට සම්පීඩිත ගොනු කියවිය නොහැක (zlib අස්ථානගත වී ඇත), එබැවින් දත්ත සමුදාය උපුටා ගැනීමට නොහැකි විය."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "දත්ත සමුදාය %s වෙත ලියන ලදී"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "අනාරක්ෂිත පෙතක් සහිත %d ගොනු ලියැවුණේ නැත."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "ගොනු %1$d ක් %2$s වෙත ලියන ලදි"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "ක්‍රියාත්මක වෙමින් පවතී…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "අවසන් විය"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "අසාර්ථක විය"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "අවලංගු කරන ලදි"
 
@@ -185,19 +337,19 @@ msgstr "බැකප් කළ යුත්තේ මොනවාද"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "ගොනු සහ දත්ත සමුදාය"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "දත්ත සමුදාය පමණි"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "ගොනු පමණි"
 
@@ -233,262 +385,268 @@ msgstr "මෙමගින් මෙම වෙබ් අඩවියේ ගො�
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "මෙමගින් මෙම අඩවියේ ගොනු සහ දත්ත සමුදාය උපස්ථයේ ඇති ඒවා මගින් ප්‍රතිස්ථාපනය වන බව මම වටහා ගතිමි. උපස්ථයේ නොමැති ගොනු එලෙසම තබා ගනු ඇත."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "මෙම අඩවිය කවදා හෝ අක්‍රිය වුවහොත්, ඔබට තවමත් WordPress නොමැතිව උපස්ථයක් විවෘත කළ හැක: ඔබගේ ආචයනය වෙතින් උපස්ථ ෆෝල්ඩරය පිටපත් කර ඕනෑම පරිගණකයක PHP සමඟ ස්වාධීන නිස්සාරකය (extractor) %1$s ධාවනය කරන්න, උදාහරණයක් ලෙස %2$s. එය සංකේතාංකනය කළ සහ වර්ධක උපස්ථ හසුරුවයි."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "මෑතකාලීන ක්‍රියාකාරකම්"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "උපස්ථය"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "ප්‍රතිසාධනය / ආයාත කරන්න"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s ගොනුව මඟ හැරිණි"
 msgstr[1] "ගොනු %sක් ඉවත් කර ඇත"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "මෙම ගොනු කියවිය නොහැකි වූ බැවින් ඒවා මෙම උපස්ථයේ අඩංගු නොවේ. සාමාන්‍යයෙන් ඒවායේ අවසර මඟින් WordPress ඒවා කියවීම වළක්වයි, නැතහොත් උපස්ථය ක්‍රියාත්මක වන අතරතුර ඒවා මකා දමා ඇත. වෙබ් සේවාදායකයට ඒවා කියවිය හැකි වන පරිදි සකසන ලෙස ඔබේ සත්කාරකයාගෙන් ඉල්ලන්න (නැතහොත් ඔබේ ගොනු කළමනාකරු භාවිතා කරන්න), ඉන්පසු නැවත උපස්ථ කරන්න."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "සහ තවත් ගොනු %s."
 msgstr[1] "සහ තවත් ගොනු %sක්."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "ක්‍රියාත්මක වෙමින් පවතී"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "ඔබගේ ආචයනය"
 msgstr[1] "ඔබගේ ගබඩා ගමනාන්ත"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "තවමත් ආචයනයක් නැත. ඔබගේ උපස්ථ සුරැකිය යුතු ස්ථානය පහතින් තෝරන්න."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "සූදානම්"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "සම්බන්ධ වී නැත"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "සම්බන්ධ වන්න"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "පරීක්ෂාව"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "සංස්කරණය කරන්න"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "ඉවත් කරන්න"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "ආචයනය එක් කරන්න"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "උපස්ථ එක් ගබඩා ගමනාන්තයකට යයි. වෙනත් එකක් භාවිතා කිරීමට, ඉහත ඇති එක සංස්කරණය කරන්න හෝ ඉවත් කරන්න."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "ගබඩා වර්ගය"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "නම (ඔබ සඳහා)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "සපයන්නා"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "Cloudflare ගිණුම් හැඳුනුම්පත"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "අන්ත ලක්ෂ්‍ය ලිපිනය"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "කලාපය"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "බකට්"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "ප්‍රවේශ යතුරු හැඳුනුම්පත"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "රහස්‍ය ප්‍රවේශ යතුර"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "සුරකින ලද යතුර තබා ගැනීමට හිස්ව තබන්න"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2 සඳහා: Cloudflare පාලක පුවරුවේ R2 විවෘත කරන්න, බකට් එකක් සාදන්න, පසුව “Manage R2 API tokens” → එම බකට් එක සඳහා Object Read & Write සහිත ටෝකනයක් සාදා, ප්‍රවේශ යතුරු හැඳුනුම්පත (access key id) සහ රහස්‍යය (secret) මෙහි පිටපත් කරන්න."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Dropbox යෙදුම් යතුර"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "dropbox.com/developers/apps (Scoped access, App folder) හි files.content.read, files.content.write සහ files.metadata.read අවසරයන් සහිතව යෙදුමක් සාදා, එහි App key මෙහි පිටපත් කරන්න. සුරකින්න, ඉන්පසු Connect ඔබන්න."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "OAuth සේවාලාභී හැඳුනුම්පත"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "OAuth සේවාලාභී රහස"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "සුරකින ලද රහස තබා ගැනීමට හිස්ව තබන්න"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console තුළ, Google Drive API සබල කරන්න, ඉන්පසු මෙම ලිපිනය බලයලත් යළි-යොමු කිරීමේ URI ලෙස යොදා ගනිමින් \"Web application\" වර්ගයේ OAuth සේවාලාභියෙකු සාදන්න:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "සුරකින්න, ඉන්පසු සම්බන්ධ කරන්න ඔබන්න. ප්ලගිනයට පෙනෙන්නේ එය විසින් සාදන ලද ගොනු පමණි."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "ආචයනය තුළ ඇති ෆෝල්ඩරය (විකල්ප)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "ආචයනය ඉතිරි කරන්න"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "වෙනත් ප්ලගිනයකින් හෝ සත්කාරකයකින් උපස්ථයක් ආයාත කරන්න"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, හෝ එහි .sql ඩම්ප් එක සහිත WordPress අඩවියක ඕනෑම zip/tar සංරක්ෂිතයකින් සාදන ලද උපස්ථයකින් අඩවියක් රැගෙන එන්න. අන්තර්ගතය wp-content වෙත යන අතර දත්ත සමුදාය මෙම අඩවියේ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරයි; ලිපින ස්වයංක්‍රීයව මෙම අඩවියේ ලිපිනවලට වෙනස් වේ."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "ඔබගේ පරිගණකයෙන් උඩුගත කරන්න"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "උපස්ථයේ සෑම ගොනුවක්ම එකවර තෝරන්න (UpdraftPlus ගොනු කිහිපයක් සාදයි). විශාල ගොනු කුඩා කොටස් වශයෙන් යවනු ලැබේ, එබැවින් ඔබේ සත්කාරකයේ උඩුගත කිරීමේ සීමාව අදාළ නොවේ."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "හෝ සබැඳි වලින් (Google Drive, Dropbox හෝ ඕනෑම බාගැනීම් ලිපිනයක්)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "පේළියකට එක් සබැඳියක් බැගින්. Google Drive සහ Dropbox සඳහා, ගොනුව \"සබැඳිය ඇති ඕනෑම අයෙකු\" සමඟ බෙදාගෙන එම සබැඳිය අලවන්න; පසුව නැවත බෙදාගැනීම අක්‍රිය කරන්න."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "හෝ දැනටමත් මෙම සේවාදායකයේ ඇති ගොනුවක්"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "FTP හෝ ඔබේ සත්කාරකයේ ගොනු කළමනාකරු මඟින් ලේඛනාගාර %s වෙත උඩුගත කර මෙම පිටුව නැවත පූරණය කරන්න."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "හෝ වෙනත් අඩවියකින් යෙදවුම් කේතයක්"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "වෙනත් වෙබ් අඩවියකින් ඔබට Zinn® Backups යෙදවුම් කේතයක් (deploy code) ලබා දුන්නේ නම්, එහි ගබඩා යතුරු බෙදා නොගෙන එම උපස්ථය මෙම අඩවියට පිටපත් කිරීමට එය මෙහි අලවන්න. කේතයක් ක්‍රියාත්මක වන්නේ පැය කිහිපයක් පමණි; එය මුරපදයක් ලෙස සලකන්න."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "මුරවැකිය (එම උපස්ථය සංකේතනය කර ඇත්නම් පමණි)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "ආයාත කරන්න"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "ආයාත කිරීම මඟින් මෙම අඩවියේ අන්තර්ගතය සහ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරන බව මට වැටහේ. ඉන්පසු, ආයාත කළ අඩවියේ ගිණුමකින් පුරනය වන්න."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® සත්කාරකත්වය වෙත මාරු වෙනවාද?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® හට ඔබගේ පැරණි සත්කාරකයෙන් ඔබගේ වෙබ් අඩවිය ඔබ වෙනුවෙන් ගෙන යා හැක. ඔබගේ පැරණි සත්කාරකයෙන් ඔබට FTP, SSH හෝ පාලක පුවරු ප්‍රවේශය ලබා නොදෙන්නේ නම්, පැරණි වෙබ් අඩවියේ Zinn® Migrate ස්ථාපනය කරන්න; එය ඔබට මෙහි ආයාත කිරීමට හෝ Zinn® වෙත භාර දීමට හැකි එක් සංරක්ෂිතයක් සාදයි."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "උපස්ථයකට ඇතුළත් වන්නේ මොනවාද"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPress හිම ගොනු (wp-admin, wp-includes) ඇතුළත් කරන්න. සාමාන්‍යයෙන් අවශ්‍ය නොවේ: WordPress සැමවිටම නැවත ස්ථාපනය කළ හැක."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "මෙම ෆෝල්ඩර හෝ ගොනු ද බැහැර කරන්න (පේළියකට එකක්, WordPress ෆෝල්ඩරයට සාපේක්ෂව)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "සෑම විටම බැහැර කරනු ලැබේ: හැඹිලි, යාවත්කාලීන තාවකාලික ඉඩ, සහ අනෙකුත් උපස්ථ ප්ලගීනවලම සංරක්ෂිත ෆෝල්ඩර:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "එක් එක් කොටසේ ප්‍රමාණය (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ප්ලගිනය ක්‍රියාවිරහිත කර ඇති විටද උපස්ථ ධාවනය වෙමින් පවතින්න"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "ඔබ එය ක්‍රියාත්මක කරන තුරු අක්‍රියයි. මෙම ප්ලගිනය අක්‍රිය කර ඇත්නම්, හෝ ප්‍රතිසාධනය කළ දත්ත සමුදායක් එය තවදුරටත් සක්‍රිය ලෙස ලැයිස්තුගත නොකරන්නේ නම්, උපස්ථ, ප්‍රතිසාධන සහ WP-CLI විධානයන් අඛණ්ඩව ධාවනය කරයි. ඒ සඳහා ඔබ must-use ප්ලගීන ෆෝල්ඩරය තුළට පිටපත් කරන කුඩා ලෝඩරයක් භාවිත කරයි."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "පූරක තවමත් ස්ථානගත කර නොමැත. Zinn® Backups විසින් අනිවාර්ය ප්ලගීන (must-use plugins) ෆෝල්ඩරය වෙත ස්වයංක්‍රීයව ලියනු නොලැබේ: පහත කේතය මෙම පෙතෙහි නව ගොනුවකට පිටපත් කරන්න (WP-CLI මඟින් එය මුද්‍රණය කරන්නේ මෙසේය: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "සැකසුම් සුරකින්න"
 
@@ -650,19 +808,19 @@ msgstr "%2$s ගමනාන්තයෙන් %1$s ඉවත් කරන්න
 msgid "Removed %1$s from destination %2$s."
 msgstr "%2$s ගමනාන්තයෙන් %1$s ඉවත් කරන ලදී."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "පූරකය නියමිත ස්ථානයේ ඇත."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "පූරකය ඉවත් කරන ලදී."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "භාවිතය: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "එම පාරිසරික විචල්‍යය සකසා නැත හෝ හිස්ව පවතී."
 
@@ -783,12 +941,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "zinn-backups-loader.php නමින් තවත් ගොනුවක් අනිවාර්ය ප්ලගීන (must-use plugins) ෆෝල්ඩරය තුළ දැනටමත් පවතී; එය වෙනස් නොකර එලෙසම තබන ලදී."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "ලෝඩර් කේතය %s හි නව ගොනුවකට පිටපත් කරන්න (සැකසීම් පිටුව එය පෙන්වයි; WP-CLI එය මුද්‍රණය කරන්නේ: wp zinn-backups loader install මගිනි)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "පූරකය ඉවත් කිරීමට නොහැකි විය."
 

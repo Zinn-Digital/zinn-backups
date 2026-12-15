@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "Nessun manifest.json in %s. Scarica l'intera cartella del backup dal tuo spazio di archiviazione; una cartella senza manifesto è un backup incompleto."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s non è un manifest di Zinn® Backups."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "Questo backup è crittografato. Imposta la variabile d'ambiente ZINN_BACKUPS_PASSPHRASE oppure esegui l'estrattore in un terminale per digitare la passphrase."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "Passphrase di crittografia:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "Questo backup è crittografato e questo PHP non ha l'estensione sodium. Esegui l'estrattore con un PHP dotato di sodium (è integrato a partire da PHP 7.2)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s non è un file Zinn® Backups crittografato."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "Impossibile decifrare %s: la passphrase non è corretta o il file è danneggiato."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s è incompleto: scaricalo di nuovo."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%1$s manca da %2$s. Scaricalo dal tuo spazio di archiviazione in quella cartella ed esegui nuovamente l'estrattore."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s non corrisponde al checksum nel manifest: scaricalo di nuovo."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "Questo PHP non può leggere i file compressi (manca zlib), quindi non è stato possibile leggere l'indice del backup."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "Questo PHP non ha l'estensione zip. Installa php-zip (o usa un PHP che la contiene) ed esegui nuovamente l'estrattore."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s non è un file zip leggibile: scaricalo di nuovo."
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for it: ['backup'] -> ['cartella']
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for it: ['backup', 'destination', 'path'] -> ['cartella', 'destinazione', 'prefisso']
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "Backup %1$s (%2$s), creato il %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "Sito: %1$s (WordPress %2$s, prefisso tabella %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "File: %1$d in %2$d parti; crittografato: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "No"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "sì"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "Richiede inoltre la precedente cartella di backup %s accanto a questa."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d file, più il database."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "Impossibile creare la destinazione %s."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%1$s manca da %2$s."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "Questo PHP non può leggere i file compressi (zlib mancante), quindi non è stato possibile estrarre il database."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "Database scritto in %s"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "%d file con un percorso non sicuro non sono stati scritti."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "%1$d file scritti in %2$s"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "In corso…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "Completato"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "Non riuscito"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "Annullato"
 
@@ -185,19 +337,19 @@ msgstr "Cosa includere nel backup"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "File e database"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "Solo database"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "Solo file"
 
@@ -233,21 +385,27 @@ msgstr "Ho compreso che questo sostituirà i file e il database di questo sito c
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Ho compreso che questo sostituisce i file e il database di questo sito con quelli del backup. I file che non sono presenti nel backup vengono mantenuti."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "Se questo sito dovesse smettere di funzionare, puoi comunque aprire un backup senza WordPress: copia la cartella del backup dal tuo spazio di archiviazione ed esegui l'estrattore autonomo %1$s con PHP su qualsiasi computer, ad esempio %2$s. Gestisce backup crittografati e incrementali."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "Attività recente"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Backup"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "Ripristina / importa"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
@@ -255,12 +413,12 @@ msgstr[0] "%s file escluso"
 msgstr[1] "%s file esclusi"
 msgstr[2] "%s file esclusi"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Non è stato possibile leggere questi file, quindi non sono inclusi in questo backup. Di solito i loro permessi impediscono a WordPress di leggerli, oppure sono stati eliminati durante l'esecuzione del backup. Chiedi al tuo host (o usa il tuo file manager) di renderli leggibili dal server web, quindi esegui nuovamente il backup."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
@@ -268,230 +426,230 @@ msgstr[0] "E %s altro file."
 msgstr[1] "E altri %s file."
 msgstr[2] "E altri %s file."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "In esecuzione"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Il tuo spazio di archiviazione"
 msgstr[1] "Le tue destinazioni di archiviazione"
 msgstr[2] "Le tue destinazioni di archiviazione"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Nessuno spazio di archiviazione per ora. Scegli qui sotto dove andranno i tuoi backup."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "Pronto"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "Non connesso"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "Connetti"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "Testa"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "Modifica"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "Rimuovi"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "Aggiungi spazio di archiviazione"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "I backup vanno a una destinazione di archiviazione. Per usarne una diversa, modifica o rimuovi quella sopra."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "Tipo di archiviazione"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "Nome (per te)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "Fornitore"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "ID account Cloudflare"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "Indirizzo dell'endpoint"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "Regione"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "Bucket"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "ID chiave di accesso"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "Chiave di accesso segreta"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "Lascia vuoto per mantenere la chiave salvata"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Per Cloudflare R2: nella bacheca di Cloudflare apri R2, crea un bucket, poi “Manage R2 API tokens” → crea un token con Object Read & Write per quel bucket e copia qui l'access key id e il secret."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Chiave dell'app Dropbox"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Crea un'app su dropbox.com/developers/apps (Scoped access, App folder) con i permessi files.content.read, files.content.write e files.metadata.read e copia la sua App key qui. Salva, quindi premi Connect."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "ID client OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "Segreto client OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "Lascia vuoto per mantenere il segreto salvato"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "In Google Cloud Console, abilita l'API Google Drive API, quindi crea un client OAuth di tipo \"Web application\" con questo indirizzo come URI di reindirizzamento autorizzato:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Salva, poi premi Connetti. Il plugin vede solo i file che crea."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "Cartella all'interno dello spazio di archiviazione (facoltativo)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "Risparmia spazio di archiviazione"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "Importa un backup da un altro plugin o host"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Importa un sito da un backup creato da UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate o da qualsiasi archivio zip/tar di un sito WordPress con il relativo dump .sql. Il contenuto viene inserito in wp-content e il database sostituisce quello di questo sito; gli indirizzi vengono modificati automaticamente in quelli di questo sito."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "Carica dal tuo computer"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Scegli tutti i file del backup in una sola volta (UpdraftPlus ne crea diversi). I file di grandi dimensioni vengono inviati in piccole parti, quindi il limite di caricamento del tuo host non viene applicato."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "Oppure da link (Google Drive, Dropbox o qualsiasi indirizzo di download)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Un link per riga. Per Google Drive e Dropbox, condividi il file con \"chiunque abbia il link\" e incolla quel link; disattiva nuovamente la condivisione in seguito."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "Oppure un file già presente su questo server"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Carica gli archivi tramite FTP o il file manager del tuo hosting in %s e ricarica questa pagina."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "Oppure un codice di distribuzione da un altro sito"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Se un altro sito ti ha fornito un codice di deploy di Zinn® Backups, incollalo qui per copiare quel backup su questo sito senza condividere le relative chiavi di archiviazione. Il codice è valido per poche ore; trattalo come una password."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Passphrase (solo se quel backup è crittografato)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "Importa"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Ho compreso che l'importazione sostituisce i contenuti e il database di questo sito. Successivamente, accedi con un account del sito importato."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Stai passando all'hosting Zinn®?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® può trasferire il tuo sito dal tuo vecchio hosting per te. Se il tuo vecchio hosting non ti fornisce l'accesso FTP, SSH o al pannello di controllo, installa Zinn® Migrate sul vecchio sito; crea un unico archivio che puoi importare qui o consegnare a Zinn®."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "Cosa è incluso in un backup"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Includi i file propri di WordPress (wp-admin, wp-includes). Di solito non è necessario: WordPress può essere sempre reinstallato."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Escludi anche queste cartelle o file (uno per riga, relativo alla cartella di WordPress)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Sempre esclusi: cache, spazio temporaneo per gli aggiornamenti e le cartelle di archivio di altri plugin di backup:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "Dimensione di ciascuna parte (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Continua a eseguire i backup quando il plugin è disattivato"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Disattivato a meno che tu non lo attivi. Mantiene in esecuzione backup, ripristini e comandi WP-CLI se questo plugin è disattivato o se un database ripristinato non lo elenca più come attivo. Utilizza un piccolo loader che copi nella cartella dei plugin must-use."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Il loader non è ancora al suo posto. Zinn® Backups non scrive direttamente nella cartella dei plugin must-use: copia il codice sottostante in un nuovo file in questo percorso (WP-CLI lo stampa con: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "Salva impostazioni"
 
@@ -657,19 +815,19 @@ msgstr "Rimuovere %1$s dalla destinazione %2$s? I backup verso di essa verranno 
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s rimosso dalla destinazione %2$s."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "Il loader è a posto."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "Il loader è stato rimosso."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Uso: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "Quella variabile di ambiente non è impostata oppure è vuota."
 
@@ -790,12 +948,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "Un altro file denominato zinn-backups-loader.php è già presente nella cartella dei plugin indispensabili (must-use plugins); è stato lasciato inalterato."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Copia il codice del loader in un nuovo file in %s (la pagina delle impostazioni lo mostra; WP-CLI lo stampa con: wp zinn-backups loader install)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "Impossibile rimuovere il loader."
 

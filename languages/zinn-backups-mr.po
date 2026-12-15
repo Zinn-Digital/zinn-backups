@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "%s मध्ये manifest.json नाही. तुमच्या स्टोरेजमधून संपूर्ण बॅकअप फोल्डर डाउनलोड करा; manifest नसलेले फोल्डर हा अपूर्ण बॅकअप असतो."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s हे Zinn® Backups मॅनिफेस्ट नाही."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "हा बॅकअप एनक्रिप्ट केलेला आहे. ZINN_BACKUPS_PASSPHRASE एन्व्हायर्नमेंट व्हेरिएबल सेट करा, किंवा पासफ्रेज टाइप करण्यासाठी टर्मिनलमध्ये एक्स्ट्रॅक्टर चालवा."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "एनक्रिप्शन पासफ्रेज:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "हा बॅकअप एन्क्रिप्ट केलेला आहे आणि या PHP मध्ये कोणताही sodium विस्तार नाही. sodium असलेल्या PHP सह एक्स्ट्रॅक्टर चालवा (हे PHP 7.2 पासून अंतर्भूत आहे)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s ही एनक्रिप्ट केलेली Zinn® Backups फाइल नाही."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "%s डिक्रिप्ट करता आले नाही: पासफ्रेज चुकीचा आहे किंवा फाइल खराब झाली आहे."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s अपूर्ण आहे: कृपया ते पुन्हा डाउनलोड करा."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%2$s मधून %1$s गहाळ आहे. ते तुमच्या स्टोरेजमधून त्या फोल्डरमध्ये डाउनलोड करा आणि एक्स्ट्रॅक्टर पुन्हा चालवा."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s मॅनिफेस्टमधील चेकसमशी जुळत नाही: कृपया ते पुन्हा डाउनलोड करा."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "हे PHP संकुचित फायली वाचू शकत नाही (zlib गहाळ आहे), त्यामुळे बॅकअप सूची वाचता आली नाही."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "या PHP मध्ये zip विस्तार नाही. php-zip स्थापित करा (किंवा ज्यामध्ये हा विस्तार आहे अशी PHP वापरा) आणि एक्स्ट्रॅक्टर पुन्हा चालवा."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s ही वाचण्यायोग्य zip फाइल नाही: कृपया ती पुन्हा डाउनलोड करा."
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for mr: ['backup'] -> []
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for mr: ['backup', 'destination', 'path'] -> ['destination', 'path']
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "बॅकअप %1$s (%2$s), %3$s रोजी बनवले"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "साइट: %1$s (WordPress %2$s, टेबल उपसर्ग %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "फायली: %2$d भागांमध्ये %1$d; एनक्रिप्ट केलेले: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "नाही"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "होय"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "यासोबतच मागील बॅकअप फोल्डर %s ची देखील आवश्यकता आहे."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d फायली, तसेच डेटाबेस."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "%s हे गंतव्य तयार करता आले नाही."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%2$s मधून %1$s गहाळ आहे."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "हे PHP कॉम्प्रेस केलेल्या फायली वाचू शकत नाही (zlib गहाळ आहे), त्यामुळे डेटाबेस काढता आला नाही."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "डेटाबेस %s वर लिहिला गेला"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "असुरक्षित पाथ असलेल्या %d फायली लिहिल्या गेल्या नाहीत."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "%1$d फायली %2$s वर लिहिल्या"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "काम सुरू आहे…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "पूर्ण झाले"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "अपयशी झाले"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "रद्द केले"
 
@@ -185,19 +337,19 @@ msgstr "कशाचा बॅकअप घ्यायचा"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "फायली आणि डेटाबेस"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "फक्त डेटाबेस"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "फक्त फाइल्स"
 
@@ -233,262 +385,268 @@ msgstr "मला समजते की यामुळे या साइट�
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "मला समजले आहे की हे या साइटच्या फाइल्स आणि डेटाबेस बॅकअपसह पुनर्स्थित करते. बॅकअपमध्ये नसलेल्या फाइल्स ठेवल्या जातात."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "ही साइट कधी बंद पडल्यास, आपण अद्याप WordPress शिवाय बॅकअप उघडू शकता: आपल्या स्टोरेजमधून बॅकअप फोल्डर कॉपी करा आणि कोणत्याही संगणकावर PHP सह स्टँडअलोन एक्स्ट्रॅक्टर %1$s चालवा, उदाहरणार्थ %2$s. हे एन्क्रिप्ट केलेले आणि वाढीव बॅकअप हाताळते."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "अलीकडील क्रियाकलाप"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "बॅकअप"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "पुनर्संचयित करा / आयात करा"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s फाइल वगळली"
 msgstr[1] "%s फाइल्स वगळल्या"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "या फायली वाचता आल्या नाहीत, त्यामुळे त्या या बॅकअपमध्ये नाहीत. सहसा त्यांच्या परवानग्या WordPress ला त्या वाचण्यापासून रोखतात, किंवा बॅकअप सुरू असताना त्या हटवल्या गेल्या असाव्यात. त्या वेब सर्व्हरद्वारे वाचनीय करण्यासाठी आपल्या होस्टला विचारा (किंवा आपल्या फाइल मॅनेजरचा वापर करा), नंतर पुन्हा बॅकअप घ्या."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "आणि आणखी %s फाईल."
 msgstr[1] "आणि आणखी %s फायली."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "सुरू आहे"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "तुमचा स्टोरेज"
 msgstr[1] "तुमची स्टोरेज गंतव्ये"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "अद्याप कोणतेही स्टोरेज नाही. तुमचे बॅकअप कुठे जावेत ते खाली निवडा."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "तयार"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "कनेक्ट केलेले नाही"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "कनेक्ट करा"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "चाचणी"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "संपादित करा"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "काढून टाका"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "स्टोरेज जोडा"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "बॅकअप एकाच स्टोरेज गंतव्यस्थानावर जातात. वेगळे वापरण्यासाठी, वरील संपादित करा किंवा काढून टाका."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "स्टोरेजचा प्रकार"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "नाव (तुमच्यासाठी)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "प्रदाता"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "Cloudflare खाते आयडी"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "एंडपॉइंट पत्ता"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "प्रदेश"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "बकेट"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "प्रवेश की आयडी"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "गुप्त ॲक्सेस की"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "जतन केलेली की ठेवण्यासाठी रिक्त सोडा"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2 साठी: Cloudflare डॅशबोर्डमध्ये R2 उघडा, एक बकेट तयार करा, नंतर “Manage R2 API tokens” → त्या बकेटसाठी Object Read & Write सह टोकन तयार करा, आणि access key id व secret येथे कॉपी करा."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Dropbox ॲप की"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "files.content.read, files.content.write आणि files.metadata.read परवानग्यांसह dropbox.com/developers/apps येथे एक ॲप तयार करा (Scoped access, App folder), आणि त्याची App key येथे कॉपी करा. सेव्ह करा, नंतर Connect दाबा."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "OAuth क्लाएंट आयडी"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "OAuth क्लायंट सीक्रेट"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "जतन केलेले सीक्रेट ठेवण्यासाठी रिक्त सोडा"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console मध्ये, Google Drive API सक्षम करा, नंतर हा पत्ता अधिकृत पुनर्निर्देशन URI म्हणून ठेवून \"Web application\" प्रकारचा OAuth क्लायंट तयार करा:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "जतन करा, नंतर कनेक्ट दाबा. प्लगइन केवळ त्याने तयार केलेल्या फायली पाहतो."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "स्टोरेजमधील फोल्डर (पर्यायी)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "स्टोरेज वाचवा"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "दुसऱ्या प्लगइन किंवा होस्टवरून बॅकअप आयात करा"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate किंवा .sql डंप असलेल्या WordPress साइटच्या कोणत्याही zip/tar अर्काइव्हद्वारे तयार केलेल्या बॅकअपमधून साइट आणा. सामग्री wp-content मध्ये जाईल आणि डेटाबेस या साइटच्या डेटाबेसची जागा घेईल; पत्ते आपोआप या साइटच्या पत्त्यांवर बदलले जातील."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "तुमच्या संगणकावरून अपलोड करा"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "बॅकअपच्या सर्व फाइल्स एकाच वेळी निवडा (UpdraftPlus अनेक फाइल्स तयार करते). मोठ्या फाइल्स छोट्या तुकड्यांमध्ये पाठवल्या जातात, त्यामुळे तुमच्या होस्टची अपलोड मर्यादा लागू होत नाही."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "किंवा लिंक्सवरून (Google Drive, Dropbox किंवा कोणताही डाउनलोड पत्ता)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "प्रत्येक ओळीत एक लिंक. Google Drive आणि Dropbox साठी, फाइल \"लिंक असलेल्या कोणाशीही\" शेअर करा आणि ती लिंक पेस्ट करा; त्यानंतर शेअरिंग पुन्हा बंद करा."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "किंवा या सर्व्हरवर आधीपासून असलेली फाइल"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "FTP किंवा आपल्या होस्टच्या फाइल व्यवस्थापकाद्वारे %s मध्ये संग्रह अपलोड करा आणि हे पृष्ठ रीलोड करा."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "किंवा दुसऱ्या साइटवरील उपयोजन कोड"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "दुसऱ्या साइटने तुम्हाला Zinn® Backups डिप्लॉय कोड दिला असल्यास, त्याच्या स्टोरेज की शेअर न करता तो बॅकअप या साइटवर कॉपी करण्यासाठी तो येथे पेस्ट करा. कोड काही तास काम करतो; त्याला पासवर्डसारखे हाताळा."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "पासफ्रेज (फक्त तो बॅकअप एन्क्रिप्ट केलेला असल्यास)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "आयात करा"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "मला समजले आहे की आयात या साइटवरील सामग्री आणि डेटाबेस पुनर्स्थित करते. त्यानंतर, आयात केलेल्या साइटवरील खात्याने साइन इन करा."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® होस्टिंगवर स्थलांतरित होत आहात?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® तुमच्या जुन्या होस्टवरून तुमची साइट तुमच्यासाठी हलवू शकते. तुमचा जुना होस्ट तुम्हाला FTP, SSH किंवा नियंत्रण-पॅनेल प्रवेश देत नसल्यास, जुन्या साइटवर Zinn® Migrate स्थापित करा; हे एक संग्रहण तयार करते जे तुम्ही येथे आयात करू शकता किंवा Zinn® कडे सोपवू शकता."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "बॅकअपमध्ये काय समाविष्ट असते"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPress च्या स्वतःच्या फाइल्स (wp-admin, wp-includes) समाविष्ट करा. सहसा आवश्यक नसते: WordPress नेहमी पुन्हा स्थापित केले जाऊ शकते."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "तसेच हे फोल्डर्स किंवा फाइल्स वगळा (प्रत्येक ओळीत एक, WordPress फोल्डरच्या सापेक्ष)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "नेहमी वगळले जाते: कॅशे, अपडेट स्क्रॅच स्पेस आणि इतर बॅकअप प्लगइन्सचे स्वतःचे संग्रहण फोल्डर्स:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "प्रत्येक भागाचा आकार (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "प्लगइन बंद असतानाही बॅकअप सुरू ठेवा"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "तुम्ही ते सुरू करेपर्यंत बंद असते. हे प्लगइन बंद केले असल्यास किंवा पुनर्संचयित डेटाबेसमध्ये ते सक्रिय म्हणून सूचीबद्ध नसल्यास बॅकअप, पुनर्संचयने आणि WP-CLI आज्ञा चालू ठेवते. हे एक लहान लोडर वापरते जे तुम्ही must-use प्लगइन्स फोल्डरमध्ये कॉपी करता."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "लोडर अद्याप जागेवर नाही. Zinn® Backups अनिवार्य प्लगइन्स फोल्डरमध्ये स्वतः लिहीत नाही: खालील कोड या मार्गावरील नवीन फाइलमध्ये कॉपी करा (WP-CLI यासह मुद्रित करते: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "सेटिंग्ज जतन करा"
 
@@ -650,19 +808,19 @@ msgstr "%2$s या गंतव्यावरून %1$s काढून ट�
 msgid "Removed %1$s from destination %2$s."
 msgstr "%2$s या गंतव्यावरून %1$s काढले."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "लोडर जागेवर आहे."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "लोडर काढून टाकले आहे."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "वापर: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "ते एन्व्हायर्नमेंट व्हेरिएबल सेट केलेले नाही किंवा रिकामे आहे."
 
@@ -783,12 +941,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "must-use plugins फोल्डरमध्ये zinn-backups-loader.php नावाची दुसरी फाईल आधीपासूनच अस्तित्वात आहे; ती तशीच ठेवण्यात आली होती."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "लोडर कोड %s वरील नवीन फाइलमध्ये कॉपी करा (सेटिंग्ज पृष्ठ ते दाखवते; WP-CLI ते याद्वारे मुद्रित करते: wp zinn-backups loader install)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "लोडर काढता आला नाही."
 

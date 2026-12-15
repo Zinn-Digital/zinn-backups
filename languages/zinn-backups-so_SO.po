@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "Gudaha %s kuma jiro manifest.json. Ka soo deji galka kaydinta xogta oo dhan kaydintaada; gal aan lahayn manifest waa kaydinta xogta oo aan dhamaystirnayn."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s ma aha muujiyaha Zinn® Backups."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "Kaydinta xogta tan waa la xafiday. Deji dooriyaha deegaanka ee ZINN_BACKUPS_PASSPHRASE, ama ku socodsii soo saaraha daaqadda amarrada si aad u qorto weedha sirta ah."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "Erayga sirta ah ee sir-gelinta:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "Kaydinta xogta waa la xafiday oo PHP-kan ma laha kordhin sodium ah. Ku wad qalabka soo saaraha PHP leh sodium (waxaa lagu dhisay tan iyo PHP 7.2)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s ma aha fayl Zinn® Backups oo sirgaxan."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "Lama furfuri karin %s: kelmadda sirta ah waa khalad ama faylka ayaa waxyeelloobay."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s ma dhammaystirna: fadlan mar kale soo deji."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%1$s ayaa ka maqan %2$s. Ka soo deji kaydintaada galalkaas kaddibna mar kale kici soo saaraha."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s lama mid aha checksum-ka ku jira muujinta: mar kale soo deji."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "PHP-gani ma akhriyi karo faylasha cufan (zlib way maqan tahay), sidaas darteed lama akhriyi karin tusmada kaydinta xogta."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "PHP-kan ma laha kordhin zip. Ku shub php-zip (ama isticmaal PHP leh) oo mar kale kici soo-saaraha."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s ma aha fayl zip ah oo la akhrin karo: fadlan mar kale soo deji."
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for so: ['backup'] -> ['galka']
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for so: ['backup', 'destination', 'path'] -> ['galka', 'meesha', 'horgalaha']
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "Kaydinta xogta %1$s (%2$s), la sameeyay %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "Bogga: %1$s (WordPress %2$s, horgalaha shaxda %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "Faylasha: %1$d ee %2$d qaybood; la siray: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "Maya"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "Haa"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "Waxa kale oo uu u baahan yahay galka kaydinta xogta ee hore %s oo ku ag yaal kan."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d fayl, oo lagu daray kaydka xogta."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "Meesha la rabo %s lama abuuri karin."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%1$s waxay ka maqan tahay %2$s."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "PHP-gan ma akhriyi karo faylasha cufan (zlib waa maqan yahay), sidaa darteed kaydka xogta lama soo saari karin."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "Kaydka xogta waxaa lagu qoray %s"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "%d faylasha oo leh waddo aan ammaan ahayn lama qorin."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "%1$d faylasha waxaa lagu qoray %2$s"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "Shaqaynaya…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "Dhammaystiran"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "Wuu fashilmay"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "La baajiyay"
 
@@ -185,19 +337,19 @@ msgstr "Waxa la kaydinayo"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "Faylasha iyo xog-ururinta"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "Kaliya xog-ururin"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "Faylasha kaliya"
 
@@ -233,262 +385,268 @@ msgstr "Waxaan fahamsanahay in tani ay ku beddelayso faylashii iyo keydka xogta 
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Waan fahamsanahay in tani ay ku beddelayso faylashan iyo kaydka xogta goobtan kuwa ku jira kaydka koobiyeynta. Faylasha aan ku jirin kaydka koobiyeynta waa la xafidayaa."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "Haddii bogga uu mar uun xidhmo, wali waxaad furi kartaa kaydinta xogta adigoon haysan WordPress: ka koobiyeey galalka kaydinta xogta meeshaada kaydinta oo ku socodsii soo saaraha madaxbannaan %1$s adoo adeegsanaya PHP kombiyuutar kasta, tusaale ahaan %2$s. Waxay maamushaa koobiyada kaydka ah ee la qariyey iyo kuwa kordha."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "Dhaqdhaqaaqii ugu dambeeyay"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Kaydinta xogta"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "Soo celi / soo dhoofso"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s fayl waa laga tagay"
 msgstr[1] "%s fayl ayaa laga tagay"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Faylashan lama akhrin karin, sidaas darteed kuma jiraan kaydkan. Caadiyan ogolaanshahooda ayaa u diidaya WordPress inuu akhriyo, ama waa la tirtiray intii uu kaydintu socotay. Weydiiso martigeliyahaaga (ama isticmaal maamulaha faylashaada) si looga dhigo kuwo uu akhriyi karo seerfarka mareegtu, ka dibna mar kale kaydi."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "Iyo %s fayl oo kale."
 msgstr[1] "Iyo %s fayl oo kale."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "Shaqeynaya"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Kaydintaada"
 msgstr[1] "Goobahaaga kaydinta"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Weli ma jirto kayd. Hoos ka dooro meesha ay ku soconayaan kaydintaadu."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "Diyaar"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "Kuma xirna"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "Ku xir"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "Tijaabi"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "Wax ka beddel"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "Ka saar"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "Ku dar kaydinta"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Kaydintu waxay aadaan hal meel oo kaydin ah. Si aad mid kale u isticmaasho, wax ka beddel ama ka saar kan sare."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "Nooca kaydinta"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "Magaca (adiga kuu gaar ah)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "Bixiye"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "Aqoonsiga koontada Cloudflare"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "Cinwaanka barta dhamaadka"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "Gobol"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "Baaldiga"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "Aqoonsiga furaha gelitaanka"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "Furaha gelitaanka qarsoodiga ah"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "Faaruq uga tag si aad u hayso furaha la kaydiyay"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Wixii ku saabsan Cloudflare R2: gudaha dashboard-ka Cloudflare ka fur R2, samee baaldi (bucket), kaddibna “Manage R2 API tokens” → u samee token leh Object Read & Write baaldigaas, oo halkan ku koobiyeey aqoonsiga furaha gelitaanka (access key id) iyo sirta."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Furaha abka Dropbox"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Ka samee barnaamij dropbox.com/developers/apps (Scoped access, App folder) adigoo siinaya rukhsadaha files.content.read, files.content.write iyo files.metadata.read, ka dibna halkaan ku soo koobi App key-giisa. Keydi, ka dibna riix Connect."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "Aqoonsiga macmiilka OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "Sirta macmiilka OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "Faaruq uga tag si aad u hayso sirta la keydiyay"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Gudaha Google Cloud Console, ka shaqaysii Google Drive API, ka dibna samee macmiilka OAuth ee nooca \"Web application\" oo ciwaankani yahay URI dib-u-hagaajin oo la oggol yahay:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Keydi, ka dibna riix Xiriiri. Furaha wuxuu arkaa oo keliya faylasha uu isagu abuuro."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "Galka ku dhex jira keydka (ikhtiyaari)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "Kaydso meel kaydinta"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "Kaga soo dhoobso kayd firiiric (backup) plugin kale ama meel kale"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Ka keen goob kayd ay samaysay UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, ama fayl kasta oo zip/tar ah oo ah goobta WordPress oo ay ku jirto daadinteeda .sql. Waxyaabaha ku jira waxay galaan wp-content xog-ururintuna waxay beddelaysaa tan goobtan; ciwaannada waxaa si toos ah loogu beddelaa kuwa goobtan."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "Ka soo geli kombiyuutarkaaga"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Dooro fayl kasta oo kaydka ah hal mar (UpdraftPlus wuxuu sameeyaa dhowr). Faylasha waaweyn waxaa loo diraa qaybo yaryar, markaa xadka gelinta martigeliyahaagu ma khuseeyo."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "Ama xiriirinta (Google Drive, Dropbox ama cinwaan kasta oo lagu soo dejiyo)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Halkii xariiqba hal xiriiriye. Google Drive iyo Dropbox, la wadaag faylka \"qof kasta oo haysta xiriiriyaha\" oo dheji xiriiriyahaas; ka dibna mar kale dami wadaagidda."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "Ama fayl horey ugu jiray adeegahan"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Ku soo dheji kaydadka FTP ama maareeyaha faylka ee martigeliyahaaga %s oo dib u cusbooneysii boggan."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "Ama koodhka daabacaadda ee goob kale"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Haddii degel kale uu ku siiyay koodhka geynta ee Zinn® Backups, halkan ku dheji si aad koobigaas ugu soo guuriso degelkan adigoon la wadaagin furayaasha kaydinta. Koodhku waxa uu shaqaynayaa dhawr saacadood oo keliya; ula dhaqan sida erayga sirta ah."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Weeraha sirta ah (haddii keliya koobigaas la xafiday)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "Soo dhoofso"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Waan fahamsanahay in soo dejintu ay beddelayso nuxurka iyo xog-ururinta goobtan. Ka dib, ku gal akoon ka socda goobta la soo dejiyay."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Ma u wareegaysaa martigelinta Zinn®?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® waxay kaaga soo rari kartaa boggaaga meeshii hore ee lagu martigelin jiray. Haddii aysan meeshaadii hore ku siinaynin gelitaanka FTP, SSH ama control-panel, ku rakib Zinn® Migrate boggaagii hore; waxay samaynaysaa hal kayd oo aad halkan ku soo dejisan karto ama u dhiibi karto Zinn®."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "Maxaa ku jira kaydka"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Ku dar faylasha WordPress u gaarka ah (wp-admin, wp-includes). Badanaa looma baahna: WordPress mar kasta dib ayaa loo rakibi karaa."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Sidoo kale ka tag galka ama faylashan (midkiiba sadar, marka loo eego galka WordPress)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Had iyo jeer laga tagay: kaydadka xusuusta (caches), goobta ku meel gaarka ah ee cusboonaysiinta, iyo galalka kaydka ee furayaasha kale ee kaydinta:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "Cabirka qayb kasta (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Sii wad kaydinta xogta marka furaha la damiyo"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Wuu damsan yahay ilaa aad shiddo mooyee. Waxay sii waddaa kaydinta, soo celinta iyo amarrada WP-CLI inay shaqeeyaan haddii furintan la damiyo, ama haddii xog-ururinta la soo celiyay aysan mar dambe u qorin mid firfircoon. Waxay isticmaashaa rarye yar oo aad ku koobiyeysay galka furimaha must-use."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Sooraryuhu weli meeshiisii ma yaallo. Zinn® Backups qudhiisu wax kuma qoro galka furayaasha qasabka ah: koodhka hoose ku koobiye garee fayl cusub oo ku yaal dariiqan (WP-CLI waxay ku daabacaysaa: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "Kaydi habaynta"
 
@@ -650,19 +808,19 @@ msgstr "Ma ka saartaa %1$s barta loo socdo ee %2$s? Nuqul kaydinta lagu sameeyo 
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s laga saaray meesha loo socday ee %2$s."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "Rarka ayaa yaalla goobtiisa."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "Soorareha waa laga saaray."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Adeegsiga: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "Doorsoomaha deegaankaas lama dejin ama waa maran yahay."
 
@@ -783,12 +941,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "Fayl kale oo la yiraahdo zinn-backups-loader.php ayaa horey ugu jiray galalka must-use plugins; waa laga tagay siduu ahaa."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Ku koobiyeey koodhka rariyaha gal cusub oo ku yaalla %s (bogga dejinta ayaa muujinaya; WP-CLI waxay ku daabacaysaa: wp zinn-backups loader install)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "Soo-dejiyaha lama saari karin."
 

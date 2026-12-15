@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "በ%s ውስጥ ምንም manifest.json የለም። ሙሉውን የምትኬ አቃፊ ከማከማቻዎ ያውርዱ፤ manifest የሌለው አቃፊ ያልተጠናቀቀ ምትኬ ነው።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s የ Zinn® Backups ማዘዣ ዝርዝር አይደለም።"
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "ይህ ምትኬ የተመሰጠረ ነው። የ ZINN_BACKUPS_PASSPHRASE የአካባቢ ተለዋዋጭን ያዘጋጁ፣ ወይም የይለፍ ሐረጉን ለመተየብ አውጪውን በተርሚናል ውስጥ ያሂዱ።"
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "የምስጠራ የይለፍ ሐረግ፦"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "ይህ ምትኬ የተመሰጠረ ነው እና ይህ PHP ምንም sodium ቅጥያ የለውም። አውጪውን sodium ባለው PHP ያሂዱ (ከ PHP 7.2 ጀምሮ አብሮ የተሰራ ነው)።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s የተመሰጠረ የZinn® Backups ፋይል አይደለም።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "%sን መፍታት አልተቻለም፦ የይለፍ ሐረጉ የተሳሳተ ነው ወይም ፋይሉ ተጎድቷል።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s ያልተሟላ ነው፡ እባክዎ እንደገና ያውርዱት።"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%1$s ከ%2$s ውስጥ ጠፍቷል። ከእርስዎ ማከማቻ ወደዚያ አቃፊ ያውርዱት እና አውጪውን እንደገና ያሂዱት።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s በማኒፌስቱ ውስጥ ካለው ቼክሰም ጋር አይዛመድም፦ እባክዎ እንደገና ያውርዱት።"
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "ይህ PHP የታመቁ ፋይሎችን ማንበብ አይችልም (zlib የለም)፣ ስለዚህ የምትኬ ማውጫውን ማንበብ አልተቻለም።"
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "ይህ PHP የ zip ቅጥያ የለውም። php-zipን ይጫኑ (ወይም እሱን የያዘ PHP ይጠቀሙ) እና አውጪውን እንደገና ያስኪዱ።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s የሚነበብ የ-zip ፋይል አይደለም፡ እባክዎ እንደገና ያውርዱት።"
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for am: ['backup'] -> []
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for am: ['backup', 'destination', 'path'] -> []
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "ምትኬ %1$s (%2$s)፥ %3$s የተፈጠረ"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "ድህረ ገጽ፦ %1$s (WordPress %2$s፣ የሰንጠረዥ ቅድመ-ቅጥያ %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "ፋይሎች፦ %1$d በ%2$d ክፍሎች፤ የተመሰጠረ፦ %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "አይ"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "አዎ"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "እንዲሁም ከዚህ ጎን የቀደመውን የምትኬ አቃፊ %s ይፈልጋል።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d ፋይሎች፣ በተጨማሪም ዳታቤዙ።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "መድረሻው %s ሊፈጠር አልተቻለም።"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%1$s ከ%2$s ውስጥ ይጎድላል።"
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "ይህ PHP የተጨመቁ ፋይሎችን ማንበብ አይችልም (zlib የለም)፣ ስለዚህ ዳታቤዙን ማውጣት አልተቻለም።"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "ዳታቤዝ ወደ %s ተጽፏል"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "ደህንነቱ ያልተጠበቀ ዱካ ያላቸው %d ፋይሎች አልተጻፉም።"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "%1$d ፋይሎች ወደ %2$s ተጽፈዋል"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "በመስራት ላይ…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "ተጠናቋል"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "አልተሳካም"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "ተሰርዟል"
 
@@ -185,19 +337,19 @@ msgstr "ምን መጠባበቂያ እንደሚደረግ"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "ፋይሎች እና የውሂብ ጎታ"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "የውሂብ ጎታ ብቻ"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "ፋይሎች ብቻ"
 
@@ -233,262 +385,268 @@ msgstr "ይህ የዚህን ጣቢያ ፋይሎች እና የውሂብ ጎታ �
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "ይህ የዚህን ጣቢያ ፋይሎች እና የውሂብ ጎታ በቅጂው እንደሚተካ ተረድቻለሁ። በመጠባበቂያ ቅጂው ውስጥ የሌሉ ፋይሎች ይቀመጣሉ።"
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "ይህ ድህረ ገጽ ከመቼውም ጊዜ ቢቋረጥ እንኳን፣ ያለ WordPress ምትኬ መክፈት ይችላሉ፡ የምትኬ አቃፊውን ከማከማቻዎ ይቅዱ እና ራሱን የቻለውን ኤክስትራክተር %1$s በማንኛውም ኮምፒውተር ላይ በPHP ያሂዱ፣ ለምሳሌ %2$s። የተመሰጠሩ እና ጭማሪ ምትኬዎችን ያስተናግዳል።"
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "የቅርብ ጊዜ እንቅስቃሴ"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "ምትኬ"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "ወደነበረበት መልስ / አስመጣ"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s ፋይል አልተካተተም"
 msgstr[1] "%s ፋይሎች ቀርተዋል"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "እነዚህ ፋይሎች ሊነበቡ አልቻሉም፣ ስለዚህ በዚህ ምትኬ ውስጥ አልተካተቱም። ብዙውን ጊዜ ፈቃዶቻቸው WordPress እንዳያነባቸው ያግዳሉ፣ ወይም ምትኬው እየተከናወነ ባለበት ወቅት ተሰርዘዋል። በድር አገልጋዩ እንዲነበቡ ለማድረግ አስተናጋጅዎን ይጠይቁ (ወይም የፋይል አስተዳዳሪዎን ይጠቀሙ)፣ ከዚያ እንደገና ምትኬ ያስቀምጡ።"
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "እና %s ተጨማሪ ፋይል::"
 msgstr[1] "እና %s ተጨማሪ ፋይሎች።"
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "እየሰራ ነው"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "የእርስዎ ማከማቻ"
 msgstr[1] "የእርስዎ የማከማቻ መዳረሻዎች"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "እስካሁን ምንም ማከማቻ የለም። ቅጂዎችዎ የት እንደሚቀመጡ ከዚህ በታች ይምረጡ።"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "ዝግጁ"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "አልተገናኘም"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "አገናኝ"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "ሙከራ"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "አርትዕ"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "አስወግድ"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "ማከማቻ አክል"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "የተቀመጡ ቅጂዎች ወደ አንድ የማከማቻ መድረሻ ይሄዳሉ። የተለየ ለመጠቀም ከላይ ያለውን ያርትዑ ወይም ያስወግዱ።"
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "የማከማቻ ዓይነት"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "ስም (ለእርስዎ)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "አቅራቢ"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "የ Cloudflare መለያ መታወቂያ"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "የመጨረሻ ነጥብ አድራሻ"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "ክልል"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "ባልዲ"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "የመዳረሻ ቁልፍ መታወቂያ"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "የሚስጥር መዳረሻ ቁልፍ"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "የተቀመጠውን ቁልፍ ለማስቀረት ባዶ ይተዉት"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "ለ Cloudflare R2፦ በ Cloudflare ዳሽቦርድ ውስጥ R2 ን ይክፈቱ፣ ባኬት ይፍጠሩ፣ ከዚያም “Manage R2 API tokens” → ለዚያ ባኬት የ Object Read & Write ፈቃድ ያለው ቶክን ይፍጠሩ፣ እና የ access key id እንዲሁም secret እዚህ ይቅዱ።"
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "የDropbox መተግበሪያ ቁልፍ"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "በ dropbox.com/developers/apps ላይ መተግበሪያ ይፍጠሩ (Scoped access, App folder) ከ files.content.read፣ files.content.write እና files.metadata.read ፈቃዶች ጋር፣ እና የ App key እዚህ ይቅዱ። ያስቀምጡ፣ ከዚያ «Connect» የሚለውን ይጫኑ።"
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "የOAuth ደንበኛ መታወቂያ"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "የOAuth ደንበኛ ሚስጥር"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "የተቀመጠውን ሚስጥር እንዳለ ለማቆየት ባዶ ይተዉት"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "በGoogle Cloud Console ውስጥ፣ የGoogle Drive APIን ያንቁ፣ ከዚያ ይህን አድራሻ እንደ ተፈቀደ የማዘዋወሪያ URI በማድረግ የዓይነቱ “Web application” የሆነ OAuth client ይፍጠሩ፦"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "ያስቀምጡ፣ ከዚያ «አገናኝ» የሚለውን ይጫኑ። ተሰኪው እራሱ የፈጠራቸውን ፋይሎች ብቻ ነው የሚያየው።"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "በማከማቻው ውስጥ ያለ አቃፊ (አማራጭ)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "ማከማቻ ይቆጥቡ"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "ምትኬን ከሌላ ተሰኪ ወይም አስተናጋጅ ያስመጡ"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "ድህረ ገጽን ከUpdraftPlus፣ All-in-One WP Migration (.wpress)፣ Duplicator (zip)፣ BackWPup፣ WPvivid፣ Jetpack VaultPress Backup፣ BlogVault፣ Zinn® Migrate በተሰራ የመጠባበቂያ ቅጂ ወይም ከማንኛውም የWordPress ድህረ ገጽ zip/tar ማህደር ከነ-.sql ዳምፑ ያስመጡ። ይዘቱ ወደ wp-content የሚገባ ሲሆን የውሂብ ጎታውም የዚህን ድህረ ገጽ ይተካል፤ አድራሻዎችም በራስ-ሰር ወደዚህ ድህረ ገጽ ይቀየራሉ።"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "ከኮምፒውተርዎ ይስቀሉ"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "የተቀመጠውን ቅጂ እያንዳንዱን ፋይል በአንድ ጊዜ ይምረጡ (UpdraftPlus በርካታ ፋይሎችን ይፈጥራል)። ትላልቅ ፋይሎች በትንንሽ ክፍሎች ይላካሉ፣ ስለዚህ የአስተናጋጅዎ የጭነት ገደብ ተፈጻሚ አይሆንም።"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "ወይም ከአገናኞች (Google Drive፣ Dropbox ወይም ከማንኛውም የማውረጃ አድራሻ)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "በአንድ መስመር አንድ አገናኝ። ለ Google Drive እና ለ Dropbox ፋይሉን \"አገናኙ ላለው ማንኛውም ሰው\" በሚል ያጋሩና ያንን አገናኝ ይለጥፉ፤ ከዚያ በኋላ ማጋራቱን እንደገና ያጥፉት።"
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "ወይም ቀድሞውኑ በዚህ አገልጋይ ላይ ያለ ፋይል"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "ማህደሮችን በ FTP ወይም በአስተናጋጅዎ የፋይል አስተዳዳሪ ወደ %s ይስቀሉ እና ይህንን ገጽ ዳግም ይጫኑት።"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "ወይም ከሌላ ጣቢያ የተገኘ የማሰማሪያ ኮድ"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "ሌላ ጣቢያ የ Zinn® Backups ማሰማሪያ ኮድ ከሰጠዎት፣ የማከማቻ ቁልፎቹን ሳያጋሩ ያንን ምትኬ ወደዚህ ጣቢያ ለመገልበጥ እዚህ ይለጥፉት። ኮዱ ለጥቂት ሰዓታት ይሰራል፤ እንደ የይለፍ ቃል ይያዙት።"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "የይለፍ ሐረግ (ያ የመጠባበቂያ ቅጂ የተመሰጠረ ከሆነ ብቻ)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "አስመጣ"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "አስመጪው የዚህን ድረ-ገጽ ይዘት እና የውሂብ ጎታ እንደሚተካ ተረድቻለሁ። ከዚያ በኋላ፣ ከገቡት ድረ-ገጽ በመጣ መለያ ይግቡ።"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "ወደ Zinn® ሆስቲንግ እየተዛወሩ ነው?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® ጣቢያዎን ከቀድሞ አስተናጋጅዎ ለእርስዎ ማንቀሳቀስ ይችላል። የቀድሞ አስተናጋጅዎ የFTP፣ የSSH ወይም የቁጥጥር ፓነል መዳረሻ የማይሰጥዎ ከሆነ በድሮው ጣቢያ ላይ Zinn® Migrateን ይጫኑ፤ እዚህ ማስገባት ወይም ለZinn® መስጠት የሚችሉትን አንድ ማህደር ያዘጋጃል።"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "ምትኬ ውስጥ ምን ይካተታል"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "የWordPressን የራሱ ፋይሎች (wp-admin, wp-includes) ያካትቱ። አብዛኛውን ጊዜ አያስፈልግም፦ WordPress ሁልጊዜ እንደገና ሊጫን ይችላል።"
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "እንዲሁም እነዚህን አቃፊዎች ወይም ፋይሎች ያስቀሩ (በአንድ መስመር አንድ፣ ከWordPress አቃፊ አንጻር)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "ሁልጊዜ የሚቀሩ፦ መሸጎጫዎች፣ የዝመና ጊዜያዊ ቦታ እና የሌሎች የመጠባበቂያ ቅጂ ተሰኪዎች የራሳቸው የማህደር አቃፊዎች፦"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "የእያንዳንዱ ክፍል መጠን (ሜባ)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ተሰኪው ሲጠፋም ምትኬዎች እንዲቀጥሉ ያድርጉ"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "እርስዎ እስኪያበሩት ድረስ ጠፍቷል። ይህ ተሰኪ ቢጠፋ፣ ወይም ወደነበረበት የተመለሰ የውሂብ ጎታ ከእንግዲህ ገቢር እንደሆነ አድርጎ ባይዘረዝረውም እንኳ ምትኬዎች፣ ወደነበሩበት መመለሶች እና የ WP-CLI ትዕዛዞች መስራታቸውን እንዲቀጥሉ ያደርጋል። እርስዎ ወደ must-use ተሰኪዎች አቃፊ ውስጥ የሚገለብጡትን አነስተኛ ጫኝ ይጠቀማል።"
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "ጫኚው ገና በቦታው አልተቀመጠም። Zinn® Backups ራሱ ወደ ግዴታ-ተሰኪዎች አቃፊ አይጽፍም፦ ከታች ያለውን ኮድ በዚህ ዱካ ወዳለ አዲስ ፋይል ይቅዱ (WP-CLI በዚህ ያትመዋል፦ wp zinn-backups loader install)።"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "ቅንብሮችን አስቀምጥ"
 
@@ -650,19 +808,19 @@ msgstr "%1$sን ከመድረሻ %2$s ያስወግዱ? አዲስ እስኪዘጋ�
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s ከመድረሻ %2$s ተወግዷል።"
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "መጫኛዉ ቦታው ላይ ነው።"
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "ጫኚው ተወግዷል።"
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "አጠቃቀም፦ wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "ያ የአካባቢ ተለዋዋጭ አልተዘጋጀም ወይም ባዶ ነው።"
 
@@ -783,12 +941,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "zinn-backups-loader.php የተሰኘ ሌላ ፋይል አስቀድሞ በግዴታ ጥቅም ላይ በሚውሉ ተሰኪዎች (must-use plugins) አቃፊ ውስጥ ይገኛል፤ ሳይነካ እንዳለ ተትቷል።"
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "የጫኝ ኮዱን ወደ አዲስ ፋይል በ%s ይቅዱ (የቅንብሮች ገጹ ያሳየዋል፤ WP-CLI በ: wp zinn-backups loader install ያትመዋል)።"
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "ጫኚው ሊወገድ አልቻለም።"
 

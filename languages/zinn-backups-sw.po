@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "Hakuna manifest.json katika %s. Pakua folda nzima ya nakala rudufu kutoka kwenye hifadhi yako; folda isiyo na manifest ni nakala rudufu ambayo haijakamilika."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s siyo ilani ya Zinn® Backups."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "Nakala rudufu hii imesimbwa kwa njia fiche. Weka kibadilika cha mazingira cha ZINN_BACKUPS_PASSPHRASE, au endesha kichimbaji kwenye kituo ili uandike kifungu cha maneno cha siri."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "Nenosiri la usimbaji fiche:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "Nakala rudufu hii imesimbwa kwa njia fiche na PHP hii haina kiendelezi cha sodium. Endesha kichimbaji kwa kutumia PHP iliyo na sodium (imejengwa ndani tangu PHP 7.2)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s si faili ya Zinn® Backups iliyosimbwa kwa njia fiche."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "%s haikuweza kusimbuliwa: kifungu cha siri si sahihi au faili imeharibika."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s haijakamilika: ipakue tena."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%1$s inakosekana kutoka %2$s. Ipakue kutoka kwa hifadhi yako hadi kwenye folda hiyo kisha uendeshe tena kichimbaji."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s hailingani na checksum iliyo kwenye faili la maelezo: ipakue tena."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "PHP hii haiwezi kusoma faili zilizobanwa (zlib haipo), kwa hivyo faharasa ya nakala rudufu haikuweza kusomwa."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "PHP hii haina kiendelezi cha zip. Sakinisha php-zip (au tumia PHP iliyo nacho) na uendeshe kichimbaji tena."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s si faili ya zip inayoweza kusomeka: ipakue tena."
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for sw: ['backup'] -> ['folda']
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for sw: ['backup', 'destination', 'path'] -> ['folda', 'marudio', 'kiambishi']
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "Nakala rudufu %1$s (%2$s), iliyotengenezwa %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "Tovuti: %1$s (WordPress %2$s, kiambishi awali cha jedwali %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "Faili: %1$d katika sehemu %2$d; imesimbwa: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "Hapana"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "Ndiyo"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "Pia inahitaji folda ya awali ya nakala rudufu %s kando ya hii."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "Faili %d, pamoja na hifadhidata."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "Haikuweza kuunda lengwa %s."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%1$s inakosekana kutoka kwa %2$s."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "PHP hii haiwezi kusoma faili zilizobanwa (zlib haipo), kwa hivyo hifadhidata haikuweza kutolewa."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "Hifadhidata imeandikwa kwenye %s"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "%d faili zilizo na njia isiyo salama hazikuandikwa."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "Faili %1$d zimeandikwa kwa %2$s"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "Inashughulikiwa…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "Imekamilika"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "Imeshindikana"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "Imeghairiwa"
 
@@ -185,19 +337,19 @@ msgstr "Vitu vya kucheleza"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "Faili na hifadhidata"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "Hifadhidata pekee"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "Faili pekee"
 
@@ -233,262 +385,268 @@ msgstr "Ninaelewa kuwa hii inabadilisha faili na hifadhidata ya tovuti hii na zi
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Ninaelewa kuwa hii inachukua nafasi ya faili na hifadhidata ya tovuti hii na zile za nakala rudufu. Faili ambazo haziko kwenye nakala rudufu zitawekwa."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "Ikiwa tovuti hii itawahi kukatika, bado unaweza kufungua nakala rudufu bila WordPress: nakili folda ya nakala rudufu kutoka kwenye hifadhi yako na uendeshe kichimbaji cha pekee %1$s kwa PHP kwenye kompyuta yoyote, kwa mfano %2$s. Inashughulikia nakala rudufu zilizosimbwa na za ongezeko."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "Shughuli za hivi karibuni"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Nakala rudufu"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "Rejesha / leta"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "Faili %s imeachwa nje"
 msgstr[1] "Faili %s zimeachwa"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Faili hizi hazikuweza kusomwa, kwa hivyo hazipo katika nakala rudufu hii. Kwa kawaida vibali vyake huzuia WordPress kuzisoma, au zilifutwa wakati nakala rudufu ilipokuwa ikiendelea. Omba mtoa huduma wako wa upangishaji (au tumia kidhibiti chako cha faili) ili kuzifanya zisomeke na seva ya wavuti, kisha uunde nakala rudufu tena."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "Na faili %s zaidi."
 msgstr[1] "Na faili nyingine %s."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "Inaendeshwa"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Nafasi yako ya kuhifadhi"
 msgstr[1] "Vituo vyako vya uhifadhi"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Bado hakuna hifadhi. Chagua hapa chini mahali nakala zako rudufu zinapoenda."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "Tayari"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "Haijaunganishwa"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "Unganisha"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "Jaribu"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "Hariri"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "Ondoa"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "Ongeza nafasi ya kuhifadhi"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Nakala rudufu huenda kwenye lengwa moja la hifadhi. Ili kutumia tofauti, hariri au ondoa ile iliyo hapo juu."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "Aina ya hifadhi"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "Jina (kwa ajili yako)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "Mtoa huduma"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "Kitambulisho cha akaunti ya Cloudflare"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "Anwani ya mwisho"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "Eneo"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "Baketi"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "Kitambulisho cha ufunguo wa kufikia"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "Ufunguo wa siri wa ufikiaji"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "Acha wazi ili kuhifadhi ufunguo uliohifadhiwa"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Kwa Cloudflare R2: kwenye dashibodi ya Cloudflare fungua R2, tengeneza bakuli (bucket), kisha “Manage R2 API tokens” → tengeneza tokeni yenye ruhusa za Object Read & Write kwa ajili ya bakuli hilo, na unakili kitambulisho cha ufunguo wa ufikiaji (access key id) na siri hapa."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Ufunguo wa programu ya Dropbox"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Unda programu kwenye dropbox.com/developers/apps (Scoped access, App folder) ukitumia ruhusa za files.content.read, files.content.write na files.metadata.read, kisha unakili App key yake hapa. Hifadhi, kisha ubonyeze Connect."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "Kitambulisho cha mteja wa OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "Siri ya mteja wa OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "Acha tupu ili kuweka siri iliyohifadhiwa"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Kwenye Google Cloud Console, wezesha Google Drive API, kisha uunde mteja wa OAuth wa aina ya \"Web application\" ukitumia anwani hii kama URI ya kuelekeza kwingine iliyoidhinishwa:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Hifadhi, kisha bonyeza Unganisha. Programu-jalizi huona tu faili inazounda."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "Folda ndani ya hifadhi (si lazima)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "Hifadhi nafasi"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "Ingiza nakala rudufu kutoka kwa programu-jalizi nyingine au seva pangishi"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Leta tovuti kutoka kwa nakala rudufu iliyotengenezwa na UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, au kumbukumbu yoyote ya zip/tar ya tovuti ya WordPress iliyo na dampo lake la .sql. Maudhui huenda kwenye wp-content na hifadhidata inachukua nafasi ya ile ya tovuti hii; anwani hubadilishwa kuwa za tovuti hii kiotomatiki."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "Pakia kutoka kwenye kompyuta yako"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Chagua kila faili ya nakala rudufu mara moja (UpdraftPlus huunda kadhaa). Faili kubwa hutumwa kwa vipande vidogo, kwa hivyo kikomo cha upakiaji cha seva pangishi yako hakitumiki."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "Au kutoka kwa viungo (Google Drive, Dropbox au anwani yoyote ya kupakua)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Kiungo kimoja kwa kila mstari. Kwa Google Drive na Dropbox, shiriki faili na \"mtu yeyote aliye na kiungo\" na ubandike kiungo hicho; zima kushiriki tena baadaye."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "Au faili ambayo tayari iko kwenye seva hii"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Pakia kumbukumbu kwa FTP au kidhibiti faili cha mwenyeji wako kwenye %s na upakie upya ukurasa huu."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "Au msimbo wa kupeleka kutoka tovuti nyingine"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Ikiwa tovuti nyingine ilikupa msimbo wa kusambaza wa Zinn® Backups, ubandike hapa ili kunakili nakala hiyo kwenye tovuti hii bila kushiriki funguo zake za hifadhi. Msimbo hufanya kazi kwa saa chache; uchukulie kama nenosiri."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Nenosiri (ikiwa tu nakala hiyo imesimbwa)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "Leta"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Ninaelewa kuwa uingizaji unachukua nafasi ya maudhui na hifadhidata ya tovuti hii. Baada ya hapo, ingia ukitumia akaunti kutoka kwa tovuti iliyoingizwa."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Unahamia kwenye upangishaji wa Zinn®?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® inaweza kuhamisha tovuti yako kutoka kwa mpangishi wako wa zamani. Iwapo mpangishi wako wa zamani hakupi ufikiaji wa FTP, SSH au paneli dhibiti, sakinisha Zinn® Migrate kwenye tovuti ya zamani; inaunda kumbukumbu moja unayoweza kuingiza hapa au kuikabidhi kwa Zinn®."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "Ni nini kinachojumuishwa kwenye nakala rudufu"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Jumuisha faili za WordPress zenyewe (wp-admin, wp-includes). Kwa kawaida haihitajiki: WordPress inaweza kusakinishwa upya wakati wowote."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Pia acha folda au faili hizi (moja kwa kila mstari, kulingana na folda ya WordPress)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Hutengwa kila wakati: kache, nafasi ya muda ya kusasisha, na folda za kumbukumbu za programu-jalizi nyingine za nakala rudufu:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "Ukubwa wa kila sehemu (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Endelea kuendesha nakala rudufu wakati programu-jalizi imezimwa"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Imezimwa isipokuwa ukiwasha. Huweka nakala rudufu, urejeshaji na amri za WP-CLI zikiendelea kufanya kazi ikiwa programu-jalizi hii imezimwa, au ikiwa hifadhidata iliyorejeshwa haiorodheshi tena kama inayotumika. Inatumia kipakiaji kidogo unachonakili kwenye folda ya programu-jalizi za must-use."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Kipakiaji bado hakiko mahali pake. Zinn® Backups yenyewe haiandiki kwenye folda ya programu-jalizi za lazima: nakili msimbo ulio hapa chini kwenye faili mpya kwenye njia hii (WP-CLI huichapisha kwa: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "Hifadhi mipangilio"
 
@@ -650,19 +808,19 @@ msgstr "Ondoa %1$s kutoka fikio %2$s? Nakala rudufu kwake zitasimama hadi mpya i
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s imeondolewa kutoka lengwa %2$s."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "Kipakiaji kiko mahali pake."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "Kipakiaji kimeondolewa."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Matumizi: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "Kigezo hicho cha mazingira hakijawekwa au kiko tupu."
 
@@ -783,12 +941,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "Faili jingine lenye jina zinn-backups-loader.php tayari limo kwenye folda ya lazima-kutumia plugins (must-use plugins); liliachwa bila kubadilishwa."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Nakili msimbo wa kipakiaji kwenye faili mpya kwenye %s (ukurasa wa mipangilio unaionyesha; WP-CLI huichapisha kwa: wp zinn-backups loader install)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "Kipakiaji hakikuweza kuondolewa."
 

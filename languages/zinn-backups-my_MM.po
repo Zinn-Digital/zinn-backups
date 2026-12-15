@@ -35,6 +35,157 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "%s တွင် manifest.json မရှိပါ။ သင်၏ သိုလှောင်ခန်း မှ အရန်သိမ်းဆည်းမှု ဖိုင်တွဲတစ်ခုလုံးကို ဒေါင်းလုဒ်လုပ်ပါ၊ manifest မပါသော ဖိုင်တွဲတစ်ခုသည် မပြီးပြတ်သေးသော အရန်သိမ်းဆည်းမှု ဖြစ်ပါသည်။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s သည် Zinn® Backups မန်နီဖက်စ် မဟုတ်ပါ။"
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "ဤအရန်သိမ်းဆည်းမှုသည် ကုဒ်ဝှက်ထားသည်။ စကားဝှက်စာကြောင်းကို ရိုက်ထည့်ရန် ZINN_BACKUPS_PASSPHRASE ပတ်ဝန်းကျင်ပြောင်းလဲနိုင်သောတန်ဖိုးကို သတ်မှတ်ပါ သို့မဟုတ် terminal တွင် ထုတ်ယူသည့်ကိရိယာကို ဖွင့်ပါ။"
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "စာဝှက်စနစ် စကားဝှက်:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "ဤအရန်သိမ်းဆည်းမှုကို ကုဒ်ဝှက်ထားပြီး ဤ PHP တွင် sodium တိုးချဲ့မှု မရှိပါ။ sodium ပါဝင်သော PHP ဖြင့် ထုတ်ယူကိရိယာကို လုပ်ဆောင်ပါ (၎င်းကို PHP 7.2 ကတည်းက ထည့်သွင်းထားသည်)။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s သည် ကုဒ်ဝှက်ထားသော Zinn® Backups ဖိုင် မဟုတ်ပါ။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "%s ကို စကားဝှက် မဖော်နိုင်ပါ- စကားဝှက် မှားယွင်းနေသည် သို့မဟုတ် ဖိုင် ပျက်စီးနေပါသည်။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s မပြည့်စုံပါ- ၎င်းကို နောက်တစ်ကြိမ် ပြန်ဒေါင်းလုဒ်လုပ်ပါ။"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%2$s မှ %1$s ပျောက်ဆုံးနေပါသည်။ ၎င်းကို သင်၏ သိုလှောင်ခန်း မှ ထိုဖိုင်တွဲထဲသို့ ဒေါင်းလုဒ်လုပ်ပြီး ထုတ်ယူစနစ်ကို နောက်တစ်ကြိမ် ပြန်လည် run ပါ။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s သည် manifest ထဲရှိ ချက်ဆမ်း (checksum) နှင့် မကိုက်ညီပါ- ၎င်းကို နောက်တစ်ကြိမ် ပြန်လည်ဒေါင်းလုဒ်လုပ်ပါ။"
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "ဤ PHP သည် ဖိသိပ်ထားသော ဖိုင်များကို မဖတ်နိုင်ပါ (zlib ပျောက်ဆုံးနေပါသည်)၊ ထို့ကြောင့် အရန်သိမ်းဆည်းမှု အညွှန်းကို ဖတ်၍မရပါ။"
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "ဤ PHP တွင် zip တိုးချဲ့မှု မရှိပါ။ php-zip ကို ထည့်သွင်းပါ (သို့မဟုတ် ၎င်းရှိသော PHP ကို အသုံးပြုပါ) ပြီးနောက် ထုတ်ယူကိရိယာကို ထပ်မံဖွင့်ပါ။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s သည် ဖတ်ရှုနိုင်သော zip ဖိုင် မဟုတ်ပါ- ၎င်းကို ထပ်မံ ဒေါင်းလုဒ်လုပ်ပါ။"
+
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr "အသုံးပြုမှု- php zinn-backups-extract.php info|list <backup folder>"
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for my: ['backup', 'destination', 'path'] -> []
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "အရန်သိမ်းဆည်းမှု %1$s (%2$s)၊ ပြုလုပ်ခဲ့သည့်အချိန် %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "ဆိုက် - %1$s (WordPress %2$s၊ ဇယားရှေ့ဆက် %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "ဖိုင်များ: အပိုင်း %2$d ပိုင်းတွင် %1$d ဖိုင်၊ ကုဒ်ဝှက်ထားသည်: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "မဟုတ်ပါ"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "ဟုတ်ကဲ့"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "ဤဖိုဒါဘေးတွင် ယခင်အရန်သိမ်းဆည်းမှု ဖိုဒါ %s လည်း လိုအပ်ပါသည်။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d ဖိုင်များနှင့် ဒေတာဘေ့စ်။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "သွားလိုရာခရီး %s ကို ဖန်တီး၍မရပါ။"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%2$s မှ %1$s ပျောက်ဆုံးနေပါသည်။"
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "ဤ PHP သည် ချုံ့ထားသော ဖိုင်များကို မဖတ်နိုင်ပါ (zlib ပျောက်ဆုံးနေပါသည်)၊ ထို့ကြောင့် ဒေတာဘေ့စ်ကို ထုတ်ယူ၍မရပါ။"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "ဒေတာဘေ့စ်ကို %s သို့ ရေးသားပြီးပါပြီ"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "လုံခြုံမှုမရှိသော လမ်းကြောင်းပါသည့် %d ဖိုင်များ ကို ရေးသားခြင်း မပြုခဲ့ပါ။"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "%1$d ဖိုင်များကို %2$s သို့ ရေးပြီးပါပြီ"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +200,17 @@ msgid "Working…"
 msgstr "လုပ်ဆောင်နေသည်…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "ပြီးဆုံးပါပြီ"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "မအောင်မြင်ပါ"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "ပယ်ဖျက်ပြီး"
 
@@ -185,19 +336,19 @@ msgstr "အရန်သိမ်းဆည်းမည့်အရာ"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "ဖိုင်များနှင့် ဒေတာဘေ့စ်"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "ဒေတာဘေ့စ်သာ"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "ဖိုင်များသာ"
 
@@ -233,259 +384,265 @@ msgstr "ဤလုပ်ဆောင်ချက်သည် ဤဆိုက်�
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "ဤလုပ်ဆောင်ချက်သည် ဤဆိုက်၏ ဖိုင်များနှင့် ဒေတာဘေ့စ်ကို အရန်သိမ်းဆည်းမှုမှ ဖိုင်များ၊ ဒေတာဘေ့စ်တို့ဖြင့် အစားထိုးမည်ဖြစ်ကြောင်း နားလည်ပါသည်။ အရန်သိမ်းဆည်းမှုတွင် မပါဝင်သော ဖိုင်များကို ဆက်လက်ထိန်းသိမ်းထားမည်ဖြစ်ပါသည်။"
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "ဤဆိုက်သည် တစ်ချိန်ချိန်တွင် အလုပ်မလုပ်တော့ပါကလည်း WordPress မပါဘဲ အရန်သိမ်းဆည်းမှုတစ်ခုကို ဖွင့်နိုင်ပါသေးသည်- သင်၏သိုလှောင်ခန်းမှ အရန်သိမ်းဆည်းမှုဖိုင်တွဲကို ကူးယူပြီး ဥပမာ %2$s ကဲ့သို့သော မည်သည့်ကွန်ပျူတာပေါ်တွင်မဆို PHP ဖြင့် သီးခြားထုတ်ယူသည့်အရာ %1$s ကို ဖွင့်ပါ။ ၎င်းသည် ကုဒ်ဝှက်ထားသော နှင့် တိုးပွားလာသော အရန်သိမ်းဆည်းမှုများကို ကိုင်တွယ်ဆောင်ရွက်ပေးပါသည်။"
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "လတ်တလော လုပ်ဆောင်ချက်"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "အရန်သိမ်းဆည်းမှု"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "ပြန်လည်ရယူရန် / တင်သွင်းရန်"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s ဖိုင် ချန်လှပ်ထားသည်"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "ဤဖိုင်များကို ဖတ်၍မရသောကြောင့် ဤအရန်သိမ်းဆည်းမှုတွင် မပါဝင်ပါ။ များသောအားဖြင့် ၎င်းတို့၏ခွင့်ပြုချက်များကြောင့် WordPress က ဖတ်ရှုခြင်းကို တားဆီးထားခြင်း သို့မဟုတ် အရန်သိမ်းဆည်းနေစဉ် ဖျက်ပစ်ခံရခြင်းကြောင့် ဖြစ်နိုင်သည်။ ၎င်းတို့ကို ဝဘ်ဆာဗာမှ ဖတ်ရှုနိုင်စေရန် သင့်ဟိုစတင်ကို မေးမြန်းပါ (သို့မဟုတ် သင့်ဖိုင်မန်နေဂျာကို အသုံးပြုပါ)၊ ထို့နောက် ထပ်မံ၍ အရန်သိမ်းဆည်းပါ။"
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "နောက်ထပ် ဖိုင် %s ခု။"
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "အလုပ်လုပ်နေသည်"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "သင့်သိုလှောင်မှု"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "သိုလှောင်ခန်း မရှိသေးပါ။ သင်၏ အရန်သိမ်းဆည်းမှုများ မည်သည့်နေရာသို့ သွားမည်ကို အောက်တွင် ရွေးချယ်ပါ။"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "အဆင်သင့်ဖြစ်ပါပြီ"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "ချိတ်ဆက်မထားပါ"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "ချိတ်ဆက်ပါ"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "စမ်းသပ်ရန်"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "ပြင်ဆင်ရန်"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "ဖယ်ရှားရန်"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "သိုလှောင်မှု ထည့်ရန်"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "အရန်သိမ်းဆည်းမှုများသည် သိုလှောင်ရာနေရာတစ်ခုတည်းသို့ ရောက်ရှိသည်။ အခြားတစ်ခုကို အသုံးပြုရန် အထက်ပါတစ်ခုကို တည်းဖြတ်ပါ သို့မဟုတ် ဖယ်ရှားပါ။"
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "သိုလှောင်မှု အမျိုးအစား"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "အမည် (သင့်အတွက်)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "ဝန်ဆောင်မှုပေးသူ"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "Cloudflare အကောင့် ID"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "အဆုံးမှတ် လိပ်စာ"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "ဒေသ"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "ဘာကက်"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "အသုံးပြုခွင့်ကီး ID"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "လျှို့ဝှက်အသုံးပြုခွင့်ကီး"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "သိမ်းဆည်းထားသော သော့ကို ဆက်ထားရန် ကွက်လပ်ထားခဲ့ပါ"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2 အတွက်- Cloudflare ဒက်ရှ်ဘုတ်တွင် R2 ကို ဖွင့်ပါ၊ bucket တစ်ခု ဖန်တီးပါ၊ ထို့နောက် “Manage R2 API tokens” → ထို bucket အတွက် Object Read & Write ပါရှိသော တိုကင်တစ်ခု ဖန်တီးပြီး access key id နှင့် secret ကို ဤနေရာတွင် ကူးယူပါ။"
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Dropbox အက်ပ်ကီး"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "dropbox.com/developers/apps တွင် files.content.read၊ files.content.write နှင့် files.metadata.read ခွင့်ပြုချက်များပါရှိသော အက်ပ်တစ်ခုကို ဖန်တီးပါ (Scoped access, App folder)၊ ၎င်း၏ App key ကို ဤနေရာတွင် ကူးယူပါ။ သိမ်းဆည်းပါ၊ ထို့နောက် Connect ကို နှိပ်ပါ။"
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "OAuth သုံးစွဲသူ ID"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "OAuth သုံးစွဲသူ လျှို့ဝှက်ချက်"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "သိမ်းဆည်းထားသော လျှို့ဝှက်ကုဒ်ကို ဆက်ထားရန် ကွက်လပ်ထားပါ"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console တွင် Google Drive API ကို ဖွင့်ပါ၊ ထို့နောက် ဤလိပ်စာကို ခွင့်ပြုထားသော ပြန်လည်ညွှန်းဆိုမှု URI အဖြစ် အသုံးပြု၍ \"Web application\" အမျိုးအစား OAuth client တစ်ခုကို ဖန်တီးပါ-"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "သိမ်းဆည်းပါ၊ ထို့နောက် ချိတ်ဆက်ရန်ကို နှိပ်ပါ။ ပလပ်အင်သည် ၎င်းကိုယ်တိုင် ဖန်တီးထားသော ဖိုင်များကိုသာ မြင်တွေ့နိုင်သည်။"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "သိုလှောင်ခန်းအတွင်းရှိ ဖိုဒါ (စိတ်ကြိုက်)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "သိုလှောင်ခန်း နေရာချွေတာပါ"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "အခြား ပလပ်အင် သို့မဟုတ် ဟို့စ်ထံမှ အရန်သိမ်းဆည်းမှုကို ထည့်သွင်းပါ"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus၊ All-in-One WP Migration (.wpress)၊ Duplicator (zip)၊ BackWPup၊ WPvivid၊ Jetpack VaultPress Backup၊ BlogVault၊ Zinn® Migrate သို့မဟုတ် ၎င်း၏ .sql dump ပါရှိသော WordPress ဝဘ်ဆိုက်၏ မည်သည့် zip/tar မော်ကွန်းတိုက်မှမဆို ပြုလုပ်ထားသော အရန်သိမ်းဆည်းမှုမှ ဝဘ်ဆိုက်တစ်ခုကို ထည့်သွင်းပါ။ အကြောင်းအရာသည် wp-content ထဲသို့ ရောက်ရှိသွားမည်ဖြစ်ပြီး ဒေတာဘေ့စ်သည် ဤဆိုက်၏ဒေတာဘေ့စ်ကို အစားထိုးမည်ဖြစ်သည်၊ လိပ်စာများကို ဤဆိုက်၏လိပ်စာများသို့ အလိုအလျောက် ပြောင်းလဲပေးမည်ဖြစ်သည်။"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "သင့်ကွန်ပျူတာမှ တင်ရန်"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "အရန်သိမ်းဆည်းမှု၏ ဖိုင်အားလုံးကို တစ်ပြိုင်နက် ရွေးချယ်ပါ (UpdraftPlus သည် ဖိုင်များစွာ ပြုလုပ်ပါသည်)။ ဖိုင်ကြီးများကို အပိုင်းငယ်များဖြင့် ပေးပို့သောကြောင့် သင့်ဟို့စ်၏ အပ်လုဒ်ကန့်သတ်ချက် အကျုံးမဝင်ပါ။"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "သို့မဟုတ် လင့်ခ်များမှ (Google Drive၊ Dropbox သို့မဟုတ် မည်သည့်ဒေါင်းလုဒ်လိပ်စာမဆို)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "တစ်လိုင်းလျှင် လင့်ခ်တစ်ခု။ Google Drive နှင့် Dropbox အတွက် ဖိုင်ကို \"လင့်ခ်ရှိသူ မည်သူမဆို\" နှင့် မျှဝေပြီး ထိုလင့်ခ်ကို ကူးထည့်ပါ၊ ပြီးနောက် မျှဝေခြင်းကို ပြန်ပိတ်ပါ။"
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "သို့မဟုတ် ဤဆာဗာပေါ်တွင် ရှိပြီးသားဖိုင်တစ်ခု"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "FTP သို့မဟုတ် သင်၏ဟို့စ်၏ ဖိုင်မန်နေဂျာမှတစ်ဆင့် မော်ကွန်းတိုက်များကို %s သို့ အပ်လုဒ်တင်ပြီး ဤစာမျက်နှာကို ပြန်လည်စတင်ပါ။"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "သို့မဟုတ် အခြားဆိုက်တစ်ခုမှ ဖြန့်ကျက်မှုကုဒ်"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "အခြားဆိုဒ်တစ်ခုက သင့်အား Zinn® Backups ဖြန့်ကျက်မှုကုဒ် ပေးထားပါက ၎င်း၏သိုလှောင်မှုကီးများကို မျှဝေခြင်းမရှိဘဲ ထိုအရန်ကူးယူမှုကို ဤဆိုဒ်သို့ ကူးယူရန် ဤနေရာတွင် ကူးထည့်ပါ။ ကုဒ်သည် နာရီအနည်းငယ်သာ အလုပ်လုပ်ပါသည်၊ ၎င်းကို စကားဝှက်တစ်ခုကဲ့သို့ သဘောထားပါ။"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "စကားဝှက်အသုံးအနှုန်း (ထိုအရန်ကူးယူမှုအား ကုဒ်ဝှက်ထားမှသာ)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "ထည့်သွင်းရန်"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "တင်သွင်းခြင်းသည် ဤဆိုဒ်၏ အကြောင်းအရာနှင့် ဒေတာဘေ့စ်ကို အစားထိုးမည်ဖြစ်ကြောင်း ကျွန်ုပ်နားလည်ပါသည်။ ထို့နောက် တင်သွင်းထားသော ဆိုဒ်မှ အကောင့်တစ်ခုဖြင့် အကောင့်ဝင်ပါ။"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® ဟိုစတင်းသို့ ပြောင်းရွှေ့နေပါသလား။"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® သည် သင့်အတွက် သင့်ဆိုက်ကို ယခင်ဟို့စ်မှ ပြောင်းရွှေ့ပေးနိုင်ပါသည်။ သင့်ယခင်ဟို့စ်က သင့်အား FTP၊ SSH သို့မဟုတ် ထိန်းချုပ်နေရာ အသုံးပြုခွင့် မပေးပါက မူလဆိုက်တွင် Zinn® Migrate ကို ထည့်သွင်းပါ၊ ၎င်းသည် ဤနေရာသို့ ထည့်သွင်းနိုင်သော သို့မဟုတ် Zinn® ထံ လွှဲပြောင်းပေးနိုင်သော မော်ကွန်းတွဲတစ်ခုကို ပြုလုပ်ပေးပါသည်။"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "အရန်သိမ်းဆည်းမှုတစ်ခုတွင် အဘယ်အရာများ ပါဝင်သနည်း"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPress ၏ ကိုယ်ပိုင်ဖိုင်များ (wp-admin, wp-includes) ကို ထည့်သွင်းပါ။ ပုံမှန်အားဖြင့် မလိုအပ်ပါ- WordPress ကို အချိန်မရွေး ပြန်လည်ထည့်သွင်းနိုင်ပါသည်။"
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "ဤဖိုဒါများ သို့မဟုတ် ဖိုင်များကိုလည်း ချန်လှပ်ထားပါ (WordPress ဖိုဒါနှင့် နှိုင်းယှဉ်၍ တစ်ကြောင်းလျှင် တစ်ခု)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "အမြဲတမ်းချန်လှပ်ထားသည်များ- ကက်ရှ်များ၊ အပ်ဒိတ်ယာယီနေရာနှင့် အခြားအရန်ကူးယူသည့် ပလပ်အင်များ၏ ကိုယ်ပိုင် မော်ကွန်းတိုက်ဖိုဒါများ-"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "အပိုင်းတစ်ခုစီ၏ အရွယ်အစား (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ပလပ်အင်ကို ပိတ်ထားချိန်တွင်လည်း အရန်သိမ်းဆည်းမှုများကို ဆက်လက်လုပ်ဆောင်ပါ"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "သင်ဖွင့်မထားပါက ပိတ်ထားမည်ဖြစ်သည်။ ဤပလပ်အင်ကို ပိတ်ထားလျှင် သို့မဟုတ် ပြန်လည်ရယူထားသော ဒေတာဘေ့စ်တွင် ၎င်းကို အသုံးပြုနေဆဲအဖြစ် စာရင်းမသွင်းထားတော့လျှင်ပင် အရန်သိမ်းဆည်းမှုများ၊ ပြန်လည်ရယူမှုများနှင့် WP-CLI အမိန့်များကို ဆက်လက်လည်ပတ်စေမည် ဖြစ်သည်။ သင်သည် မဖြစ်မနေသုံးရမည့် ပလပ်အင်များဖိုဒါထဲသို့ ကူးယူထည့်သွင်းရသော လိုဒါအသေးစားတစ်ခုကို ၎င်းက အသုံးပြုသည်။"
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "လုဒ်ဒါသည် နေရာတကျ မရှိသေးပါ။ Zinn® Backups သည် မဖြစ်မနေသုံးရမည့် ပလပ်အင်များ ဖိုင်တွဲထဲသို့ သူ့ဘာသာသူ ရေးသားခြင်း မပြုပါ- အောက်ပါကုဒ်ကို ဤလမ်းကြောင်းရှိ ဖိုင်အသစ်တစ်ခုထဲသို့ ကူးယူပါ (WP-CLI က ၎င်းကို ဤသို့ ရိုက်နှိပ်ဖော်ပြသည်- wp zinn-backups loader install)။"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "ဆက်တင်များကို သိမ်းဆည်းရန်"
 
@@ -643,19 +800,19 @@ msgstr "ဦးတည်ရာ %2$s မှ %1$s ကို ဖယ်ရှား�
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s ကို ဦးတည်ရာ %2$s မှ ဖယ်ရှားလိုက်ပါပြီ။"
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "လုဒ်လုပ်ပေးသည့်အရာ နေရာတကျရှိနေပါပြီ။"
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "လုဒ်ဒါကို ဖယ်ရှားလိုက်ပါပြီ။"
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "အသုံးပြုပုံ- wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "ထိုပတ်ဝန်းကျင်ပြောင်းလဲနိုင်သောတန်ဖိုးကို မသတ်မှတ်ရသေးပါ သို့မဟုတ် ဗလာဖြစ်နေပါသည်။"
 
@@ -776,12 +933,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "must-use plugins ဖိုဒါထဲတွင် zinn-backups-loader.php အမည်ရှိ အခြားဖိုင်တစ်ခု ရှိနှင့်ပြီးဖြစ်သည်၊ ၎င်းကို မူလအတိုင်း ထားရှိခဲ့သည်။"
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "လုဒ်ဒါကုဒ်ကို %s ရှိ ဖိုင်အသစ်တစ်ခုထဲသို့ ကူးယူပါ (ဆက်တင်များစာမျက်နှာတွင် ၎င်းကို ပြသထားသည်၊ WP-CLI က ၎င်းကို wp zinn-backups loader install ဖြင့် ပရင့်ထုတ်သည်)။"
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "လုဒ်ဒါကို ဖယ်ရှား၍ မရပါ။"
 

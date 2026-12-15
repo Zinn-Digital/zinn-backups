@@ -35,6 +35,158 @@ msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
 msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:118
+#, php-format
+msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
+msgstr "Nema datoteke manifest.json u %s. Preuzmite cijelu mapu sigurnosne kopije iz svoje pohrane; mapa bez manifesta je nedovršena sigurnosna kopija."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:123
+#, php-format
+msgid "%s is not a Zinn® Backups manifest."
+msgstr "%s nije manifest za Zinn® Backups."
+
+#: bin/zinn-backups-extract.php:144
+msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
+msgstr "Ova sigurnosna kopija je šifrirana. Postavite varijablu okruženja ZINN_BACKUPS_PASSPHRASE ili pokrenite program za izdvajanje u terminalu kako biste upisali zaporku."
+
+#: bin/zinn-backups-extract.php:146
+msgid "Encryption passphrase:"
+msgstr "Lozinka za šifriranje:"
+
+#: bin/zinn-backups-extract.php:168
+msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
+msgstr "Ova sigurnosna kopija je šifrirana i ovaj PHP nema proširenje sodium. Pokrenite ekstraktor s PHP-om koji ima sodium (ugrađen je od verzije PHP 7.2)."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:174
+#, php-format
+msgid "%s is not an encrypted Zinn® Backups file."
+msgstr "%s nije šifrirana Zinn® Backups datoteka."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:191
+#, php-format
+msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
+msgstr "%s se ne može dešifrirati: zaporka je pogrešna ili je datoteka oštećena."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:201
+#, php-format
+msgid "%s is incomplete: download it again."
+msgstr "%s nije potpun: preuzmite ga ponovno."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:222
+#, php-format
+msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
+msgstr "%1$s nedostaje u %2$s. Preuzmite ga iz svoje pohrane u tu mapu i ponovno pokrenite ekstraktor."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:226
+#, php-format
+msgid "%s does not match the checksum in the manifest: download it again."
+msgstr "%s se ne podudara s kontrolnim zbrojem u manifestu: preuzmite ga ponovo."
+
+#: bin/zinn-backups-extract.php:252
+msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
+msgstr "Ovaj PHP ne može čitati komprimirane datoteke (nedostaje zlib), stoga indeks sigurnosne kopije nije mogao biti pročitan."
+
+#: bin/zinn-backups-extract.php:282
+msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
+msgstr "Ovaj PHP nema proširenje zip. Instalirajte php-zip (ili upotrijebite PHP koji ga ima) i ponovno pokrenite program za raspakiravanje."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:287
+#, php-format
+msgid "%s is not a readable zip file: download it again."
+msgstr "%s nije čitljiva zip datoteka: preuzmite je ponovno."
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for hr: ['backup'] -> ['mapa']
+#: bin/zinn-backups-extract.php:313
+msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
+msgstr ""
+
+#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for hr: ['backup', 'destination', 'path'] -> ['mapa', 'prefiks']
+#: bin/zinn-backups-extract.php:314
+msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+msgstr ""
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:326
+#, php-format
+msgid "Backup %1$s (%2$s), made %3$s"
+msgstr "Sigurnosna kopija %1$s (%2$s), stvorena %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:328
+#, php-format
+msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
+msgstr "Web-mjesto: %1$s (WordPress %2$s, prefiks tablice %3$s)"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+#, php-format
+msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
+msgstr "Datoteke: %1$d u %2$d dijelova; šifrirano: %3$s"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "no"
+msgstr "Ne"
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:330
+msgid "yes"
+msgstr "da"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:334
+#, php-format
+msgid "Also needs the earlier backup folder %s beside this one."
+msgstr "Također zahtijeva raniju mapu za sigurnosna kopija %s pored ove."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:345
+#, php-format
+msgid "%d files, plus the database."
+msgstr "%d datoteka, plus baza podataka."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:371
+#, php-format
+msgid "The destination %s could not be created."
+msgstr "Odredište %s nije se moglo stvoriti."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:404
+#, php-format
+msgid "%1$s is missing from %2$s."
+msgstr "%1$s nedostaje u %2$s."
+
+#: bin/zinn-backups-extract.php:422
+msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
+msgstr "Ovaj PHP ne može čitati komprimirane datoteke (nedostaje zlib), pa se baza podataka nije mogla raspakirati."
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:431
+#, php-format
+msgid "Database written to %s"
+msgstr "Baza podataka zapisana je u %s"
+
+#. translators: %s is a file name, folder, backup id or count.
+#: bin/zinn-backups-extract.php:435
+#, php-format
+msgid "%d files with an unsafe path were not written."
+msgstr "%d datoteka s nesigurnom putanjom nije zapisano."
+
+#. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
+#: bin/zinn-backups-extract.php:438
+#, php-format
+msgid "%1$d files written to %2$s"
+msgstr "%1$d datoteka zapisano u %2$s"
+
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
 msgid "Backups"
@@ -49,17 +201,17 @@ msgid "Working…"
 msgstr "Obrada u tijeku…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:389
+#: includes/class-admin.php:402
 msgid "Finished"
 msgstr "Završeno"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:390
+#: includes/class-admin.php:403
 msgid "Failed"
 msgstr "Neuspjelo"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:391
+#: includes/class-admin.php:404
 msgid "Cancelled"
 msgstr "Otkazano"
 
@@ -185,19 +337,19 @@ msgstr "Što sigurnosno kopirati"
 
 #: includes/class-admin.php:297
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files and database"
 msgstr "Datoteke i baza podataka"
 
 #: includes/class-admin.php:298
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Database only"
 msgstr "Samo baza podataka"
 
 #: includes/class-admin.php:299
 #: includes/class-admin.php:313
-#: includes/class-admin.php:500
+#: includes/class-admin.php:513
 msgid "Files only"
 msgstr "Samo datoteke"
 
@@ -233,21 +385,27 @@ msgstr "Razumijem da ovo zamjenjuje datoteke i bazu podataka ove web-stranice on
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Razumijem da ovo zamjenjuje datoteke i bazu podataka ove web-stranice onima iz sigurnosne kopije. Datoteke koje se ne nalaze u sigurnosnoj kopiji bit će zadržane."
 
-#: includes/class-admin.php:324
+#. translators: 1: the extractor's file path inside the plugin, 2: an example command.
+#: includes/class-admin.php:327
+#, php-format
+msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
+msgstr "Ako se ovo web-mjesto ikada sruši, još uvijek možete otvoriti sigurnosnu kopiju bez WordPressa: kopirajte mapu sigurnosne kopije iz svoje pohrane i pokrenite samostalni program za izdvajanje %1$s s PHP-om na bilo kojem računalu, na primjer %2$s. Podržava šifrirane i inkrementalne sigurnosne kopije."
+
+#: includes/class-admin.php:337
 msgid "Recent activity"
 msgstr "Nedavna aktivnost"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Sigurnosna kopija"
 
-#: includes/class-admin.php:330
+#: includes/class-admin.php:343
 msgid "Restore / import"
 msgstr "Vrati / uvezi"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:357
+#: includes/class-admin.php:370
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
@@ -255,12 +413,12 @@ msgstr[0] "%s izostavljena datoteka"
 msgstr[1] "%s izostavljenih datoteka"
 msgstr[2] "%s izostavljenih datoteka"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:374
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Ove se datoteke nisu mogle pročitati pa se ne nalaze u ovoj sigurnosnoj kopiji. Obično njihove dozvole sprječavaju WordPress da ih pročita ili su izbrisane tijekom izrade sigurnosne kopije. Zatražite od svog pružatelja smještaja (ili upotrijebite svoj upravitelj datoteka) da ih učini čitljivima web poslužitelju, a zatim ponovno izradite sigurnosnu kopiju."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:373
+#: includes/class-admin.php:386
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
@@ -268,230 +426,230 @@ msgstr[0] "I još %s datoteka."
 msgstr[1] "I još %s datoteka."
 msgstr[2] "I još %s datoteka."
 
-#: includes/class-admin.php:392
+#: includes/class-admin.php:405
 msgid "Running"
 msgstr "Pokrenuto"
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:417
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Vaša pohrana"
 msgstr[1] "Vaša odredišta za pohranu"
 msgstr[2] "Vaša odredišta za pohranu"
 
-#: includes/class-admin.php:406
+#: includes/class-admin.php:419
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Još nema pohrane. U nastavku odaberite kamo idu vaše sigurnosne kopije."
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Ready"
 msgstr "Spremno"
 
-#: includes/class-admin.php:416
+#: includes/class-admin.php:429
 msgid "Not connected"
 msgstr "Nije povezano"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:430
 msgid "Connect"
 msgstr "Poveži"
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:431
 msgid "Test"
 msgstr "Test"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:432
 msgid "Edit"
 msgstr "Uredi"
 
-#: includes/class-admin.php:420
+#: includes/class-admin.php:433
 msgid "Remove"
 msgstr "Ukloni"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:439
 msgid "Add storage"
 msgstr "Dodaj pohranu"
 
-#: includes/class-admin.php:430
+#: includes/class-admin.php:443
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Sigurnosne kopije idu na jedno odredište za pohranu. Da biste koristili drugo, uredite ili uklonite gore navedeno."
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:454
 msgid "Kind of storage"
 msgstr "Vrsta pohrane"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:459
 msgid "Name (for you)"
 msgstr "Naziv (za vas)"
 
-#: includes/class-admin.php:448
+#: includes/class-admin.php:461
 msgid "Provider"
 msgstr "Pružatelj usluge"
 
-#: includes/class-admin.php:453
+#: includes/class-admin.php:466
 msgid "Cloudflare account id"
 msgstr "ID Cloudflare računa"
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:467
 msgid "Endpoint address"
 msgstr "Adresa krajnje točke"
 
-#: includes/class-admin.php:455
+#: includes/class-admin.php:468
 msgid "Region"
 msgstr "Regija"
 
-#: includes/class-admin.php:456
+#: includes/class-admin.php:469
 msgid "Bucket"
 msgstr "Kanta"
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:470
 msgid "Access key id"
 msgstr "ID pristupnog ključa"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Secret access key"
 msgstr "Tajni pristupni ključ"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:471
 msgid "Leave empty to keep the saved key"
 msgstr "Ostavite prazno kako biste zadržali spremljeni ključ"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:472
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Za Cloudflare R2: na Cloudflare nadzornoj ploči otvorite R2, stvorite bucket, zatim „Manage R2 API tokens” → stvorite token s pravima Object Read & Write za taj bucket te ovdje kopirajte access key id i secret."
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:475
 msgid "Dropbox app key"
 msgstr "Ključ Dropbox aplikacije"
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:476
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Stvorite aplikaciju na dropbox.com/developers/apps (Scoped access, App folder) s dozvolama files.content.read, files.content.write i files.metadata.read te kopirajte njezin App key ovdje. Spremite, a zatim pritisnite Connect."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:478
 msgid "OAuth client id"
 msgstr "ID klijenta OAuth"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "OAuth client secret"
 msgstr "Tajna OAuth klijenta"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:479
 msgid "Leave empty to keep the saved secret"
 msgstr "Ostavite prazno kako biste zadržali spremljenu tajnu"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "U Google Cloud Consoleu omogućite Google Drive API, a zatim stvorite OAuth klijent vrste „Web application” s ovom adresom kao ovlaštenim URI-jem za preusmjeravanje:"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:480
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Spremite, a zatim pritisnite Spoji. Dodatak vidi samo datoteke koje sam stvori."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:482
 msgid "Folder inside the storage (optional)"
 msgstr "Mapa unutar pohrane (neobavezno)"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:483
 msgid "Save storage"
 msgstr "Uštedite prostor za pohranu"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:493
 msgid "Import a backup from another plugin or host"
 msgstr "Uvezite sigurnosnu kopiju iz drugog priključka ili poslužitelja"
 
-#: includes/class-admin.php:481
+#: includes/class-admin.php:494
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Uvezite web-mjesto iz sigurnosne kopije koju je izradio UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate ili iz bilo koje zip/tar arhive WordPress web-mjesta s njegovim .sql dumpom. Sadržaj odlazi u wp-content, a baza podataka zamjenjuje bazu podataka ovog web-mjesta; adrese se automatski mijenjaju u adrese ovog web-mjesta."
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Upload from your computer"
 msgstr "Učitajte s vašeg računala"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:496
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Odaberite sve datoteke sigurnosne kopije odjednom (UpdraftPlus stvara nekoliko). Velike datoteke šalju se u malim dijelovima, pa se ograničenje prijenosa vašeg poslužitelja ne primjenjuje."
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "Ili s poveznica (Google Drive, Dropbox ili bilo koja adresa za preuzimanje)"
 
-#: includes/class-admin.php:484
+#: includes/class-admin.php:497
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Jedna poveznica po retku. Za Google Drive i Dropbox podijelite datoteku sa „svima koji imaju poveznicu” i zalijepite tu poveznicu; nakon toga ponovno isključite dijeljenje."
 
-#: includes/class-admin.php:486
+#: includes/class-admin.php:499
 msgid "Or a file already on this server"
 msgstr "Ili datoteka koja se već nalazi na ovom poslužitelju"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:494
+#: includes/class-admin.php:507
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Prenesite arhive putem FTP-a ili upravitelja datoteka vašeg poslužitelja u %s i ponovno učitajte ovu stranicu."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Or a deploy code from another site"
 msgstr "Ili kôd za postavljanje s drugog web-mjesta"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Ako vam je drugo web-mjesto dalo kôd za implementaciju Zinn® Backups, zalijepite ga ovdje kako biste kopirali tu sigurnosnu kopiju na ovo web-mjesto bez dijeljenja ključeva za pohranu. Kôd radi nekoliko sati; postupajte s njim kao s lozinkom."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:512
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Lozinka (samo ako je ta sigurnosna kopija šifrirana)"
 
-#: includes/class-admin.php:500
-#: includes/class-admin.php:502
+#: includes/class-admin.php:513
+#: includes/class-admin.php:515
 msgid "Import"
 msgstr "Uvezi"
 
-#: includes/class-admin.php:501
+#: includes/class-admin.php:514
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Razumijem da uvoz zamjenjuje sadržaj i bazu podataka ove web-stranice. Nakon toga se prijavite s računom s uvezene web-stranice."
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Moving to Zinn® hosting?"
 msgstr "Prelazite na Zinn® hosting?"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:517
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® može premjestiti Vašu web-stranicu s Vašeg starog poslužitelja za Vas. Ako Vam Vaš stari poslužitelj ne pruža FTP, SSH ili pristup upravljačkoj ploči, instalirajte Zinn® Migrate na staru web-stranicu; on stvara jednu arhivu koju možete uvesti ovdje ili predati Zinn®-u."
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:527
 msgid "What goes into a backup"
 msgstr "Što sadrži sigurnosna kopija"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:528
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Uključite vlastite datoteke sustava WordPress (wp-admin, wp-includes). Obično nije potrebno: WordPress se uvijek može ponovno instalirati."
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:529
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Također izostavite ove mape ili datoteke (jedna po retku, relativno u odnosu na mapu WordPress)"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:530
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Uvijek izostavljeno: predmemorije, privremeni prostor za ažuriranje i vlastite arhivske mape drugih priključaka za sigurnosno kopiranje:"
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:531
 msgid "Size of each part (MB)"
 msgstr "Veličina svakog dijela (MB)"
 
-#: includes/class-admin.php:519
+#: includes/class-admin.php:532
 #: includes/class-plugin.php:116
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Nastavite s izradom sigurnosnih kopija kada je priključak isključen"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:533
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Isključeno osim ako ga ne uključite. Održava sigurnosne kopije, vraćanja i WP-CLI naredbe aktivnima ako je ovaj priključak isključen ili ako ga vraćena baza podataka više ne navodi kao aktivnog. Koristi mali učitavač koji kopirate u mapu obaveznih priključaka (must-use)."
 
-#: includes/class-admin.php:526
+#: includes/class-admin.php:539
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Učitavač još nije postavljen. Zinn® Backups ne zapisuje samostalno u mapu obveznih priključaka: kopirajte kod u nastavku u novu datoteku na ovoj putanji (WP-CLI to ispisuje putem: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:545
 msgid "Save settings"
 msgstr "Spremi postavke"
 
@@ -657,19 +815,19 @@ msgstr "Ukloniti %1$s s odredišta %2$s? Sigurnosne kopije na njega prestat će 
 msgid "Removed %1$s from destination %2$s."
 msgstr "Stavka %1$s uklonjena je s odredišta %2$s."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is in place."
 msgstr "Učitavač je na mjestu."
 
-#: includes/class-cli.php:467
+#: includes/class-cli.php:469
 msgid "The loader is removed."
 msgstr "Učitavač je uklonjen."
 
-#: includes/class-cli.php:495
+#: includes/class-cli.php:497
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Upotreba: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:513
+#: includes/class-cli.php:515
 msgid "That environment variable is not set or is empty."
 msgstr "Ta varijabla okruženja nije postavljena ili je prazna."
 
@@ -790,12 +948,12 @@ msgid "Another file named zinn-backups-loader.php is already in the must-use plu
 msgstr "Druga datoteka pod nazivom zinn-backups-loader.php već se nalazi u mapi obaveznih priključaka (must-use plugins); ostavljena je nepromijenjena."
 
 #. translators: %s: the full path the loader file goes to.
-#: includes/class-mu-loader.php:205
+#: includes/class-mu-loader.php:232
 #, php-format
 msgid "Copy the loader code into a new file at %s (the settings page shows it; WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Kopirajte kôd učitavača u novu datoteku na %s (stranica s postavkama ga prikazuje; WP-CLI ga ispisuje s: wp zinn-backups loader install)."
 
-#: includes/class-mu-loader.php:231
+#: includes/class-mu-loader.php:262
 msgid "The loader could not be removed."
 msgstr "Učitavač se nije mogao ukloniti."
 

@@ -319,6 +319,19 @@ final class Admin {
 		echo '<p class="zb-actions"><button value="cancel" class="button">' . esc_html__( 'Cancel', 'zinn-backups' ) . '</button> <button value="go" class="button button-primary">' . esc_html__( 'Restore', 'zinn-backups' ) . '</button></p>';
 		echo '</form></dialog>';
 
+		printf(
+			'<p class="description zb-extractor">%s</p>',
+			wp_kses(
+				sprintf(
+					/* translators: 1: the extractor's file path inside the plugin, 2: an example command. */
+					__( 'If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups.', 'zinn-backups' ),
+					'<code>' . esc_html( 'zinn-backups/bin/zinn-backups-extract.php' ) . '</code>',
+					'<code>' . esc_html( 'php zinn-backups-extract.php extract <backup folder> <destination>' ) . '</code>'
+				),
+				array( 'code' => array() )
+			)
+		);
+
 		$history = get_option( Runner::HISTORY, array() );
 		if ( is_array( $history ) && $history ) {
 			echo '<section class="zb-card"><h2>' . esc_html__( 'Recent activity', 'zinn-backups' ) . '</h2><ul class="zb-history">';
