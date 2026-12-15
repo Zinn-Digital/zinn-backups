@@ -1,6 +1,6 @@
 # Zinn® Backups
 
-Back up files and database to your own cloud storage (Google Drive, R2, S3 and more), restore safely, and import backups from other plugins.
+Back up to your own cloud storage (Google Drive, R2, S3 and more), restore safely, even without WordPress, and import other plugins' backups.
 
 Built and maintained by **Neil Lock — CEO, Zinn Digital® Ltd** — https://zinndigital.com
 
@@ -23,7 +23,7 @@ Everything in Zinn® Backups keeps working without it.
 
 | | |
 |---|---|
-| Version | `1.0.25` |
+| Version | `1.0.26` |
 | Requires WordPress | 6.6 or later |
 | Tested up to | WordPress **7.2** |
 | Requires PHP | 8.2 or later |

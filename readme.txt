@@ -7,11 +7,11 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.25
+Stable tag: 1.0.26
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Back up files and database to your own cloud storage (Google Drive, R2, S3 and more), restore safely, and import backups from other plugins.
+Back up to your own cloud storage (Google Drive, R2, S3 and more), restore safely, even without WordPress, and import other plugins' backups.
 
 == Description ==
 
@@ -39,7 +39,11 @@ Credentials are encrypted before they are saved in your database.
 
 The backup's database is loaded into temporary tables first and swapped in with one atomic step at the very end. If anything goes wrong on the way, your site's database is untouched. Your storage settings are kept across the restore, so you are never locked out of your own backups.
 
-If the site is down and WordPress will not start, the standalone extractor in the plugin's `bin` folder opens a backup on any computer or host with PHP: `php zinn-backups-extract.php extract <backup folder> <destination>`. It checks every part against the manifest, decrypts encrypted backups, follows an incremental backup back to the earlier backups it needs and writes the database out as `database.sql`. WordPress is not needed.
+= Restore even when WordPress is down =
+
+Most backup plugins can only restore from inside a working WordPress. Zinn® Backups also ships a free **standalone extractor**, so a backup is never locked inside a broken site.
+
+It sits in the plugin's `bin` folder (and in the plugin's public GitHub repository) and opens a backup on any computer or host with PHP: `php zinn-backups-extract.php extract <backup folder> <destination>`. It checks every part against the manifest, decrypts encrypted backups, follows an incremental backup back to the earlier backups it needs and writes the database out as `database.sql`. WordPress is not needed.
 
 = Import from other backup and migration plugins =
 
@@ -150,6 +154,9 @@ For an encrypted backup, set the `ZINN_BACKUPS_PASSPHRASE` environment variable 
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.0.26 =
+* Readme: restore even when WordPress will not start (the standalone extractor).
 
 = 1.0.25 =
 * New: a standalone extractor (`bin/zinn-backups-extract.php`) lists, checks and extracts a backup without WordPress, including encrypted and incremental backups, for a site that is down.
