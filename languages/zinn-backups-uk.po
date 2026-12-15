@@ -36,158 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "Немає manifest.json у %s. Завантажте всю папку резервної копії зі свого сховища; папка без маніфесту — це незавершена резервна копія."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s не є маніфестом Zinn® Backups."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Ця резервна копія зашифрована. Установіть змінну середовища ZINN_BACKUPS_PASSPHRASE або запустіть засіб видобування в терміналі, щоб ввести парольну фразу."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Парольна фраза шифрування:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Ця резервна копія зашифрована, і цей PHP не має розширення sodium. Запустіть засіб видобування за допомогою PHP, що містить sodium (він є вбудованим, починаючи з PHP 7.2)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s не є зашифрованим файлом Zinn® Backups."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "Не вдалося розшифрувати %s: парольна фраза неправильна або файл пошкоджено."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s не завершено: завантажте його знову."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s відсутній у %2$s. Завантажте його зі свого сховища до цієї папки та запустіть засіб видобування знову."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s не збігається з контрольною сумою в маніфесті: будь ласка, завантажте його знову."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "Цей PHP не може читати стиснуті файли (відсутній zlib), тому не вдалося прочитати індекс резервної копії."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "У цьому PHP немає розширення zip. Установіть php-zip (або використовуйте PHP, яке його має) та запустіть засіб видобування знову."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s не є доступним для читання zip-файлом: завантажте його знову."
 
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr "Використання: php zinn-backups-extract.php info|list <backup folder>"
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Папка резервної копії"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for uk: ['backup', 'destination', 'path'] -> []
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Призначення"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Префікс шляху"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Використання: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "Резервна копія %1$s (%2$s), створена %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Сайт: %1$s (WordPress %2$s, префікс таблиць %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Файли: %1$d у %2$d частинах; зашифровано: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "Ні"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "так"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "Також потрібна попередня папка резервна копія %s поруч із цією."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d файлів, плюс база даних."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "Не вдалося створити цільове розташування %s."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%1$s відсутній у %2$s."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "Цей PHP не може читати стиснуті файли (відсутній zlib), тому не вдалося розпакувати базу даних."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "Базу даних записано в %s"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "%d файлів із небезпечним шляхом не було записано."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d файлів записано до %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Резервні копії"
 
@@ -636,7 +646,7 @@ msgid "Size of each part (MB)"
 msgstr "Розмір кожної частини (МБ)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Продовжувати створення резервних копій, коли плагін вимкнено"
 
@@ -648,7 +658,7 @@ msgstr "Вимкнено, доки ви його не ввімкнете. Заб
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Завантажувач ще не на місці. Zinn® Backups не записує дані безпосередньо в папку обов'язкових плагінів: скопіюйте наведений нижче код у новий файл за цим шляхом (WP-CLI виводить його за допомогою: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Зберегти налаштування"
 
@@ -780,11 +790,11 @@ msgstr "Це місце зберігання більше не збережен�
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Подальші інкрементні резервні копії побудовані на цій. Спочатку видаліть їх."
+msgstr "Інкрементні резервні копії Later створені на основі цієї. Спочатку видаліть їх."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Немає місця призначення з таким ідентифікатором. Дивіться: wp zinn-backups destination list"
 
@@ -956,86 +966,86 @@ msgstr "Скопіюйте код завантажувача в новий фа�
 msgid "The loader could not be removed."
 msgstr "Не вдалося видалити завантажувач."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups може підтримувати виконання поточного резервного копіювання або відновлення, а також роботу своїх команд WP-CLI, навіть якщо плагін вимкнено. Це робиться за допомогою невеликого завантажувача, який ви копіюєте в папку плагінів must-use; сторінка налаштувань показує код."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "Ні, дякую"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "Вам не дозволено керувати резервними копіями."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups вимкнено, але його завантажувач у папці обов'язкових плагінів (must-use) забезпечує роботу будь-якого резервного копіювання чи відновлення, що триває, а також його команд WP-CLI."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Зупинити роботу у фоновому режимі"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Позначте цей пункт, щоб підтвердити, що відновлення замінить файли та базу даних цього сайту."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Спочатку збережіть призначення."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "З'єднано: тестовий файл записано та видалено."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Спочатку введіть ключ програми для вашої програми Dropbox (дивіться кроки поруч із формою)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Цей тип сховища не входить до системи."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "Час дії входу минув. Натисніть Підключити знову."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox підʼєднано."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Налаштування збережено. Фоновий завантажувач: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "Налаштування збережено."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Виконується інше резервне копіювання, відновлення або імпорт. Зачекайте завершення або скасуйте його."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Завантаження не розпочалося належним чином. Почніть знову."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Частина не надійшла. Ваш сервер може обмежувати розмір завантажень; спробуйте ще раз."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Поставте прапорець, щоб підтвердити, що імпорт замінить вміст і базу даних цього сайту."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Виберіть архів для імпорту: завантажте його, вставте посилання або виберіть файл із папки імпорту."
 
@@ -1231,7 +1241,7 @@ msgstr "%1$s — повторна спроба через %2$d с."
 msgid "Cancelled."
 msgstr "Скасовано."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Резервні копії надсилаються в одне місце призначення сховища. Відредагуйте або видаліть наявне, щоб використати інше."
 
@@ -1375,6 +1385,179 @@ msgstr "%s не містить вмісту WordPress (немає папки wp-
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Цей файл .wpress зашифровано або стиснуто за допомогою All-in-One WP Migration. Експортуйте його знову з вимкненим шифруванням та стисненням, а потім імпортуйте."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "Не вдалося завершити дію. Спробуйте ще раз, і якщо помилка повторюється, зверніться до адміністратора сайту."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "Підʼєднати застосунок штучного інтелекту"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Термін дії цього запиту на підключення минув. Поверніться до застосунку та почніть підключення знову."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s запитує дозвіл на використання %2$s на цьому сайті як %3$s. Він може робити лише те, що дозволено робити вашому обліковому запису WordPress, і ви можете будь-коли від’єднати його в налаштуваннях AI agents (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s ідентифікував себе з %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s зареєструвався автоматично. Продовжуйте, лише якщо ви ініціювали це з %2$s."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Ваш обліковий запис не може використовувати ці інструменти на цьому сайті. Зверніться до адміністратора."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Після відповіді ви повернетеся до %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Дозволити %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Не дозволяти"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude та ChatGPT: увійдіть натомість"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Додайте адресу підключення як власний з’єднувач у Claude або як власний сервер MCP у ChatGPT. Вони відкриють цей сайт, щоб ви могли їх схвалити; жодного пароля копіювати не потрібно."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Програми штучного інтелекту, підключені до вашого облікового запису:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Від'єднати"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Інші додатки ШІ: пароль додатка"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Обов’язкове значення відсутнє або має неправильний формат. Перевірте вхідну схему можливості."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Сайт відхилив запит."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Невідомий інструмент."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "ШІ-агенти (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Дозвольте ШІ-асистентам, таким як Claude, Cursor або VS Code, працювати на цьому сайті для вас через MCP (Model Context Protocol). Вони входять як користувач WordPress (Claude і ChatGPT — після їх схвалення тут, інші — за допомогою пароля застосунку) і можуть робити лише те, що дозволено цьому користувачеві."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "ШІ-агентам потрібен WordPress 6.9 або новішої версії. Оновіть WordPress, щоб використовувати їх."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Дозволити агентам ШІ (MCP)"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Вимкнено: наведені нижче інструменти та їхні маршрути REST взагалі не зареєстровані."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Адреса підключення (кінцева точка MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Створіть пароль програми для свого користувача"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Додайте це до налаштувань MCP вашого AI-застосунку, вказавши своє ім'я користувача та цей пароль:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: розмістіть той самий запис під \"servers\" у .vscode/mcp.json, а не під \"mcpServers\"."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Інструменти, які агент ШІ може використовувати тут (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Посібник користувача: ШІ-агенти та MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Документація для розробників: можливості, REST та MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Прочитайте резервні копії цього сайту, поточну резервну копію та місце збереження резервних копій."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Резервні копії цього сайту, лише для читання: ніщо тут не запускає, не відновлює і не видаляє резервну копію."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Список резервних копій"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Перелічує кожну повну резервну копію у сховищі, яке використовує цей сайт, починаючи з найновіших: коли її створено, що містить, її розмір і чи зашифрована вона (fresh: true знову зчитує сховище замість десятихвилинного списку)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Читати стан резервної копії"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "Повертає резервну копію, відновлення або імпорт, що виконується зараз (етап і хід виконання), а також останні завершені завдання разом із тим, як завершилося кожне з них."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Показати, де зберігаються резервні копії"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Перелічує сховище, до якого цей сайт створює резервні копії: його назву, його тип (Dropbox, Google Drive, сумісне з S3), чи воно ввімкнене та чи здійснено вхід. Його налаштування та ключі ніколи не повертаються."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Не вдалося прочитати сховище резервних копій: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

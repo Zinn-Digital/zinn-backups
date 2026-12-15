@@ -36,159 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "%s ichida manifest.json yoʻq. Butun zaxira nusxasi papkasini xotirangizdan yuklab oling; manifestsiz papka tugallanmagan zaxira nusxasidir."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s Zinn® Backups manifesti emas."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Ushbu zaxira nusxasi shifrlangan. ZINN_BACKUPS_PASSPHRASE muhit oʻzgaruvchisini oʻrnating yoki maxfiy iborani kiritish uchun terminalda chiqaruvchini ishga tushiring."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Shifrlash paroli:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Ushbu zaxira nusxasi shifrlangan va bu PHP-da sodium kengaytmasi mavjud emas. Chiqaruvchini sodium mavjud boʻlgan PHP bilan ishga tushiring (u PHP 7.2 dan beri oʻrnatilgan)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s shifrlangan Zinn® Backups fayli emas."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%s shifrini yechib boʻlmadi: parol iborasi notoʻgʻri yoki fayl shikastlangan."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s toʻliq emas: uni qayta yuklab oling."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s %2$s ichida topilmadi. Uni xotirangizdan ushbu jildga yuklab oling va ajratib oluvchini qayta ishga tushiring."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s manifestdagi nazorat summasiga mos kelmaydi: uni qayta yuklab oling."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "Ushbu PHP siqilgan fayllarni o‘qiy olmaydi (zlib yetishmayapti), shuning uchun zaxira nusxasi indeksini o‘qib bo‘lmadi."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "Ushbu PHP-da zip kengaytmasi mavjud emas. php-zip-ni oʻrnating (yoki u mavjud boʻlgan PHP-dan foydalaning) va ajratib oluvchini qayta ishga tushiring."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s o‘qiladigan zip fayl emas: uni qayta yuklab oling."
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for uz: ['backup'] -> ['zaxira']
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr ""
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Zaxira nusxasi jildi"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for uz: ['backup', 'destination', 'path'] -> ['zaxira', 'manzil', 'yo']
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Moʻljal"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Yoʻl prefiksi"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Foydalanish: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "%1$s zaxira nusxasi (%2$s), yaratilgan vaqti: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Sayt: %1$s (WordPress %2$s, jadval prefiksi %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Fayllar: %2$d qismda %1$d; shifrlangan: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "Yoʻq"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "ha"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "Buning yonida avvalgi zaxira nusxasi jildi %s ham kerak."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d ta fayl, shuningdek, maʼlumotlar bazasi."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "%s manzili yaratib boʻlmadi."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%1$s %2$s ichida mavjud emas."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "Bu PHP siqilgan fayllarni oʻqiy olmaydi (zlib yetishmayapti), shuning uchun maʼlumotlar bazasini chiqarib boʻlmadi."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "Maʼlumotlar bazasi %s ga yozildi"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "Xavfsiz boʻlmagan yoʻlga ega %d fayl yozilmadi."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d fayl %2$s manziliga yozildi"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Zaxira nusxalar"
 
@@ -634,7 +643,7 @@ msgid "Size of each part (MB)"
 msgstr "Har bir qismning hajmi (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Plagin o‘chirilgan bo‘lsa ham zaxira nusxalarini yaratishni davom ettirish"
 
@@ -646,7 +655,7 @@ msgstr "Siz yoqmaguningizcha oʻchiq boʻladi. Agar ushbu plagin oʻchirib qoʻy
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Yuklagich hali oʻz oʻrnida emas. Zinn® Backups majburiy plaginlar jildiga oʻzi yozmaydi: quyidagi kodni ushbu yoʻldagi yangi faylga nusxalang (WP-CLI uni quyidagicha chiqaradi: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Sozlamalarni saqlash"
 
@@ -774,11 +783,11 @@ msgstr "Ushbu xotira manzili endi bu saytda saqlanmaydi."
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Keyingi bosqichli zaxira nusxalari shunga asoslangan. Avval ularni oʻchirib tashlang."
+msgstr "Later bosqichli zaxira nusxalari ushbu nusxa asosida yaratilgan. Avval ularni oʻchirib tashlang."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Bunday identifikatorga ega manzil yo‘q. Qarang: wp zinn-backups destination list"
 
@@ -950,86 +959,86 @@ msgstr "Yuklovchi kodini %s manzilidagi yangi faylga nusxalang (sozlamalar sahif
 msgid "The loader could not be removed."
 msgstr "Yuklagichni olib tashlab bo‘lmadi."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups plagin oʻchirilgan boʻlsa ham, davom etayotgan zaxiralash yoki qayta tiklashni hamda uning WP-CLI buyruqlarini ishlab turishini taʼminlay oladi. U buni siz must-use plaginlar jildiga nusxalaydigan kichik yuklovchi yordamida amalga oshiradi; sozlamalar sahifasi kodni koʻrsatadi."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "Yoʻq, rahmat"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "Sizda zaxira nusxalarini boshqarish huquqi yoʻq."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups o‘chirilgan, ammo must-use plaginlari jildidagi uning yuklagichi har qanday davom etayotgan zaxira nusxalash yoki tiklash jarayonini hamda uning WP-CLI buyruqlarini ishlab turishini ta’minlaydi."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Orqa fonda ishlashini toʻxtating"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Tiklash jarayoni ushbu sayt fayllari va maʼlumotlar bazasini almashtirishini tasdiqlash uchun katakchani belgilang."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Avval manzilni saqlang."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "Ulandi: sinov fayli yozildi va oʻchirildi."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Avval Dropbox ilovangizning ilova kalitini kiriting (shakl yonidagi bosqichlarga qarang)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Ushbu turdagi xotira tizimga kirmaydi."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "Kirish muddati tugadi. Yana Ulanish tugmasini bosing."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox ulandi."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Sozlamalar saqlandi. Orqa fon yuklovchisi: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "Sozlamalar saqlandi."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Boshqa zaxira nusxalash, tiklash yoki import jarayoni davom etmoqda. U tugashini kuting yoki uni bekor qiling."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Yuklash toʻgʻri boshlanmadi. Qaytadan boshlang."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Qism yetib kelmadi. Serveringiz yuklash hajmini cheklashi mumkin; qayta urinib koʻring."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Import ushbu sayt tarkibini va maʼlumotlar bazasini almashtirishini tasdiqlash uchun katakchani belgilang."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Import qilish uchun arxivni tanlang: uni yuklang, havolani qoʻying yoki import jildidan birini tanlang."
 
@@ -1224,7 +1233,7 @@ msgstr "%1$s — %2$d soniyadan soʻng qayta urinilmoqda."
 msgid "Cancelled."
 msgstr "Bekor qilindi."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Zaxira nusxalari bitta saqlash manziliga yuboriladi. Boshqasidan foydalanish uchun mavjudini tahrirlang yoki olib tashlang."
 
@@ -1368,6 +1377,179 @@ msgstr "%s ichida hech qanday WordPress tarkibi (wp-content jildi va maʼlumotla
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Ushbu .wpress fayli All-in-One WP Migration tomonidan shifrlangan yoki siqilgan. Uni shifrlash va siqishni oʻchirib qayta eksport qiling, soʻngra oʻshani import qiling."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "Amalni yakunlab bo‘lmadi. Qaytadan urinib ko‘ring va agar xatolik takrorlansa, sayt administratori bilan bog‘laning."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "AI ilovasini ulang"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Ushbu ulanish soʻrovining amal qilish muddati tugadi. Ilovaga qayting va qayta ulanishni boshlang."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s ushbu saytda %3$s sifatida %2$s dan foydalanishni soʻramoqda. U faqat sizning WordPress hisobingizga ruxsat berilgan amallarni bajara oladi va uni istalgan vaqtda AI agents (MCP) sozlamalaridan uzishingiz mumkin."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s oʻzini %2$s dan tanitdi."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s avtomatik tarzda roʻyxatdan oʻtdi. Buni faqat %2$s orqali boshlagan boʻlsangizgina davom eting."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Hisobingiz ushbu saytda ushbu asboblardan foydalana olmaydi. Administratordan soʻrang."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Javob berganingizdan soʻng, %s ga qaytasiz."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "%s ruxsat berish"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Ruxsat bermaslik"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude va ChatGPT: buning oʻrniga tizimga kiring"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Ulanish manzilini Claude dasturida maxsus ulovchi sifatida yoki ChatGPT dasturida maxsus MCP serveri sifatida qoʻshing. Ularni tasdiqlashingiz uchun ular ushbu saytni ochadilar; nusxalash uchun hech qanday parol talab qilinmaydi."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Hisobingizga ulangan AI ilovalari:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Uzish"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Boshqa AI ilovalari: ilova paroli"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Talab qilinadigan qiymat yetishmayapti yoki noto‘g‘ri shaklda. Qobiliyatning kiritish sxemasini tekshiring."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Sayt soʻrovni rad etdi."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Nomaʼlum vosita."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "SI agentlari (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Claude, Cursor yoki VS Code kabi sunʼiy intellekt yordamchilariga MCP (Model Context Protocol) orqali ushbu saytda siz uchun ishlashiga ruxsat bering. Ular WordPress foydalanuvchisi sifatida tizimga kiradi (Claude va ChatGPT bu yerda tasdiqlash orqali, boshqalar esa ilova paroli yordamida) va faqat oʻsha foydalanuvchiga ruxsat berilgan amallarnigina bajara oladi."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Sun'iy intellekt agentlari uchun WordPress 6.9 yoki undan keyingi versiyasi talab qilinadi. Ulardan foydalanish uchun WordPress-ni yangilang."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Sunʼiy intellekt agentlariga (MCP) ruxsat berish"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Oʻchiq: quyidagi asboblar va ularning REST marshrutlari umuman roʻyxatdan oʻtmagan."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Ulanish manzili (MCP oxirgi nuqtasi)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Foydalanuvchingiz uchun ilova parolini yarating"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Buni foydalanuvchi nomingiz va oʻsha parol bilan AI ilovangizning MCP sozlamalariga qoʻshing:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: ayni yozuvni .vscode/mcp.json faylidagi \"mcpServers\" ostiga emas, \"servers\" ostiga qoʻying."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "AI agenti bu yerda foydalanishi mumkin boʻlgan asboblar (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Foydalanuvchi qoʻllanmasi: Sunʼiy intellekt agentlari va MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Dasturchi hujjatlari: imkoniyatlar, REST va MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Ushbu saytning zaxira nusxalarini, jarayondagi zaxira nusxasini va zaxira nusxalari qayerda saqlanishini o‘qing."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Ushbu saytning zaxira nusxalari, faqat oʻqish uchun: bu yerdagi hech narsa zaxira nusxasini boshlamaydi, qayta tiklamaydi yoki oʻchirmaydi."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Zaxira nusxalarini roʻyxatlash"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Ushbu sayt foydalanadigan xotiradagi har bir toʻliq zaxira nusxasini eng yangisidan boshlab roʻyxatlaydi: u qachon yaratilgani, nimalarni oʻz ichiga olgani, hajmi va shifrlanganligi (fresh: true oʻn daqiqalik roʻyxat oʻrniga xotirani qayta oʻqiydi)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Zaxira nusxasi holatini oʻqing"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "Ayni paytda bajarilayotgan zaxira nusxasi, tiklash yoki import amalini (bosqich va jarayon), hamda har biri qanday yakunlangani bilan birga oxirgi tugatilgan vazifalarni qaytaradi."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Zaxira nusxalari qayerda saqlanishini roʻyxatlash"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Ushbu sayt zaxira nusxasini yaratadigan xotirani sanab oʻtadi: uning nomi, turi (Dropbox, Google Drive, S3-mos keluvchi), yoqilganligi va tizimga kirilganligi. Uning sozlamalari va kalitlari hech qachon qaytarilmaydi."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Zaxira nusxasi xotirasini o‘qib bo‘lmadi: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

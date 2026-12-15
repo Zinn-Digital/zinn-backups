@@ -36,158 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "%s இல் manifest.json இல்லை. உங்கள் சேமிப்பகத்திலிருந்து முழு காப்புப்பிரதி கோப்புறையையும் பதிவிறக்கவும்; manifest இல்லாத கோப்புறை முழுமையடையாத காப்புப்பிரதியாகும்."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s என்பது Zinn® Backups மேனிஃபெஸ்ட் அல்ல."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "இந்தக் காப்புப்பிரதி என்க்ரிப்ட் செய்யப்பட்டுள்ளது. ZINN_BACKUPS_PASSPHRASE சூழல் மாறியை அமைக்கவும், அல்லது கடவுச்சொற்றொடரைத் தட்டச்சு செய்ய டெர்மினலில் எக்ஸ்ட்ராக்டரை இயக்கவும்."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "குறியாக்க கடவுச்சொற்றொடர்:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "இந்தக் காப்புப்பிரதி குறியாக்கம் செய்யப்பட்டுள்ளது மற்றும் இந்த PHP-இல் sodium நீட்டிப்பு இல்லை. sodium உள்ள PHP மூலம் பிரித்தெடுப்பானை இயக்கவும் (இது PHP 7.2 முதல் உள்ளமைக்கப்பட்டுள்ளது)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s மறைகுறியாக்கப்பட்ட Zinn® Backups கோப்பு அல்ல."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%s-ஐ மறைகுறியாக்க முடியவில்லை: கடவுச்சொற்றொடர் தவறானது அல்லது கோப்பு சேதமடைந்துள்ளது."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s முழுமையடையவில்லை: தயவுசெய்து மீண்டும் பதிவிறக்கவும்."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%2$s இல் %1$s இல்லை. அதை உங்கள் சேமிப்பகத்திலிருந்து அந்தக் கோப்புறைக்குள் பதிவிறக்கம் செய்து பிரித்தெடுப்பானை மீண்டும் இயக்கவும்."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s என்பது மேனிஃபெஸ்ட்டில் உள்ள செக்சம்மிற்குப் பொருந்தவில்லை: அதை மீண்டும் பதிவிறக்கவும்."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "இந்த PHP சுருக்கப்பட்ட கோப்புகளைப் படிக்க முடியாது (zlib விடுபட்டுள்ளது), எனவே காப்புப்பிரதி அட்டவணையைப் படிக்க முடியவில்லை."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "இந்த PHP-யில் zip நீட்டிப்பு இல்லை. php-zip-ஐ நிறுவுங்கள் (அல்லது அதைக் கொண்டுள்ள ஒரு PHP-ஐப் பயன்படுத்துங்கள்) மற்றும் பிரித்தெடுப்பானை மீண்டும் இயக்கவும்."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s படிக்கக்கூடிய zip கோப்பு அல்ல: தயவுசெய்து அதை மீண்டும் பதிவிறக்கவும்."
 
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr "பயன்பாடு: php zinn-backups-extract.php info|list <backup folder>"
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "காப்புப்பிரதி கோப்புறை"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for ta: ['backup', 'destination', 'path'] -> []
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "சேருமிடம்"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "பாதை முன்னொட்டு"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "பயன்பாடு: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "காப்புப்பிரதி %1$s (%2$s), %3$s அன்று உருவாக்கப்பட்டது"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "தளம்: %1$s (WordPress %2$s, அட்டவணை முன்னொட்டு %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "கோப்புகள்: %2$d பகுதிகளில் %1$d; குறியாக்கம் செய்யப்பட்டது: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "இல்லை"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "ஆம்"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "இதனுடன் முந்தைய காப்புப்பிரதி கோப்புறை %s உம் தேவைப்படுகிறது."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d கோப்புகள், மற்றும் தரவுத்தளம்."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "இலக்கு %s-ஐ உருவாக்க முடியவில்லை."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%2$s இலிருந்து %1$s விடுபட்டுள்ளது."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "இந்த PHP-ஆல் சுருக்கப்பட்ட கோப்புகளைப் படிக்க முடியாது (zlib விடுபட்டுள்ளது), எனவே தரவுத்தளத்தைப் பிரித்தெடுக்க முடியவில்லை."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "தரவுத்தளம் %s இல் எழுதப்பட்டது"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "பாதுகாப்பற்ற பாதையைக் கொண்ட %d கோப்புகள் எழுதப்படவில்லை."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d கோப்புகள் %2$s இல் எழுதப்பட்டன"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "காப்புப்பிரதிகள்"
 
@@ -633,7 +643,7 @@ msgid "Size of each part (MB)"
 msgstr "ஒவ்வொரு பகுதியின் அளவு (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "செருகுநிரல் முடக்கப்பட்டிருக்கும்போதும் காப்புப்பிரதிகளைத் தொடர்ந்து இயக்கவும்"
 
@@ -645,7 +655,7 @@ msgstr "நீங்கள் இயக்கும் வரை முடக்
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "லோடர் இன்னும் சரியான இடத்தில் இல்லை. Zinn® Backups கட்டாயப் பயன்பாட்டுச் செருகுநிரல்கள் (must-use plugins) கோப்புறைக்குள் தானாகவே எழுதுவதில்லை: கீழே உள்ள குறியீட்டை இந்தப் பாதையில் உள்ள ஒரு புதிய கோப்பில் நகலெடுக்கவும் (WP-CLI இதை இவ்வாறு அச்சிடுகிறது: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "அமைப்புகளைச் சேமிக்கவும்"
 
@@ -773,11 +783,11 @@ msgstr "அந்தச் சேமிப்பக இலக்கு இந்
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "பிந்தைய கூடுதல் காப்புப்பிரதிகள் இதன் அடிப்படையில் கட்டமைக்கப்பட்டுள்ளன. முதலில் அவற்றை நீக்கவும்."
+msgstr "Later அதிகரிக்கும் காப்புப்பிரதிகள் இதன் மேல் உருவாக்கப்பட்டுள்ளன. முதலில் அவற்றை நீக்கவும்."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "அந்த ஐடியுடன் இலக்கு எதுவும் இல்லை. பார்க்க: wp zinn-backups destination list"
 
@@ -949,86 +959,86 @@ msgstr "ஏற்றி குறியீட்டை %s இல் உள்ள
 msgid "The loader could not be removed."
 msgstr "ஏற்றி அகற்றப்பட முடியவில்லை."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "செருகுநிரல் முடக்கப்பட்டிருந்தாலும் கூட, Zinn® Backups செயல்பாட்டில் உள்ள காப்புப்பிரதி அல்லது மீட்டெடுப்பை, மற்றும் அதன் WP-CLI கட்டளைகளை தொடர்ந்து இயங்க வைக்க முடியும். must-use செருகுநிரல்கள் கோப்புறைக்குள் நீங்கள் நகலெடுக்கும் ஒரு சிறிய ஏற்றான் மூலம் இது இதைச் செய்கிறது; அமைப்புகள் பக்கம் குறியீட்டைக் காட்டுகிறது."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "இல்லை, நன்றி"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "காப்புப்பிரதிகளை நிர்வகிக்க உங்களுக்கு அனுமதியில்லை."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups முடக்கப்பட்டுள்ளது, ஆனால் must-use செருகுநிரல்கள் கோப்புறையில் உள்ள அதன் ஏற்றி, செயல்பாட்டில் உள்ள எந்தவொரு காப்புநகல் அல்லது மீட்டமைப்பையும், அதன் WP-CLI கட்டளைகளையும் தொடர்ந்து செயல்பட வைக்கிறது."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "இது பின்னணியில் இயங்குவதை நிறுத்துங்கள்"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "மீட்டமைப்பானது இந்தத் தளத்தின் கோப்புகளையும் தரவுத்தளத்தையும் மாற்றியமைக்கும் என்பதை உறுதிப்படுத்த பெட்டியைத் தேர்வுசெய்யவும்."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "முதலில் சேருமிடத்தைச் சேமிக்கவும்."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "இணைக்கப்பட்டது: ஒரு சோதனை கோப்பு எழுதப்பட்டு நீக்கப்பட்டது."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "முதலில் உங்கள் Dropbox செயலியின் செயலி சாவியை உள்ளிடவும் (படிவத்தின் அருகிலுள்ள படிகளைப் பார்க்கவும்)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "இந்த வகை சேமிப்பகம் உள்நுழையாது."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "உள்நுழைவு காலாவதியானது. மீண்டும் இணை என்பதை அழுத்தவும்."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox இணைக்கப்பட்டுள்ளது."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "அமைப்புகள் சேமிக்கப்பட்டன. பின்னணி ஏற்றி: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "அமைப்புகள் சேமிக்கப்பட்டன."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "மற்றொரு காப்புப்பிரதி, மீட்டமைத்தல் அல்லது இறக்குமதி செயல்பாட்டில் உள்ளது. அது முடியும் வரை காத்திருக்கவும், அல்லது அதை ரத்துசெய்யவும்."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "பதிவேற்றம் சரியாகத் தொடங்கவில்லை. மீண்டும் தொடங்கவும்."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "துண்டு வரவில்லை. உங்கள் சேவையகம் பதிவேற்ற அளவுகளைக் கட்டுப்படுத்தக்கூடும்; மீண்டும் முயற்சிக்கவும்."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "இறக்குமதியானது இந்தத் தளத்தின் உள்ளடக்கம் மற்றும் தரவுத்தளத்தை மாற்றியமைக்கும் என்பதை உறுதிப்படுத்த பெட்டியைத் தேர்வுசெய்யவும்."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "இறக்குமதி செய்ய காப்பகத்தைத் தேர்வுசெய்யவும்: அதைப் பதிவேற்றவும், இணைப்பை ஒட்டவும், அல்லது இறக்குமதி கோப்புறையிலிருந்து ஒன்றைத் தேர்ந்தெடுக்கவும்."
 
@@ -1223,7 +1233,7 @@ msgstr "%1$s — %2$d வினாடிகளில் மீண்டும்
 msgid "Cancelled."
 msgstr "ரத்துசெய்யப்பட்டது."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "காப்புப்பிரதிகள் ஒரு சேமிப்பக இலக்கிற்குச் செல்கின்றன. வேறு ஒன்றைப் பயன்படுத்த உங்களிடம் உள்ளதைத் திருத்தவும் அல்லது அகற்றவும்."
 
@@ -1367,6 +1377,179 @@ msgstr "%s-இல் எந்த WordPress உள்ளடக்கமும்
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "இந்த .wpress கோப்பு All-in-One WP Migration மூலம் என்க்ரிப்ட் அல்லது சுருக்கப்பட்டுள்ளது. என்க்ரிப்ஷன் மற்றும் சுருக்கத்தை முடக்கிவிட்டு மீண்டும் ஏற்றுமதி செய்யவும், பின்னர் அதை இறக்குமதி செய்யவும்."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "செயலை முடிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும், தொடர்ந்து தோல்வியுற்றால், தள நிர்வாகியைத் தொடர்பு கொள்ளவும்."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "ஒரு AI செயலியை இணைக்கவும்"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "இந்த இணைப்பு கோரிக்கையின் காலாவதி முடிந்துவிட்டது. செயலிக்குத் திரும்பிச் சென்று மீண்டும் இணைக்கத் தொடங்குங்கள்."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s இந்த தளத்தில் %2$s-ஐ %3$s-ஆகப் பயன்படுத்தக் கேட்கிறது. உங்கள் WordPress கணக்கு செய்ய அனுமதிக்கப்பட்டதை மட்டுமே இது செய்ய முடியும், மேலும் AI agents (MCP) அமைப்புகளில் இருந்து இதை எப்போது வேண்டுமானாலும் துண்டிக்கலாம்."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s தன்னை %2$s இலிருந்து அடையாளம் காட்டியது."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s தானாகவே பதிவுசெய்யப்பட்டது. இதை %2$s இலிருந்து தொடங்கியிருந்தால் மட்டுமே தொடரவும்."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "உங்கள் கணக்கு இந்த தளத்தில் இந்த கருவிகளைப் பயன்படுத்த முடியாது. ஒரு நிர்வாகியிடம் கேளுங்கள்."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "நீங்கள் பதிலளித்த பிறகு %s என்பதற்குத் திரும்புவீர்கள்."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "%s-ஐ அனுமதி"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "அனுமதிக்க வேண்டாம்"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude மற்றும் ChatGPT: அதற்குப் பதிலாக உள்நுழையவும்"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "இணைப்பு முகவரியை Claude-இல் தனிப்பயன் இணைப்பியாகவோ (custom connector), அல்லது ChatGPT-இல் தனிப்பயன் MCP சேவையகமாகவோ சேர்க்கவும். நீங்கள் அவற்றை அங்கீகரிக்கும் வகையில் அவை இந்தத் தளத்தைத் திறக்கும்; நகலெடுப்பதற்கு எந்தக் கடவுச்சொல்லும் இல்லை."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "உங்கள் கணக்குடன் இணைக்கப்பட்டுள்ள AI செயலிகள்:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "துண்டிக்கவும்"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "பிற AI செயலிகள்: ஒரு பயன்பாட்டுக் கடவுச்சொல்"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "தேவையான மதிப்பு விடுபட்டுள்ளது அல்லது தவறான வடிவத்தில் உள்ளது. திறனின் உள்ளீட்டு திட்ட அமைப்பைச் சரிபார்க்கவும்."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "தளம் கோரிக்கையை நிராகரித்தது."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "தெரியாத கருவி."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "AI முகவர்கள் (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "MCP (Model Context Protocol) வழியாக Claude, Cursor அல்லது VS Code போன்ற AI உதவியாளர்கள் உங்களுக்காக இந்த தளத்தில் பணிபுரிய அனுமதியுங்கள். அவர்கள் ஒரு WordPress பயனராக உள்நுழைகிறார்கள் (இங்கே Claude மற்றும் ChatGPT-ஐ அங்கீகரிப்பதன் மூலமும், மற்றவை பயன்பாட்டுக் கடவுச்சொல் மூலமும்) மேலும் அந்தப் பயனருக்கு என்ன செய்ய அனுமதி உள்ளதோ அதை மட்டுமே செய்ய முடியும்."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "AI முகவர்களுக்கு WordPress 6.9 அல்லது அதற்குப் பிந்தைய பதிப்பு தேவைப்படுகிறது. அவற்றைப் பயன்படுத்த WordPress-ஐப் புதுப்பிக்கவும்."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "AI முகவர்களை (MCP) அனுமதிக்கவும்"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "முடக்கப்பட்டது: கீழே உள்ள கருவிகள் மற்றும் அவற்றின் REST வழிகள் பதிவு செய்யப்படவில்லை."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "இணைப்பு முகவரி (MCP இறுதிப்புள்ளி)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "உங்கள் பயனருக்கு ஒரு பயன்பாட்டுக் கடவுச்சொல்லை உருவாக்கவும்"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "உங்கள் பயனர்பெயர் மற்றும் அந்த கடவுச்சொல்லுடன் இதை உங்கள் AI செயலியின் MCP அமைப்புகளில் சேர்க்கவும்:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: அதே உள்ளீட்டை .vscode/mcp.json இல் \"mcpServers\" இன் கீழ் இல்லாமல், \"servers\" இன் கீழ் வைக்கவும்."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "ஒரு AI முகவர் இங்கே பயன்படுத்தக்கூடிய கருவிகள் (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "பயனர் வழிகாட்டி: AI முகவர்கள் மற்றும் MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "டெவலப்பர் ஆவணங்கள்: திறன்கள், REST மற்றும் MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "இந்த தளத்தின் காப்புப்பிரதிகள், செயல்பாட்டில் உள்ள காப்புப்பிரதி மற்றும் காப்புப்பிரதிகள் எங்கு சேமிக்கப்பட்டுள்ளன என்பதைப் படிக்கவும்."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "இந்த தளத்தின் காப்புப்பிரதிகள், படிக்க மட்டும்: இங்கு எதுவும் ஒரு காப்புப்பிரதியைத் தொடங்கவோ, மீட்டமைக்கவோ அல்லது நீக்கவோ செய்யாது."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "காப்புப்பிரதிகளைப் பட்டியலிடுங்கள்"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "இந்த தளம் பயன்படுத்தும் சேமிப்பகத்தில் உள்ள ஒவ்வொரு முழுமையான காப்புப்பிரதியையும் பட்டியலிடுகிறது, புதியது முதலில்: அது எப்போது உருவாக்கப்பட்டது, அதில் என்ன உள்ளது, அதன் அளவு மற்றும் அது என்க்ரிப்ட் செய்யப்பட்டுள்ளதா (fresh: true என்பது பத்து நிமிட பட்டியலுக்கு பதிலாக சேமிப்பகத்தை மீண்டும் படிக்கிறது)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "காப்புப்பிரதி நிலையைப் படிக்கவும்"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "தற்போது இயங்கும் காப்புப்பிரதி, மீட்டமைத்தல் அல்லது இறக்குமதி (நிலை மற்றும் முன்னேற்றம்), மற்றும் கடைசியாக முடிந்த பணிகள் ஒவ்வொன்றும் எவ்வாறு முடிந்தன என்பதையும் வழங்குகிறது."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "காப்புப்பிரதிகள் எங்கு சேமிக்கப்படுகின்றன என்பதைப் பட்டியலிடுங்கள்"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "இந்த தளம் காப்புப் பிரதி எடுக்கும் சேமிப்பகத்தைப் பட்டியலிடுகிறது: அதன் பெயர், அதன் வகை (Dropbox, Google Drive, S3-இணக்கமானது), அது இயக்கப்பட்டுள்ளதா மற்றும் உள்நுழைந்துள்ளதா என்பது. அதன் அமைப்புகள் மற்றும் விசைகள் எப்போதும் திருப்பித் தரப்படாது."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "காப்புப்பிரதி சேமிப்பகத்தைப் படிக்க முடியவில்லை: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

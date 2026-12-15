@@ -36,159 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "Babu manifest.json a cikin %s. Zazzage dukan babban fayil na ajiyar ajiya daga wurin Ajiya naku; babban fayil ɗin da ba shi da manifest ajiyar ajiya ce da ba a gama ba."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s ba bayanin Zinn® Backups ba ne."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Wannan ajiyar ajiya an rufa mata asiri. Saita ma'aunin muhalli na ZINN_BACKUPS_PASSPHRASE, ko kunna mai fitarwa a cikin terminal don buga kalmar sirri."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Kalmar sirri ta ɓoye bayanai:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Wannan ajiyar ajiya tana ɓoye kuma wannan PHP ba shi da tsawo na sodium. Gudanar da mai cirewa tare da PHP wanda ke da sodium (an gina shi a ciki tun PHP 7.2)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s ba ɓoyayyen fayil na Zinn® Backups ba ne."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "Ba a iya buɗe ɓoyayyen bayanin %s ba: kalmar sirrin ba daidai ba ce ko kuma fayil ɗin ya lalace."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s bai cika ba: sake saukewarsa."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s ya ɓace daga %2$s. Sauke shi daga wurin Ajiya naka zuwa wancan babban fayil ɗin sannan ka sake kunna mai fitarwa."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s bai yi daidai da checksum ɗin da ke cikin manifest ba: sake saukar da shi."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "Wannan PHP ba zai iya karanta fayiloli da aka matsa ba (babu zlib), saboda haka ba a iya karanta ma'ajiyar ajiyar ajiya ba."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "Wannan PHP ba ta da tsawo na zip. Shigar da php-zip (ko amfani da PHP da ke da shi) sannan ku sake gudanar da mai cirewa."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s ba fayil na zip ne da za a iya karantawa ba: sake saukar da shi."
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for ha: ['backup'] -> ['babban']
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr ""
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Jakar ajiyar ajiya"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for ha: ['backup', 'destination', 'path'] -> ['babban', 'makoma', 'path']
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Wurin da aka nufa"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Gaban hanyar fayil"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Amfani: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "Ajiyar ajiya %1$s (%2$s), an yi shi %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Shafi: %1$s (WordPress %2$s, mafarin tebur %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Fayiloli: %1$d a cikin bangarori %2$d; an ɓoye: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "A'a"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "I"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "Kuma yana buƙatar babban fayil ɗin ajiyar ajiya na baya %s kusa da wannan."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d fayiloli, tare da tushen Bayanai."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "Ba a iya ƙirƙirar wurin da za a nufa ba %s."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "Ba a sami %1$s daga %2$s ba."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "Wannan PHP ba zai iya karanta matsattsun fayiloli ba (ba a sami zlib ba), saboda haka ba a iya cire tushen Bayanai ba."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "An rubuta tushen Bayanai zuwa %s"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "Ba a rubuta %d fayiloli masu hanyar da ba ta da aminci ba."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "An rubuta fayiloli %1$d zuwa %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Ajiye bayanan sirri"
 
@@ -634,7 +643,7 @@ msgid "Size of each part (MB)"
 msgstr "Girmar kowane sashi (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Ci gaba da yin ajiyar waje lokacin da aka kashe manhajar"
 
@@ -646,7 +655,7 @@ msgstr "A kashe yake sai dai in kun kunna shi. Yana sa adana bayanai, mayar da b
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Manhajar lodi ba ta shiga muhallinta ba tukuna. Zinn® Backups ba ya rubutawa a cikin babban fayil na must-use plugins da kansa: kwafi lambar da ke ƙasa zuwa sabon fayil a wannan hanyar (WP-CLI yana buga ta tare da: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Ajiye saituna"
 
@@ -774,11 +783,11 @@ msgstr "Wannan wurin ajiyar ba a sake adana shi a wannan rukunin yanar gizon ba.
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Karin madadin ajiyar bayanan na baya sun dogara ne a kan wannan. Da farko share wadannan."
+msgstr "Kariyar ajiye bayanai na Later an gina su ne akan wannan. Fara goge wadancan."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Babu makoma mai wannan ID. Duba: wp zinn-backups destination list"
 
@@ -950,86 +959,86 @@ msgstr "Kwafi lambar loader ɗin zuwa sabon fayil a %s (shafin saituna yana nuna
 msgid "The loader could not be removed."
 msgstr "Ba a iya cire mai ɗorawa ba."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups na iya ci gaba da aikin ajiye bayanai ko mayar da su da ke gudana, da kuma umarnin WP-CLI ɗinsa, yana aiki ko da an kashe manhajar. Yana yin haka ne da wani ɗan ƙaramin loda da kuke kwafa zuwa babban fayil ɗin manhajojin da dole ne a yi amfani da su (must-use); shafin saituna yana nuna lambar sirrin."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "A'a, na gode"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "Ba a ba ku izinin sarrafa ajiyar waje ba."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "An kashe Zinn® Backups, amma manhajar lodawa ta sa da ke cikin babban fayil na must-use plugins tana sa duk wani aikin adana bayanai ko dawo da su da ke kan gudana, da kuma umarnin WP-CLI na sa, su ci gaba da aiki."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Dakatar da shi daga aiki a bango"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Yi alama a akwatin don tabbatar da cewa mayar da bayanan zai maye gurbin fayiloli da rumbun adana bayanai na wannan rukunin yanar gizo."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Ajiye makomar da farko."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "An haɗa: an rubuta fayil ɗin gwaji kuma an cire shi."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Da farko shigar da maɓallin manhaja na manhajar Dropbox ɗinku (duba matakan da ke kusa da fom ɗin)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Irin wannan ma'ajiya ba ta shiga."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "Lokacin shiga ya ƙare. Danna Haɗa kuma."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "An haɗa Dropbox."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "An ajiye saituna. Mai lodi a bango: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "An ajiye saitunan."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Wani aikin ajiye bayanan sirri, mayarwa ko shigo da shi na gudana. Jira ya kammala, ko kuma ka soke shi."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Ba a fara loda fayil ɗin yadda ya kamata ba. Sake farawa."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Guntun bai iso ba. Sabar ɗinka na iya iyakance girman lodi; sake gwadawa."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Yi alama a akwatin don tabbatar da cewa shigo da kaya yana maye gurbin abun ciki da bayanan wannan rukunin yanar gizon."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Zaɓi rumbun ajiya da za a shigo da shi: loda shi, liƙa hanyar haɗi, ko zaɓi ɗaya daga babban fayil ɗin shigo da kaya."
 
@@ -1224,7 +1233,7 @@ msgstr "%1$s — za a sake gwadawa nan da daƙiƙa %2$d."
 msgid "Cancelled."
 msgstr "An soke."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Ajiye bayanan baya yana tafiya zuwa makoma ɗaya ta ajiya. Gyara ko cire wanda kake da shi don amfani da wani daban."
 
@@ -1368,6 +1377,179 @@ msgstr "%s ba shi da wani abun ciki na WordPress (babu babban fayil na wp-conten
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Wannan fayil ɗin .wpress yana da rufaffen sirri ko matsewa ta All-in-One WP Migration. Sake fitar da shi tare da kashe ɓoye sirri da matsawa, sannan shigo da wannan."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "Ba a iya kammala aikin ba. Sake gwadawa, kuma idan ya ci gaba da faduwa, tuntuɓi mai kula da shafi."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "Haɗa manhajar AI"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Wannan buƙatar haɗin ta ƙare. Koma zuwa manhaja sannan ka sake fara haɗawa."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s yana neman izinin amfani da %2$s a kan wannan shafi a matsayin %3$s. Zai iya yin abin da aka ba asusu naka na WordPress izinin yi kawai, kuma za ka iya cire haɗin a kowane lokaci daga saituna na AI agents (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s ya bayyana kansa daga %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s ya yi rajistar kansa ta atomatik. Ci gaba kawai idan ka fara wannan daga %2$s."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Asusunka ba zai iya amfani da waɗannan kayan aiki a wannan shafi ba. Tambayi mai gudanarwa."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Bayan ka ba da amsa za ka koma zuwa %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Bada izinin %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Kada a ba da izini"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude da ChatGPT: shiga maimakon haka"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Ƙara adireshin haɗin a matsayin mai haɗawa na al'ada a Claude, ko azaman saba ta MCP na al'ada a ChatGPT. Suna buɗe wannan shafi domin ku iya amincewa da su; babu kalmar sirri da za a kwafa."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Manhajojin AI da aka haɗa da asusunka:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Cire haɗi"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Sauran manhajojin AI: kalmar sirri ta manhaja"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Wani ƙimomin da ake buƙata ya ɓace ko kuma yana da tsari mara kyau. Duba tsarin shigar da ƙwarewar."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Shafin ya ƙi buƙatar."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Kayan aiki da ba a sani ba."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "Wakili na AI (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Bada damar mataimakan AI kamar Claude, Cursor ko VS Code su yi aiki a kan wannan shafi domin kai ta hanyar MCP (Model Context Protocol). Suna shiga a matsayin mai amfani da WordPress (Claude da ChatGPT ta hanyar amincewa da su a nan, wasu kuma tare da kalmar sirri ta manhaja) kuma za su iya yin abin da aka ba wannan mai amfani izinin yi kawai."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Wakilan AI suna buƙatar WordPress 6.9 ko kuma na gaba. Sabunta WordPress don amfani da su."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Ba da izinin wakilan AI (MCP)"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "A kashe: kayan aiki na ƙasa da hanyoyin REST ɗinsu ba su da rajista ko kaɗan."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Adireshin haɗi (matsayar MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Ƙirƙiri kalmar sirri ta manhaja don mai amfani da ku"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Ƙara wannan a saitunan MCP na manhajar AI ɗinku, tare da sunan mai amfani da kuma wannan kalmar sirri:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: saka shigarwa ɗaya a ƙarƙashin \"servers\" a cikin .vscode/mcp.json, ba a ƙarƙashin \"mcpServers\" ba."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Kayan aiki da wakilin AI zai iya amfani da su a nan (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Jagorar mai amfani: Wakilan AI da MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Takardun mai haɓakawa: iyawa, REST da MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Karanta ajiye bayanai na wannan shafi, ajiyar ajiya da ake yi a yanzu da kuma inda ake adana ajiye bayanai."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Ajiye bayanai na wannan shafi, don karantawa kawai: babu wani abu a nan da ke fara, mayarwa ko goge ajiyar ajiya."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Jera ajiye bayanan"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Yana lissafa kowane cikakken ajiyar ajiya a cikin wurin Ajiya da wannan shafi ke amfani da shi, na baya-bayan nan a farko: lokacin da aka yi shi, abin da ya ƙunsa, girmansa da kuma ko an ɓoye shi (fresh: true yana sake karanta wurin Ajiya maimakon jerin na mintuna goma)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Karanta halin ajiyar ajiya"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "Yana mayar da ajiyar ajiya, dawo da aiki ko shigo da kaya da ke gudana a yanzu (mataki da ci gaba), da kuma ayyukan karshe da aka kammala tare da yadda kowannensu ya ƙare."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Lissafa inda ake ajiye ajiye bayanai"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Yana lissafa wurin ajiya da wannan shafi yake adana kwafi zuwa ciki: sunansa, ire-irensa (Dropbox, Google Drive, mai jituwa da S3), ko an kunna shi da kuma ko an shiga ciki. Ba a taɓa dawo da saitunansa da makullansa ba."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Ba a iya karanta wurin Ajiya na ajiyar ajiya ba: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

@@ -36,159 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "ບໍ່ມີ manifest.json ໃນ %s. ດາວໂຫຼດໂຟນເດີການສຳຮອງຂໍ້ມູນທັງໝົດຈາກພື້ນທີ່ຈັດເກັບຂໍ້ມູນຂອງທ່ານ; ໂຟນເດີທີ່ບໍ່ມີ manifest ແມ່ນການສຳຮອງຂໍ້ມູນທີ່ຍັງບໍ່ສຳເລັດ."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s ບໍ່ແມ່ນມານີເຟສຂອງ Zinn® Backups."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "ການສຳຮອງຂໍ້ມູນນີ້ຖືກເຂົ້າລະຫັດໄວ້. ຕັ້ງຄ່າຕົວປ່ຽນສະພາບແວດລ້ອມ ZINN_BACKUPS_PASSPHRASE, ຫຼື ເປີດໃຊ້ງານເຄື່ອງມືແຍກຂໍ້ມູນໃນ terminal ເພື່ອພິມລະຫັດຜ່ານ."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "ວະລີຜ່ານການເຂົ້າລະຫັດ:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "ການສຳຮອງຂໍ້ມູນນີ້ຖືກເຂົ້າລະຫັດໄວ້ ແລະ PHP ນີ້ບໍ່ມີສ່ວນຂະຫຍາຍ sodium. ກະລຸນາເປີດໃຊ້ຕົວແຍກຂໍ້ມູນດ້ວຍ PHP ທີ່ມີ sodium (ມັນຖືກຕິດຕັ້ງມາພ້ອມຕັ້ງແຕ່ PHP 7.2)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s ບໍ່ແມ່ນໄຟລ໌ Zinn® Backups ທີ່ຖືກເຂົ້າລະຫັດໄວ້."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "ບໍ່ສາມາດຖອດລະຫັດ %s ໄດ້: ຂໍ້ຄວາມລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ ຫຼື ໄຟລ໌ເສຍຫາຍ."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s ບໍ່ສົມບູນ: ກະລຸນາດາວໂຫຼດອີກຄັ້ງ."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s ຂາດຫາຍໄປຈາກ %2$s. ດາວໂຫຼດມັນຈາກ ພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ຂອງທ່ານໄປໃສ່ໂຟນເດີນັ້ນ ແລ້ວເປີດໃຊ້ຕົວແຍກຂໍ້ມູນອີກຄັ້ງ."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s ບໍ່ກົງກັບ checksum ໃນ manifest: ກະລຸນາດາວໂຫຼດໃໝ່ອີກຄັ້ງ."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "PHP ນີ້ບໍ່ສາມາດອ່ານໄຟລ໌ທີ່ຖືກບີບອັດໄດ້ (zlib ຂາດຫາຍໄປ), ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດອ່ານດັດຊະນີການສຳຮອງຂໍ້ມູນໄດ້."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "PHP ນີ້ບໍ່ມີສ່ວນຂະຫຍາຍ zip. ຕິດຕັ້ງ php-zip (ຫຼື ໃຊ້ PHP ທີ່ມີມັນ) ແລະ ເປີດໃຊ້ຕົວສະກັດອີກຄັ້ງ."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s ບໍ່ແມ່ນໄຟລ໌ zip ທີ່ສາມາດອ່ານໄດ້: ກະລຸນາດາວໂຫຼດອີກຄັ້ງ."
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for lo: ['backup'] -> []
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr ""
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "ໂຟນເດີການສຳຮອງຂໍ້ມູນ"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for lo: ['backup', 'destination', 'path'] -> []
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "ປາຍທາງ"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "ຄຳນຳໜ້າເສັ້ນທາງ"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "ການນຳໃຊ້: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "ການສຳຮອງຂໍ້ມູນ %1$s (%2$s), ສ້າງເມື່ອ %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "ເວັບໄຊ: %1$s (WordPress %2$s, ຄຳນຳໜ້າຕາຕະລາງ %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "ໄຟລ໌: %1$d ໃນ %2$d ສ່ວນ; ເຂົ້າລະຫັດ: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "ບໍ່"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "ແມ່ນ"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "ຍັງຕ້ອງການໂຟນເດີການສຳຮອງຂໍ້ມູນກ່ອນໜ້າ %s ຢູ່ຂ້າງອັນນີ້ເຊັ່ນກັນ."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d ໄຟລ໌, ບວກກັບຖານຂໍ້ມູນ."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "ບໍ່ສາມາດສ້າງປາຍທາງ %s ໄດ້."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%1$s ຂາດຫາຍໄປຈາກ %2$s."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "PHP ນີ້ບໍ່ສາມາດອ່ານໄຟລ໌ທີ່ຖືກບີບອັດໄດ້ (ບໍ່ມີ zlib), ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດແຕກຖານຂໍ້ມູນອອກມາໄດ້."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "ຂຽນຖານຂໍ້ມູນໃສ່ %s ແລ້ວ"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "%d ໄຟລ໌ທີ່ມີເສັ້ນທາງທີ່ບໍ່ປອດໄພບໍ່ໄດ້ຖືກຂຽນ."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "ຂຽນ %1$d ໄຟລ໌ລົງໃນ %2$s ແລ້ວ"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "ການສຳຮອງຂໍ້ມູນ"
 
@@ -631,7 +640,7 @@ msgid "Size of each part (MB)"
 msgstr "ຂະໜາດຂອງແຕ່ລະສ່ວນ (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ສືບຕໍ່ສຳຮອງຂໍ້ມູນໄວ້ເມື່ອປລັກອິນຖືກປິດ"
 
@@ -643,7 +652,7 @@ msgstr "ປິດຢູ່ ເວັ້ນເສຍແຕ່ທ່ານຈະ�
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "ຕົວໂຫຼດຍັງບໍ່ທັນຢູ່ໃນຕຳແໜ່ງ. Zinn® Backups ບໍ່ໄດ້ຂຽນໃສ່ໂຟນເດີປລັກອິນທີ່ຈຳເປັນຕ້ອງໃຊ້ດ້ວຍຕົວມັນເອງ: ສຳເນົາລະຫັດລຸ່ມນີ້ໃສ່ໄຟລ໌ໃໝ່ຕາມເສັ້ນທາງນີ້ (WP-CLI ສະແດງຜົນມັນດ້ວຍ: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "ບັນທຶກການຕັ້ງຄ່າ"
 
@@ -767,11 +776,11 @@ msgstr "ຈຸດໝາຍປາຍທາງບ່ອນເກັບຂໍ້ມ
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "ການສຳຮອງຂໍ້ມູນແບບເພີ່ມຂຶ້ນໃນພາຍຫຼັງແມ່ນສ້າງຂຶ້ນຈາກອັນນີ້. ກະລຸນາລຶບຂໍ້ມູນເຫຼົ່ານັ້ນກ່ອນ."
+msgstr "ການສຳຮອງຂໍ້ມູນສ່ວນເພີ່ມຂອງ Later ແມ່ນສ້າງຂຶ້ນເທິງອັນນີ້. ລຶບຂໍ້ມູນເຫຼົ່ານັ້ນກ່ອນ."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "ບໍ່ມີປາຍທາງທີ່ມີ ID ນັ້ນ. ເບິ່ງ: wp zinn-backups destination list"
 
@@ -943,86 +952,86 @@ msgstr "ສຳເນົາລະຫັດຕົວໂຫລດລົງໃນໄ
 msgid "The loader could not be removed."
 msgstr "ບໍ່ສາມາດລຶບຕົວໂຫລດໄດ້."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups ສາມາດຮັກສາການສຳຮອງຂໍ້ມູນ ຫຼື ການກູ້ຄືນທີ່ກຳລັງດຳເນີນຢູ່, ແລະ ຄຳສັ່ງ WP-CLI ຂອງມັນ ໃຫ້ເຮັດວຽກຕໍ່ໄປໄດ້ ເຖິງແມ່ນວ່າປລັກອິນຈະຖືກປິດໄວ້ກໍຕາມ. ມັນເຮັດສິ່ງນີ້ໄດ້ດ້ວຍຕົວໂຫລດຂະໜາດນ້ອຍທີ່ທ່ານສຳເນົາໃສ່ໃນໂຟນເດີປລັກອິນ must-use; ໜ້າການຕັ້ງຄ່າຈະສະແດງລະຫັດ."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "ບໍ່, ຂອບໃຈ"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ຈັດການການສຳຮອງຂໍ້ມູນ."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups ຖືກປິດໄວ້, ແຕ່ຕົວໂຫລດຂອງມັນຢູ່ໃນໂຟນເດີປລັກອິນ must-use ຍັງຄົງຮັກສາການສຳຮອງຂໍ້ມູນ ຫຼື ການກູ້ຄືນທີ່ກຳລັງດຳເນີນຢູ່, ພ້ອມທັງຄຳສັ່ງ WP-CLI ຂອງມັນ, ໃຫ້ເຮັດວຽກຕໍ່ໄປ."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "ຢຸດການເຮັດວຽກຂອງມັນຢູ່ໃນພື້ນຫຼັງ"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "ໝາຍຕິກໃສ່ຫ້ອງເພື່ອຢືນຢັນວ່າການກູ້ຄືນຈະປ່ຽນແທນໄຟລ໌ ແລະ ຖານຂໍ້ມູນຂອງເວັບໄຊນີ້."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "ບັນທຶກປາຍທາງກ່ອນ."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "ເຊື່ອມຕໍ່ແລ້ວ: ໄຟລ໌ທົດສອບຖືກຂຽນ ແລະ ລຶບອອກແລ້ວ."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ກະລຸນາປ້ອນຄີແອັບຂອງ Dropbox ແອັບຂອງທ່ານກ່ອນ (ເບິ່ງຂັ້ນຕອນຢູ່ຂ້າງແບບຟອມ)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "ບ່ອນຈັດເກັບຂໍ້ມູນປະເພດນີ້ບໍ່ໄດ້ເຂົ້າສູ່ລະບົບ."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "ໝົດເວລາເຂົ້າສູ່ລະບົບແລ້ວ. ກະລຸນາກົດ ເຊື່ອມຕໍ່ ອີກຄັ້ງ."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox ເຊື່ອມຕໍ່ແລ້ວ."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "ບັນທຶກການຕັ້ງຄ່າແລ້ວ. ຕົວໂຫຼດພື້ນຫຼັງ: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "ບັນທຶກການຕັ້ງຄ່າແລ້ວ."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "ການສຳຮອງຂໍ້ມູນ, ການກູ້ຄືນ ຫຼື ການນຳເຂົ້າອື່ນກຳລັງເຮັດວຽກຢູ່. ລໍຖ້າໃຫ້ມັນສຳເລັດ, ຫຼື ຍົກເລີກມັນ."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "ການອັບໂຫຼດບໍ່ໄດ້ເລີ່ມຕົ້ນຢ່າງຖືກຕ້ອງ. ກະລຸນາເລີ່ມຕົ້ນໃໝ່."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "ສ່ວນຂໍ້ມູນບໍ່ມາຮອດ. ເຊີບເວີຂອງທ່ານອາດຈະຈຳກັດຂະໜາດການອັບໂຫຼດ; ກະລຸນາລອງໃໝ່ອີກຄັ້ງ."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "ໝາຍຕິກໃສ່ຫ້ອງເພື່ອຢືນຢັນວ່າການນຳເຂົ້າຈະປ່ຽນແທນເນື້ອຫາ ແລະ ຖານຂໍ້ມູນຂອງເວັບໄຊນີ້."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "ເລືອກບ່ອນຈັດເກັບຂໍ້ມູນເພື່ອຕື່ມເຂົ້າ: ອັບໂຫຼດມັນ, ວາງລິ້ງ, ຫຼື ເລືອກອັນໜຶ່ງຈາກໂຟນເດີຕື່ມເຂົ້າ."
 
@@ -1216,7 +1225,7 @@ msgstr "%1$s — ກຳລັງລອງໃໝ່ອີກຄັ້ງໃນ %2
 msgid "Cancelled."
 msgstr "ຍົກເລີກແລ້ວ."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ການສຳຮອງຂໍ້ມູນຈະໄປຍັງບ່ອນເກັບຂໍ້ມູນດຽວ. ແກ້ໄຂ ຫຼື ລຶບອັນທີ່ທ່ານມີເພື່ອໃຊ້ອັນອື່ນ."
 
@@ -1360,6 +1369,179 @@ msgstr "%s ບໍ່ມີເນື້ອຫາ WordPress (ບໍ່ມີໂຟ
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "ໄຟລ໌ .wpress ນີ້ຖືກເຂົ້າລະຫັດ ຫຼື ຖືກບີບອັດໂດຍ All-in-One WP Migration. ກະລຸນາສົ່ງອອກມັນອີກຄັ້ງໂດຍປິດການເຂົ້າລະຫັດ ແລະ ການບີບອັດ, ຈາກນັ້ນນຳເຂົ້າໄຟລ໌ນັ້ນ."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "ບໍ່ສາມາດດຳເນີນການໃຫ້ສຳເລັດໄດ້. ກະລຸນາລອງໃໝ່ອີກຄັ້ງ, ແລະ ຖ້າຍັງຫຼົ້ມເຫຼວຢູ່, ໃຫ້ຕິດຕໍ່ຜູ້ເບິ່ງແຍງລະບົບເວັບໄຊ."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "ເຊື່ອມຕໍ່ແອັບ AI"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "ຄຳຮ້ອງຂໍການເຊື່ອມຕໍ່ນີ້ໝົດອາຍຸແລ້ວ. ກະລຸນາກັບຄືນໄປທີ່ແອັບ ແລະ ເລີ່ມການເຊື່ອມຕໍ່ອີກຄັ້ງ."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s ກຳລັງຮ້ອງຂໍນຳໃຊ້ %2$s ໃນເວັບໄຊນີ້ເປັນ %3$s. ມັນສາມາດເຮັດໄດ້ສະເພາະສິ່ງທີ່ບັນຊີ WordPress ຂອງທ່ານໄດ້ຮັບອະນຸຍາດໃຫ້ເຮັດເທົ່ານັ້ນ, ແລະ ທ່ານສາມາດຕັດການເຊື່ອມຕໍ່ມັນໄດ້ທຸກເວລາຈາກການຕັ້ງຄ່າ AI agents (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s ລະບຸຕົວຕົນເອງຈາກ %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s ໄດ້ລົງທະບຽນຕົວມັນເອງໂດຍອັດຕະໂນມັດ. ສືບຕໍ່ຕໍ່ເມື່ອທ່ານໄດ້ເລີ່ມຕົ້ນສິ່ງນີ້ຈາກ %2$s ເທົ່ານັ້ນ."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "ບັນຊີຂອງທ່ານບໍ່ສາມາດໃຊ້ເຄື່ອງມືເຫຼົ່ານີ້ໃນເວັບໄຊນີ້ໄດ້. ກະລຸນາສອບຖາມຜູ້ເບິ່ງແຍງລະບົບ."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "ຫຼັງ​ຈາກ​ທີ່​ທ່ານ​ຕອບ​ແລ້ວ ທ່ານ​ຈະ​ກັບ​ຄືນ​ໄປ​ຫາ %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "ອະນຸຍາດ %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "ບໍ່ອະນຸຍາດ"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude ແລະ ChatGPT: ເຂົ້າສູ່ລະບົບແທນ"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "ເພີ່ມທີ່ຢູ່ການເຊື່ອມຕໍ່ເປັນຕົວເຊື່ອມຕໍ່ແບບກຳນົດເອງໃນ Claude, ຫຼື ເປັນເຊີບເວີ MCP ແບບກຳນົດເອງໃນ ChatGPT. ພວກມັນຈະເປີດເວັບໄຊນີ້ເພື່ອໃຫ້ທ່ານສາມາດອະນຸມັດພວກມັນໄດ້; ບໍ່ມີລະຫັດຜ່ານທີ່ຈະຕ້ອງສຳເນົາ."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "ແອັບ AI ທີ່ເຊື່ອມຕໍ່ກັບບັນຊີຂອງທ່ານ:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "ຕັດການເຊື່ອມຕໍ່"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "ແອັບ AI ອື່ນໆ: ລະຫັດຜ່ານແອັບພລິເຄຊັນ"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "ຄ່າທີ່ຕ້ອງການຂາດຫາຍໄປ ຫຼື ມີຮູບແບບທີ່ບໍ່ຖືກຕ້ອງ. ກວດເບິ່ງ input schema ຂອງຄວາມສາມາດດັ່ງກ່າວ."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "ເວັບໄຊປະຕິເສດຄຳຮ້ອງຂໍ."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "ເຄື່ອງມືທີ່ບໍ່ຮູ້ຈັກ."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "ຕົວແທນ AI (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "ອະນຸຍາດໃຫ້ຜູ້ຊ່ວຍ AI ເຊັ່ນ Claude, Cursor ຫຼື VS Code ເຮັດວຽກຢູ່ໃນເວັບໄຊນີ້ແທນທ່ານຜ່ານ MCP (Model Context Protocol). ພວກເຂົາຈະເຂົ້າສູ່ລະບົບໃນຖານະຜູ້ໃຊ້ WordPress (Claude ແລະ ChatGPT ໂດຍການອະນຸມັດພວກເຂົາຢູ່ນີ້, ສ່ວນອື່ນໆແມ່ນໃຊ້ລະຫັດຜ່ານແອັບພລິເຄຊັນ) ແລະ ສາມາດເຮັດໄດ້ສະເພາະສິ່ງທີ່ຜູ້ໃຊ້ນັ້ນໄດ້ຮັບອະນຸຍາດໃຫ້ເຮັດເທົ່ານັ້ນ."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "ຕົວແທນ AI ຕ້ອງການ WordPress 6.9 ຫຼື ໃໝ່ກວ່າ. ອັບເດດ WordPress ເພື່ອໃຊ້ງານພວກມັນ."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "ອະນຸຍາດຕົວແທນ AI (MCP)"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "ປິດ: ເຄື່ອງມືດ້ານລຸ່ມ ແລະ ເສັ້ນທາງ REST ຂອງພວກມັນບໍ່ໄດ້ຖືກລົງທະບຽນເລີຍ."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "ທີ່ຢູ່ການເຊື່ອມຕໍ່ (ຈຸດເຊື່ອມຕໍ່ MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "ສ້າງລະຫັດຜ່ານແອັບພລິເຄຊັນສຳລັບຜູ້ໃຊ້ຂອງທ່ານ"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "ເພີ່ມສິ່ງນີ້ໃສ່ການຕັ້ງຄ່າ MCP ຂອງແອັບ AI ຂອງທ່ານ, ພ້ອມກັບຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານນັ້ນຂອງທ່ານ:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: ໃສ່ລາຍການດຽວກັນພາຍໃຕ້ \"servers\" ໃນ .vscode/mcp.json, ບໍ່ແມ່ນພາຍໃຕ້ \"mcpServers\"."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "ເຄື່ອງມື ທີ່ຕົວແທນ AI ສາມາດນໍາໃຊ້ຢູ່ທີ່ນີ້ (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "ຄູ່ມືຜູ້ໃຊ້: ຕົວແທນ AI ແລະ MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "ເອກະສານສຳລັບນັກພັດທະນາ: ຄວາມສາມາດ, REST ແລະ MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "ອ່ານການສຳຮອງຂໍ້ມູນຂອງເວັບໄຊນີ້, ການສຳຮອງຂໍ້ມູນທີ່ກຳລັງດຳເນີນຢູ່ ແລະ ບ່ອນທີ່ຈັດເກັບການສຳຮອງຂໍ້ມູນ."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "ການສຳຮອງຂໍ້ມູນຂອງເວັບໄຊນີ້, ອ່ານເທົ່ານັ້ນ: ບໍ່ມີຫຍັງຢູ່ນີ້ເລີ່ມຕົ້ນ, ກູ້ຄືນ ຫຼື ລຶບການສຳຮອງຂໍ້ມູນ."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "ສະແດງລາຍການການສຳຮອງຂໍ້ມູນ"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "ສະແດງລາຍການການສຳຮອງຂໍ້ມູນທີ່ສົມບູນທຸກອັນໃນພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເວັບໄຊນີ້ໃຊ້, ໂດຍລຽງຈາກໃໝ່ສຸດກ່ອນ: ເວລາທີ່ສ້າງ, ສິ່ງທີ່ບັນຈຸຢູ່, ຂະໜາດຂອງມັນ ແລະ ຖືກເຂົ້າລະຫັດໄວ້ຫຼືບໍ່ (fresh: true ຈະອ່ານພື້ນທີ່ຈັດເກັບຂໍ້ມູນອີກຄັ້ງແທນລາຍການສິບນາທີ)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "ອ່ານສະຖານະການສຳຮອງຂໍ້ມູນ"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "ສົ່ງຄືນການສຳຮອງຂໍ້ມູນ, ການກູ້ຄືນ ຫຼື ການນຳເຂົ້າທີ່ກຳລັງເຮັດວຽກຢູ່ຕອນນີ້ (ຂັ້ນຕອນ ແລະ ຄວາມຄືບໜ້າ), ແລະ ວຽກສຸດທ້າຍທີ່ສຳເລັດແລ້ວພ້ອມກັບວິທີທີ່ແຕ່ລະວຽກສິ້ນສຸດລົງ."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "ສະແດງລາຍການບ່ອນທີ່ການສຳຮອງຂໍ້ມູນຖືກເກັບໄວ້"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "ລາຍຊື່ພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເວັບໄຊນີ້ສຳຮອງຂໍ້ມູນໄປໃສ່: ຊື່ຂອງມັນ, ປະເພດຂອງມັນ (Dropbox, Google Drive, ຮອງຮັບກັບ S3), ບໍ່ວ່າມັນຈະຖືກເປີດຢູ່ ແລະ ບໍ່ວ່າມັນຈະຖືກເຂົ້າສູ່ລະບົບໄວ້ຫຼືບໍ່. ການຕັ້ງຄ່າ ແລະ ຄີຂອງມັນຈະບໍ່ຖືກສົ່ງຄືນຢ່າງເດັດຂາດ."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "ບໍ່ສາມາດອ່ານພື້ນທີ່ຈັດເກັບຂໍ້ມູນການສຳຮອງຂໍ້ມູນໄດ້: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.0.26
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,10 @@ Pro costs $49 a year for one site, $99 for five sites and $199 for unlimited sit
 
 `wp zinn-backups key set|get|remove` sets, shows and removes the keys that connect your storage (for S3 and R2: `access-key` and `secret-key`). A new key is checked before it is saved, and a key is never printed in full: `get` shows only its last four characters.
 
+= AI agents (MCP), read-only =
+
+Connect an AI app such as Claude to this site with a WordPress application password, and it can see your backups: list every backup in your storage, read the backup that is running and the recent history, and list where backups are stored (never your storage keys). It can only read: nothing an AI app can call starts, restores or deletes a backup or changes a setting. Administrators only; switch it off under **Zinn® Backups → Settings → AI agents (MCP)**.
+
 = Keeps running when the plugin is switched off =
 
 If you turn on "Keep backups running when the plugin is switched off" (Zinn® Backups → Settings, or the one-time offer after activation), Zinn® Backups shows you a small loader to copy into your must-use plugins folder (Settings shows the code and the path; `wp zinn-backups loader install` prints it). The plugin never writes into that folder itself. It is off until you turn it on. If the plugin is then switched off — by you, by another plugin, or because a restored database no longer lists it as active — a backup or restore in progress carries on and the WP-CLI commands keep working. It never loads the plugin twice, stays out of WordPress's recovery mode, and turns itself off if loading the plugin ever fails. Switch it off under Zinn® Backups → Settings (or `wp zinn-backups loader remove`); deleting the plugin removes it.
@@ -102,6 +106,12 @@ The plugin sends data only to the storage you connect, only when you back up, re
 
 * **Updates from Zinn Digital® (only on sites Zinn Digital® hosts).** The hosting platform writes an update address and a site key into wp-config.php (`ZINN_UPDATE_URL`, `ZINN_UPDATE_SECRET`). Where they exist, WordPress's normal update check asks that address, which ends in `/v1/wp/plugin-update/<site id>`, whether a newer Zinn® Backups is available, sending the plugin's slug and version and the site's address, signed with the site's key. On any other site the constants do not exist and nothing is asked. Terms https://zinndigital.com/legal/terms, privacy https://zinndigital.com/legal/privacy.
 * **Hosting-customer Pro discount (only on sites Zinn Digital® hosts).** The plugin's screen shows administrators a card offering hosting customers a personal discount code for Zinn® Backups Pro. Nothing is sent when the page loads. Only when an administrator presses the card's button does the site send one request to Zinn Digital® at `https://api.zinndigital.com/v1/wp/pro-discount/<site id>`, containing the plugin's slug, the word `issue` and the administrator's WordPress language, signed with the site's own key. The site's address and key come from constants the platform writes into wp-config.php on the sites it hosts; the card reuses only the host and site id of the address, which ends in `/v1/wp/plugin-update/<site id>`, and never sends anything to that address itself. On any other site they do not exist and the card is never shown. The answer is the customer's code and a Freemius checkout link, to which the browser is then sent. The card is not shown once Zinn® Backups Pro is active. Terms https://zinndigital.com/legal/terms, privacy https://zinndigital.com/legal/privacy.
+
+= AI apps you connect (MCP sign-in) =
+
+Only when an AI app such as Claude starts connecting to the site's MCP server does the site fetch that app's public OAuth client metadata from the address the app gives, for example `https://claude.ai/oauth/mcp-oauth-client-metadata` for Claude. Another AI app is reached only at the address that app gives, under its own terms and privacy policy. No site content is sent.
+
+* Claude: terms https://www.anthropic.com/legal/consumer-terms, privacy policy https://www.anthropic.com/legal/privacy
 
 Apart from that, no data about your site or its visitors is sent to Zinn Digital®.
 
@@ -147,6 +157,10 @@ Yes. Download the backup folder (the one with `manifest.json`, plus the earlier 
 
 For an encrypted backup, set the `ZINN_BACKUPS_PASSPHRASE` environment variable or type the passphrase when asked. It needs PHP 8.2 or later with the zip extension; opened in a web browser, the file does nothing.
 
+= Can an AI app restore or delete my backups? =
+
+No. The AI agent (MCP) abilities only read: the list of backups, the backup status and history, and where backups are stored. Starting a backup, restoring, deleting and every setting stay with an administrator on the plugin's screens or WP-CLI.
+
 == Screenshots ==
 
 1. The Backups tab with a backup running and the list of backups in your storage.
@@ -154,6 +168,9 @@ For an encrypted backup, set the `ZINN_BACKUPS_PASSPHRASE` environment variable 
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.1.0 =
+* AI agents (MCP): read-only abilities to list backups, read the backup status and history, and list where backups are stored. Nothing an agent can call starts, restores or deletes a backup.
 
 = 1.0.26 =
 * Readme: restore even when WordPress will not start (the standalone extractor).

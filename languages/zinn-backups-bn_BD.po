@@ -36,158 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "%s-এ কোনো manifest.json নেই। আপনার স্টোরেজ থেকে সম্পূর্ণ ব্যাকআপ ফোল্ডারটি ডাউনলোড করুন; ম্যানিফেস্টবিহীন ফোল্ডার একটি অসমাপ্ত ব্যাকআপ।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s কোনো Zinn® Backups ম্যানিফেস্ট নয়।"
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "এই ব্যাকআপটি এনক্রিপ্ট করা হয়েছে। ZINN_BACKUPS_PASSPHRASE এনভায়রনমেন্ট ভেরিয়েবল সেট করুন, অথবা পাসফ্রেজটি টাইপ করতে টার্মিনালে এক্সট্র্যাক্টরটি চালান।"
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "এনক্রিপশন পাসফ্রেজ:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "এই ব্যাকআপটি এনক্রিপ্ট করা হয়েছে এবং এই PHP-তে কোনও sodium এক্সটেনশন নেই। sodium রয়েছে এমন একটি PHP দিয়ে এক্সট্র্যাক্টরটি চালান (এটি PHP 7.2 থেকে অন্তর্নির্মিত)।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s একটি এনক্রিপ্ট করা Zinn® Backups ফাইল নয়।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%s ডিক্রিপ্ট করা যায়নি: পাসফ্রেজটি ভুল অথবা ফাইলটি ক্ষতিগ্রস্ত।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s অসম্পূর্ণ: এটি আবার ডাউনলোড করুন।"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%2$s থেকে %1$s অনুপস্থিত। এটি আপনার স্টোরেজ থেকে সেই ফোল্ডারে ডাউনলোড করুন এবং এক্সট্র্যাক্টরটি আবার চালান।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s ম্যানিফেস্টে থাকা চেকসামের সাথে মেলে না: এটি আবার ডাউনলোড করুন।"
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "এই PHP সংকুচিত ফাইলসমূহ পড়তে পারে না (zlib অনুপস্থিত), তাই ব্যাকআপ ইনডেক্স পড়া যায়নি।"
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "এই PHP-তে কোনো zip এক্সটেনশন নেই। php-zip ইনস্টল করুন (বা এটি আছে এমন একটি PHP ব্যবহার করুন) এবং এক্সট্র্যাক্টরটি আবার চালান।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s পড়ার যোগ্য zip ফাইল নয়: এটি আবার ডাউনলোড করুন।"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for bn: ['backup'] -> []
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr ""
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "ব্যাকআপ ফোল্ডার"
 
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "গন্তব্য"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "পাথ প্রেফিক্স"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "ব্যবহার: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "ব্যাকআপ %1$s (%2$s), তৈরি হয়েছে %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "সাইট: %1$s (WordPress %2$s, টেবিল প্রেফিক্স %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "ফাইলসমূহ: %2$d অংশে %1$d; এনক্রিপ্ট করা হয়েছে: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "না"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "হ্যাঁ"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "এছাড়াও এর পাশে পূর্ববর্তী ব্যাকআপ ফোল্ডার %s প্রয়োজন।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%dটি ফাইল, সাথে ডেটাবেস।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "গন্তব্য %s তৈরি করা যায়নি।"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%2$s থেকে %1$s অনুপস্থিত।"
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "এই PHP সংকুচিত ফাইলসমূহ পড়তে পারে না (zlib অনুপস্থিত), তাই ডেটাবেস এক্সট্র্যাক্ট করা যায়নি।"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "ডেটাবেস %s-এ লেখা হয়েছে"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "অসুরক্ষিত পাথ থাকা %d ফাইলসমূহ লেখা হয়নি।"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$dটি ফাইল %2$s-এ লেখা হয়েছে"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "ব্যাকআপ"
 
@@ -633,7 +643,7 @@ msgid "Size of each part (MB)"
 msgstr "প্রতিটি অংশের আকার (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "প্লাগইনটি বন্ধ থাকা অবস্থাতেও ব্যাকআপ চালু রাখুন"
 
@@ -645,7 +655,7 @@ msgstr "আপনি চালু না করা পর্যন্ত এট�
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "লোডারটি এখনও যথাস্থানে নেই। Zinn® Backups নিজে থেকে আবশ্যিক প্লাগইন ফোল্ডারে লেখে না: নিচের কোডটি এই পাথে থাকা একটি নতুন ফাইলে কপি করুন (WP-CLI এটি এভাবে প্রিন্ট করে: wp zinn-backups loader install)।"
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "সেটিংস সংরক্ষণ করুন"
 
@@ -773,11 +783,11 @@ msgstr "সেই স্টোরেজ গন্তব্যটি এই স�
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "পরবর্তী ক্রমবর্ধমান ব্যাকআপগুলি এর উপর ভিত্তি করে তৈরি করা হয়েছে। প্রথমে সেগুলি মুছুন।"
+msgstr "Later ক্রমবর্ধমান ব্যাকআপগুলি এর ওপর ভিত্তি করে তৈরি। প্রথমে সেগুলি মুছুন।"
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "ঐ আইডি বিশিষ্ট কোনো গন্তব্য নেই। দেখুন: wp zinn-backups destination list"
 
@@ -949,86 +959,86 @@ msgstr "লোডার কোডটি %s-এ একটি নতুন ফা�
 msgid "The loader could not be removed."
 msgstr "লোডারটি সরানো যায়নি।"
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "প্লাগইনটি বন্ধ থাকা অবস্থাতেও Zinn® Backups চলমান ব্যাকআপ বা পুনরুদ্ধার প্রক্রিয়া এবং এর WP-CLI কমান্ডগুলো সচল রাখতে পারে। এটি একটি ছোট লোডারের মাধ্যমে এটি করে যা আপনি must-use প্লাগইন ফোল্ডারে অনুলিপি করেন; সেটিংস পৃষ্ঠাটি কোডটি দেখায়।"
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "না, ধন্যবাদ"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "আপনার ব্যাকআপ পরিচালনা করার অনুমতি নেই।"
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups বন্ধ করা আছে, তবে must-use প্লাগইন ফোল্ডারে থাকা এর লোডার চলমান যেকোনো ব্যাকআপ বা পুনরুদ্ধার এবং এর WP-CLI কমান্ডসমূহ সচল রাখে।"
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "পটভূমিতে এটি চলা বন্ধ করুন"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "পুনরুদ্ধারটি এই সাইটের ফাইল এবং ডাটাবেস প্রতিস্থাপন করবে তা নিশ্চিত করতে বাক্সে টিক দিন।"
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "প্রথমে গন্তব্য সংরক্ষণ করুন।"
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "সংযুক্ত হয়েছে: একটি পরীক্ষামূলক ফাইল লেখা এবং মুছে ফেলা হয়েছে।"
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "প্রথমে আপনার Dropbox অ্যাপের অ্যাপ কী লিখুন (ফর্মের পাশের ধাপগুলি দেখুন)।"
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "এই ধরনের স্টোরেজ সাইন ইন করে না।"
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "সাইন-ইনের মেয়াদ শেষ হয়ে গেছে। পুনরায় সংযোগ করুন চাপুন।"
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox সংযুক্ত রয়েছে।"
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "সেটিংস সংরক্ষিত হয়েছে। ব্যাকগ্রাউন্ড লোডার: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "সেটিংস সংরক্ষিত হয়েছে।"
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "অন্য একটি ব্যাকআপ, পুনরুদ্ধার বা আমদানির কাজ চলছে। এটি শেষ হওয়া পর্যন্ত অপেক্ষা করুন, অথবা এটি বাতিল করুন।"
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "আপলোডটি সঠিকভাবে শুরু হয়নি। আবার শুরু করুন।"
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "অংশটি পৌঁছায়নি। আপনার সার্ভার আপলোডের আকার সীমিত করতে পারে; আবার চেষ্টা করুন।"
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "আমদানি এই সাইটের বিষয়বস্তু এবং ডেটাবেস প্রতিস্থাপন করবে তা নিশ্চিত করতে বাক্সটি টিক দিন।"
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "ইম্পোর্ট করার জন্য একটি আর্কাইভ বেছে নিন: এটি আপলোড করুন, একটি লিঙ্ক পেস্ট করুন, অথবা ইম্পোর্ট ফোল্ডার থেকে একটি বেছে নিন।"
 
@@ -1223,7 +1233,7 @@ msgstr "%1$s — %2$d সেকেন্ডের মধ্যে আবার �
 msgid "Cancelled."
 msgstr "বাতিল করা হয়েছে।"
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ব্যাকআপগুলো একটি সংরক্ষণের গন্তব্যে যায়। অন্য একটি ব্যবহার করতে আপনার বর্তমানটি সম্পাদনা বা অপসারণ করুন।"
 
@@ -1367,6 +1377,179 @@ msgstr "%s-এ কোনো WordPress বিষয়বস্তু নেই (
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "এই .wpress ফাইলটি All-in-One WP Migration দ্বারা এনক্রিপ্ট বা সংকুচিত করা হয়েছে। অনুগ্রহ করে এনক্রিপশন এবং সংকোচন বন্ধ করে এটি আবার এক্সপোর্ট করুন, তারপর সেটি ইমপোর্ট করুন।"
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "ক্রিয়াকলাপটি সম্পন্ন করা যায়নি। আবার চেষ্টা করুন, এবং এটি ব্যর্থ হতে থাকলে, সাইট প্রশাসকের সাথে যোগাযোগ করুন।"
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "একটি এআই অ্যাপ সংযুক্ত করুন"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "এই সংযোগের অনুরোধটির মেয়াদ শেষ হয়ে গেছে। অ্যাপে ফিরে যান এবং পুনরায় সংযোগ করা শুরু করুন।"
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s এই সাইট-এ %3$s হিসেবে %2$s ব্যবহার করার অনুরোধ করছে। এটি কেবল তা-ই করতে পারে যা আপনার WordPress অ্যাকাউন্ট করার অনুমতিপ্রাপ্ত, এবং আপনি যে কোনো সময় AI agents (MCP) সেটিংস থেকে এটির সংযোগ বিচ্ছিন্ন করতে পারেন।"
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s %2$s থেকে নিজেকে সনাক্ত করেছে।"
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s স্বয়ংক্রিয়ভাবে নিবন্ধিত হয়েছে। আপনি %2$s থেকে এটি শুরু করে থাকলেই কেবল এগিয়ে যান।"
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "আপনার অ্যাকাউন্ট এই সাইটে এই সরঞ্জামগুলি ব্যবহার করতে পারে না। একজন প্রশাসকের সাথে যোগাযোগ করুন।"
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "উত্তর দেওয়ার পরে আপনি %s-এ ফিরে যাবেন।"
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "%s অনুমতি দিন"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "অনুমতি দেবেন না"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude এবং ChatGPT: এর পরিবর্তে সাইন ইন করুন"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "সংযোগের ঠিকানাটি Claude-এ কাস্টম সংযোগকারী হিসেবে, বা ChatGPT-তে কাস্টম MCP সার্ভার হিসেবে যোগ করুন। তারা এই সাইটটি খুলবে যাতে আপনি তাদের অনুমোদন করতে পারেন; কপি করার মতো কোনো পাসওয়ার্ড নেই।"
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "আপনার অ্যাকাউন্টের সাথে সংযুক্ত AI অ্যাপগুলি:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "সংযোগ বিচ্ছিন্ন করুন"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "অন্যান্য AI অ্যাপ: একটি অ্যাপ্লিকেশন পাসওয়ার্ড"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "একটি প্রয়োজনীয় মান অনুপস্থিত অথবা ভুল বিন্যাসে রয়েছে। সক্ষমতার ইনপুট স্কিমা পরীক্ষা করুন।"
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "সাইটটি অনুরোধ প্রত্যাখ্যান করেছে।"
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "অজানা টুল।"
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "এআই এজেন্ট (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "MCP (Model Context Protocol)-এর মাধ্যমে Claude, Cursor বা VS Code-এর মতো AI সহকারীকে আপনার জন্য এই সাইটে কাজ করার অনুমতি দিন। তারা একটি WordPress ব্যবহারকারী হিসেবে সাইন ইন করে (Claude এবং ChatGPT-কে এখানে অনুমোদন করার মাধ্যমে, অন্যগুলি অ্যাপ্লিকেশন পাসওয়ার্ড দিয়ে) এবং কেবল সেই ব্যবহারকারী যা করার অনুমতিপ্রাপ্ত তা-ই করতে পারে।"
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "এআই এজেন্টগুলোর জন্য WordPress 6.9 বা তার পরবর্তী সংস্করণ প্রয়োজন। সেগুলো ব্যবহার করতে WordPress আপডেট করুন।"
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "এআই এজেন্টদের (MCP) অনুমতি দিন"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "বন্ধ: নীচের সরঞ্জাম এবং সেগুলির REST রুটগুলি একেবারেই নিবন্ধিত নয়।"
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "সংযোগের ঠিকানা (MCP এন্ডপয়েন্ট)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "আপনার ব্যবহারকারীর জন্য একটি অ্যাপ্লিকেশন পাসওয়ার্ড তৈরি করুন"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "আপনার ব্যবহারকারীর নাম এবং সেই পাসওয়ার্ড সহ এটি আপনার AI অ্যাপের MCP সেটিংসে যোগ করুন:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: একই ভুক্তি .vscode/mcp.json-এ \"mcpServers\"-এর অধীনে নয়, \"servers\"-এর অধীনে রাখুন।"
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "এআই এজেন্ট এখানে ব্যবহার করতে পারে এমন সরঞ্জাম (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "ব্যবহারকারী নির্দেশিকা: AI এজেন্ট এবং MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "ডেভেলপার ডক্স: সক্ষমতা, REST এবং MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "এই সাইটের ব্যাকআপ, চলমান ব্যাকআপ এবং ব্যাকআপ কোথায় সংরক্ষিত রয়েছে তা পড়ুন।"
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "এই সাইটের ব্যাকআপ, শুধুমাত্র পাঠযোগ্য: এখানকার কোনো কিছুই একটি ব্যাকআপ শুরু, পুনরুদ্ধার বা মুছে ফেলে না।"
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "ব্যাকআপের তালিকা তৈরি করুন"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "এই সাইট যে স্টোরেজ ব্যবহার করে তাতে থাকা প্রতিটি সম্পূর্ণ ব্যাকআপ নতুন থেকে ক্রমানুসারে তালিকাভুক্ত করে: এটি কখন তৈরি হয়েছিল, এতে কী আছে, এর আকার এবং এটি এনক্রিপ্ট করা কি না (fresh: true দশ মিনিটের তালিকার পরিবর্তে স্টোরেজটি আবার পড়ে)।"
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "ব্যাকআপের অবস্থা পড়ুন"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "বর্তমানে চলমান ব্যাকআপ, পুনরুদ্ধার বা আমদানি (পর্যায় এবং অগ্রগতি), এবং সর্বশেষ সম্পন্ন কাজগুলি প্রতিটি কীভাবে শেষ হয়েছে তা সহ ফেরত দেয়।"
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "ব্যাকআপ কোথায় সংরক্ষণ করা হয় তা তালিকাভুক্ত করুন"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "এই সাইটটি যে স্টোরেজে ব্যাকআপ নেয় তা তালিকাভুক্ত করে: এর নাম, এর ধরন (Dropbox, Google Drive, S3-সামঞ্জস্যপূর্ণ), এটি চালু আছে কিনা এবং এটি সাইন ইন করা আছে কিনা। এর সেটিংস এবং কি কখনোই ফেরানো হয় না।"
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "ব্যাকআপ স্টোরেজ পড়া সম্ভব হয়নি: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

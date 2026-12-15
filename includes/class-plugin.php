@@ -30,6 +30,34 @@ final class Plugin {
 	public const INBOX = 'zinn-backups-import';
 
 	/**
+	 * Start the MCP server: at once, or — in a WP-CLI command where the other Zinn plugins wait
+	 * for WordPress to finish loading — on their shared queue, after them.
+	 *
+	 * Page Builder Sandwich, Tranzly, Zinn® Chat, Zinn® Cache and the Reseller Toolkit start after
+	 * WordPress has loaded under WP-CLI (`zinn_cli_deferred_starts`, run on WP-CLI's
+	 * `after_wp_load`). Starting this server at once there would make this copy of the MCP kit the
+	 * one that runs the shared sign-in under WP-CLI, and another copy everywhere else; on the queue
+	 * the same copy runs it both ways (mcp_abilities.sh compares the two). With no other Zinn
+	 * plugin waiting, or after the queue has run, it starts at once.
+	 *
+	 * @return void
+	 */
+	private static function boot_mcp(): void {
+		if ( defined( 'WP_CLI' ) && WP_CLI && false !== has_filter( 'zinn_cli_deferred_starts' ) ) {
+			add_filter(
+				'zinn_cli_deferred_starts', // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- the queue every Zinn plugin shares on purpose (Cli_Start::QUEUE in those plugins).
+				static function ( $starts ): array {
+					$starts   = is_array( $starts ) ? $starts : array();
+					$starts[] = array( Mcp\Abilities::class, 'boot' );
+					return $starts;
+				}
+			);
+			return;
+		}
+		Mcp\Abilities::boot();
+	}
+
+	/**
 	 * Boot.
 	 *
 	 * @return void
@@ -39,6 +67,11 @@ final class Plugin {
 		Mu_Loader::register();
 		if ( defined( 'WP_CLI' ) && WP_CLI ) {
 			\WP_CLI::add_command( 'zinn-backups', Cli::class );
+		}
+		if ( ! Mu_Loader::loaded_by_mu() ) {
+			// Read-only abilities for AI agents (MCP); none while the plugin is switched off.
+			require_once __DIR__ . '/mcp-kit/load.php';
+			self::boot_mcp();
 		}
 		if ( ! is_admin() ) {
 			return;
@@ -516,6 +549,7 @@ final class Plugin {
 						'leave_out'    => isset( $_POST['leave_out'] ) ? sanitize_textarea_field( wp_unslash( (string) $_POST['leave_out'] ) ) : '', // phpcs:ignore WordPress.Security.NonceVerification.Missing -- guard() ran.
 						'part_mb'      => (int) self::post( 'part_mb' ),
 						'keep_running' => '1' === self::post( 'keep_running' ),
+						'mcp'          => '1' === self::post( 'mcp' ),
 					)
 				);
 				$loader = Mu_Loader::sync();

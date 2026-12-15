@@ -330,8 +330,14 @@ function main( array $argv ): int {
 	$command = $args[0] ?? '';
 	$folder  = $args[1] ?? '';
 	if ( ! in_array( $command, array( 'info', 'list', 'extract' ), true ) || '' === $folder || ( 'extract' === $command && empty( $args[2] ) ) ) {
-		say( __( 'Usage: php zinn-backups-extract.php info|list <backup folder>', 'zinn-backups' ) );
-		say( __( '       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]', 'zinn-backups' ) );
+		// The argument names are translated on their own and the brackets stay in code: a
+		// translator (human or machine) must never see `<destination>` as markup to rewrite.
+		$arg_folder = '<' . __( 'backup folder', 'zinn-backups' ) . '>';
+		$arg_dest   = '<' . __( 'destination', 'zinn-backups' ) . '>';
+		$arg_prefix = '<' . __( 'path prefix', 'zinn-backups' ) . '>';
+		/* translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>". */
+		say( sprintf( __( 'Usage: %s', 'zinn-backups' ), 'php zinn-backups-extract.php info|list ' . $arg_folder ) );
+		say( '       php zinn-backups-extract.php extract ' . $arg_folder . ' ' . $arg_dest . ' [--only=' . $arg_prefix . ']' );
 		return 2;
 	}
 	$man  = manifest( $folder );

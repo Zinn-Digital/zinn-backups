@@ -36,159 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "Tiada manifest.json dalam %s. Muat turun seluruh folder sandaran daripada storan anda; folder tanpa manifes ialah sandaran yang belum selesai."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s bukan manifes Zinn® Backups."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Sandaran ini disulitkan. Tetapkan pemboleh ubah persekitaran ZINN_BACKUPS_PASSPHRASE, atau jalankan pengekstrak dalam terminal untuk menaip frasa laluan."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Frasa laluan penyulitan:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Sandaran ini disulitkan dan PHP ini tidak mempunyai lanjutan sodium. Jalankan pengekstrak dengan PHP yang mempunyai sodium (ia terbina dalam sejak PHP 7.2)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s bukan fail Zinn® Backups yang disulitkan."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%s tidak dapat dinyahsulit: frasa laluan salah atau fail telah rosak."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s tidak lengkap: muat turun sekali lagi."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s tiada daripada %2$s. Muat turun fail tersebut daripada storan anda ke dalam folder tersebut dan jalankan pengekstrak sekali lagi."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s tidak sepadan dengan checksum dalam manifes: sila muat turun semula."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "PHP ini tidak dapat membaca fail termampat (zlib tiada), jadi indeks sandaran tidak dapat dibaca."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "PHP ini tidak mempunyai lanjutan zip. Pasang php-zip (atau gunakan PHP yang mempunyainya) dan jalankan pengekstrak sekali lagi."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s bukan fail zip yang boleh dibaca: muat turun fail ini semula."
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for ms: ['backup'] -> ['folder']
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr ""
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Folder sandaran"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for ms: ['backup', 'destination', 'path'] -> ['folder', 'destinasi', 'awalan']
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Destinasi"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Awalan laluan"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Penggunaan: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "Sandaran %1$s (%2$s), dibuat %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Tapak: %1$s (WordPress %2$s, awalan jadual %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Fail: %1$d dalam %2$d bahagian; disulitkan: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "Tidak"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "ya"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "Juga memerlukan folder sandaran terdahulu %s di sebelah folder ini."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d fail, serta pangkalan Data."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "Destinasi %s tidak dapat dicipta."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%1$s hilang daripada %2$s."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "PHP ini tidak dapat membaca fail termampat (zlib tiada), jadi pangkalan Data tidak dapat diekstrak."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "Pangkalan Data ditulis ke %s"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "%d fail dengan laluan tidak selamat tidak ditulis."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d fail ditulis ke %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Sandaran"
 
@@ -631,7 +640,7 @@ msgid "Size of each part (MB)"
 msgstr "Saiz setiap bahagian (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Teruskan sandaran apabila pemalam dimatikan"
 
@@ -643,7 +652,7 @@ msgstr "Dimatikan melainkan anda menghidupkannya. Memastikan sandaran, pemulihan
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Pemuat belum berada di tempatnya. Zinn® Backups tidak menulis ke dalam folder pemalam wajib guna secara automatik: salin kod di bawah ke dalam fail baharu di laluan ini (WP-CLI mencetaknya dengan: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Simpan tetapan"
 
@@ -767,11 +776,11 @@ msgstr "Destinasi storan tersebut tidak lagi disimpan di laman ini."
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Sandaran bertambah kemudian dibina berdasarkan yang ini. Padamkannya terlebih dahulu."
+msgstr "Sandaran bertambah Later dibina berdasarkan sandaran ini. Padamkannya terlebih dahulu."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Tiada destinasi dengan ID tersebut. Sila lihat: wp zinn-backups destination list"
 
@@ -943,86 +952,86 @@ msgstr "Salin kod pemuat ke dalam fail baharu di %s (halaman tetapan menunjukkan
 msgid "The loader could not be removed."
 msgstr "Pemuat tidak dapat dialih keluar."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups boleh memastikan sandaran atau pemulihan yang sedang berjalan, serta perintah WP-CLI miliknya, terus berfungsi walaupun pemalam dimatikan. Ia berbuat demikian melalui pemuat kecil yang anda salin ke dalam folder pemalam must-use; halaman tetapan memaparkan kod tersebut."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "Tidak, terima kasih"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "Anda tidak dibenarkan mengurus sandaran."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups dimatikan, tetapi pemuatnya dalam folder pemalam must-use mengekalkan sebarang sandaran atau pemulihan yang sedang berjalan, serta arahan WP-CLI miliknya, terus berfungsi."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Hentikan daripada berjalan di latar belakang"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Tandakan kotak untuk mengesahkan bahawa pemulihan menggantikan fail dan pangkalan data laman ini."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Simpan destinasi terlebih dahulu."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "Disambungkan: fail ujian telah ditulis dan dipadamkan."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Masukkan kunci aplikasi Dropbox anda terlebih dahulu (lihat langkah di sebelah borang)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Jenis storan ini tidak log masuk."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "Log masuk telah tamat tempoh. Tekan Sambung semula."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox disambungkan."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Tetapan disimpan. Pemuat latar belakang: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "Tetapan disimpan."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Satu lagi sandaran, pemulihan atau import sedang berjalan. Tunggu sehingga ia selesai, atau batalkannya."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Muat naik tidak dimulakan dengan betul. Sila mulakan semula."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Ketulan data tidak tiba. Pelayan anda mungkin mengehadkan saiz muat naik; cuba lagi."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Tandakan kotak untuk mengesahkan bahawa import menggantikan kandungan dan pangkalan data tapak ini."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Pilih arkib untuk diimport: muat naiknya, tampal pautan, atau pilih satu daripada folder import."
 
@@ -1216,7 +1225,7 @@ msgstr "%1$s — mencuba semula dalam %2$d saat."
 msgid "Cancelled."
 msgstr "Dibatalkan."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Sandaran pergi ke satu destinasi storan. Edit atau alih keluar yang anda miliki untuk menggunakan yang lain."
 
@@ -1360,6 +1369,179 @@ msgstr "%s tidak mengandungi sebarang kandungan WordPress (tiada folder wp-conte
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Fail .wpress ini disulitkan atau dimampatkan oleh All-in-One WP Migration. Sila eksport semula dengan penyulitan dan pemampatan dimatikan, kemudian import fail tersebut."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "Tindakan tidak dapat dilengkapkan. Cuba lagi, dan jika ia terus gagal, hubungi pentadbir tapak."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "Sambungkan aplikasi AI"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Permintaan sambungan ini telah tamat tempoh. Kembali ke aplikasi dan mulakan penyambungan semula."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s meminta untuk menggunakan %2$s di tapak ini sebagai %3$s. Ia hanya boleh melakukan perkara yang dibenarkan oleh akaun WordPress anda, dan anda boleh memutuskan sambungannya pada bila-bila masa daripada tetapan AI agents (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s mengenal pasti dirinya dari %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s didaftarkan secara automatik. Teruskan hanya jika anda memulakan ini dari %2$s."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Akaun anda tidak boleh menggunakan alat ini di tapak ini. Tanya pentadbir."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Selepas anda menjawab, anda akan kembali ke %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Benarkan %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Jangan benarkan"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude dan ChatGPT: log masuk sebaliknya"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Tambah alamat sambungan sebagai penyambung tersuai dalam Claude, atau sebagai pelayan MCP tersuai dalam ChatGPT. Ia membuka tapak ini supaya anda boleh meluluskannya; tiada kata laluan untuk disalin."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Aplikasi AI yang disambungkan ke akaun anda:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Putuskan sambungan"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Aplikasi AI lain: kata laluan aplikasi"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Nilai yang diperlukan tiada atau mempunyai bentuk yang salah. Semak skema input keupayaan."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Tapak menolak permintaan tersebut."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Alat tidak diketahui."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "Ejen AI (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Benarkan pembantu AI seperti Claude, Cursor atau VS Code bekerja di tapak ini untuk anda melalui MCP (Model Context Protocol). Ia log masuk sebagai pengguna WordPress (Claude dan ChatGPT dengan meluluskannya di sini, yang lain dengan kata laluan aplikasi) dan hanya boleh melakukan perkara yang dibenarkan untuk pengguna tersebut."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Ejen AI memerlukan WordPress 6.9 atau lebih baharu. Kemas kini WordPress untuk menggunakannya."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Benarkan ejen AI (MCP)"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Mati: alat di bawah dan laluan REST-nya tidak didaftarkan sama sekali."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Alamat sambungan (titik akhir MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Cipta kata laluan aplikasi untuk pengguna anda"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Tambah ini ke tetapan MCP aplikasi AI anda, dengan nama pengguna dan kata laluan tersebut:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: letakkan entri yang sama di bawah \"servers\" dalam .vscode/mcp.json, bukan di bawah \"mcpServers\"."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Alat yang boleh digunakan oleh ejen AI di sini (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Panduan pengguna: Ejen AI dan MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Dokumen pembangun: keupayaan, REST dan MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Baca sandaran tapak ini, sandaran yang sedang berjalan dan tempat sandaran disimpan."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Sandaran tapak ini, baca sahaja: tiada apa-apa di sini yang memulakan, memulihkan atau memadam sandaran."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Senaraikan sandaran"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Menyenaraikan setiap sandaran lengkap dalam storan yang digunakan oleh tapak ini, yang terbaharu dahulu: masa ia dibuat, kandungannya, saiznya dan sama ada ia disulitkan (fresh: true membaca storan sekali lagi dan bukannya senarai sepuluh minit)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Baca status sandaran"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "Mengembalikan sandaran, pemulihan atau import yang sedang berjalan sekarang (peringkat dan kemajuan), dan tugas selesai yang terakhir berserta cara setiap satunya berakhir."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Senaraikan tempat sandaran disimpan"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Menyenaraikan storan yang disandarkan oleh tapak ini: namanya, jenisnya (Dropbox, Google Drive, serasi S3), sama ada ia dihidupkan dan sama ada ia dilog masuk. Tetapan dan kuncinya tidak pernah dikembalikan."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Storan sandaran tidak dapat dibaca: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

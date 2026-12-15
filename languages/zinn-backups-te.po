@@ -36,157 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "%s లో manifest.json లేదు. మీ స్టోరేజ్ నుండి మొత్తం బ్యాకప్ ఫోల్డర్‌ను డౌన్‌లోడ్ చేయండి; manifest లేని ఫోల్డర్ అసంపూర్ణ బ్యాకప్ అవుతుంది."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s అనేది Zinn® Backups మ్యానిఫెస్ట్ కాదు."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "ఈ బ్యాకప్ ఎన్‌క్రిప్ట్ చేయబడింది. ZINN_BACKUPS_PASSPHRASE ఎన్విరాన్‌మెంట్ వేరియబుల్‌ను సెట్ చేయండి, లేదా పాస్‌ఫ్రేజ్‌ను టైప్ చేయడానికి టెర్మినల్‌లో ఎక్స్‌ట్రాక్టర్‌ను రన్ చేయండి."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "ఎన్‌క్రిప్షన్ పాస్‌ఫ్రేజ్:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "ఈ బ్యాకప్ గుప్తీకరించబడింది మరియు ఈ PHP లో sodium పొడిగింపు లేదు. sodium ఉన్న PHP తో ఎక్స్‌ట్రాక్టర్‌ను రన్ చేయండి (ఇది PHP 7.2 నుండి అంతర్నిర్మితంగా ఉంది)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s గుప్తీకరించిన Zinn® Backups ఫైల్ కాదు."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%sను డిక్రిప్ట్ చేయడం సాధ్యపడలేదు: పాస్‌ఫ్రేజ్ తప్పుగా ఉంది లేదా ఫైల్ దెబ్బతింది."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s అసంపూర్ణంగా ఉంది: దయచేసి దీన్ని మళ్లీ డౌన్‌లోడ్ చేయండి."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%2$s నుండి %1$s కనిపించడం లేదు. మీ స్టోరేజ్ నుండి ఆ ఫోల్డర్‌లోకి దాన్ని డౌన్‌లోడ్ చేసి, ఎక్స్‌ట్రాక్టర్‌ను మళ్లీ అమలు చేయండి."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s మేనిఫెస్ట్‌లోని చెక్‌సమ్‌తో సరిపోలడం లేదు: దయచేసి దాన్ని మళ్లీ డౌన్‌లోడ్ చేయండి."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "ఈ PHP కంప్రెస్ చేసిన ఫైళ్లను చదవలేదు (zlib లేదు), కాబట్టి బ్యాకప్ సూచికను చదవడం సాధ్యపడలేదు."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "ఈ PHP లో zip పొడిగింపు లేదు. php-zip ని ఇన్‌స్టాల్ చేయండి (లేదా అది ఉన్న PHP ని ఉపయోగించండి) మరియు ఎక్స్‌ట్రాక్టర్‌ను మళ్లీ అమలు చేయండి."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s చదవదగిన zip ఫైల్ కాదు: దయచేసి దీన్ని మళ్లీ డౌన్‌లోడ్ చేయండి."
 
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr "వినియోగం: php zinn-backups-extract.php info|list <backup folder>"
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "బ్యాకప్ ఫోల్డర్"
 
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "గమ్యం"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "పాత్ ప్రిఫిక్స్"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "వినియోగం: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "%3$sన చేసిన బ్యాకప్ %1$s (%2$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "సైట్: %1$s (WordPress %2$s, పట్టిక ఉపసర్గ %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "ఫైళ్లు: %2$d భాగాలలో %1$d; ఎన్‌క్రిప్ట్ చేయబడింది: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "కాదు"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "అవును"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "దీనితో పాటు మునుపటి బ్యాకప్ ఫోల్డర్ %s కూడా అవసరం."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d ఫైళ్లు, మరియు డేటాబేస్."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "%s గమ్యస్థానాన్ని సృష్టించడం సాధ్యపడలేదు."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%2$s నుండి %1$s లేదు."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "ఈ PHP కంప్రెస్ చేయబడిన ఫైళ్లను చదవలేదు (zlib లేదు), కాబట్టి డేటాబేస్ వెలికితీయబడలేదు."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "డేటాబేస్ %sకి వ్రాయబడింది"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "అసురక్షిత పాత్ ఉన్న %d ఫైళ్లు రాయబడలేదు."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d ఫైళ్లు %2$s కు వ్రాయబడ్డాయి"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "బ్యాకప్‌లు"
 
@@ -632,7 +643,7 @@ msgid "Size of each part (MB)"
 msgstr "ప్రతి భాగం యొక్క పరిమాణం (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ప్లగిన్ ఆఫ్‌లో ఉన్నప్పుడు కూడా బ్యాకప్‌లను రన్ చేస్తూ ఉండండి"
 
@@ -644,7 +655,7 @@ msgstr "మీరు ఆన్ చేసే వరకు ఆఫ్ చేయబ�
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "లోడర్ ఇంకా సరైన స్థానంలో లేదు. Zinn® Backups తప్పనిసరి ప్లగిన్‌ల (must-use plugins) ఫోల్డర్‌లోకి స్వయంగా రాయదు: క్రింది కోడ్‌ను ఈ మార్గంలో ఒక కొత్త ఫైల్‌లోకి కాపీ చేయండి (WP-CLI దీన్ని ఇలా ముద్రిస్తుంది: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "అమరికలను భద్రపరచండి"
 
@@ -772,11 +783,11 @@ msgstr "ఆ నిల్వ గమ్యస్థానం ఇకపై ఈ స�
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "తదుపరి ఇంక్రిమెంటల్ బ్యాకప్‌లు దీనిపై ఆధారపడి ఉంటాయి. ముందుగా వాటిని తొలగించండి."
+msgstr "Later ఇంక్రిమెంటల్ బ్యాకప్‌లు దీని ఆధారంగా రూపొందించబడ్డాయి. మొదట వాటిని తొలగించండి."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "ఆ IDతో గమ్యస్థానం ఏదీ లేదు. చూడండి: wp zinn-backups destination list"
 
@@ -948,86 +959,86 @@ msgstr "లోడర్ కోడ్‌ను %s వద్ద కొత్త �
 msgid "The loader could not be removed."
 msgstr "లోడర్ తీసివేయబడలేదు."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "ప్లగ్ఇన్ నిలిపివేయబడినప్పటికీ, Zinn® Backups కొనసాగుతున్న బ్యాకప్ లేదా పునరుద్ధరణను మరియు దాని WP-CLI ఆదేశాలను పని చేసేలా ఉంచగలదు. మీరు must-use ప్లగ్ఇన్‌ల ఫోల్డర్‌లోకి కాపీ చేసే ఒక చిన్న లోడర్‌తో ఇది దీన్ని చేస్తుంది; సెట్టింగ్‌ల పేజీ కోడ్‌ను చూపుతుంది."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "వద్దు, ధన్యవాదాలు"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "బ్యాకప్‌లను నిర్వహించడానికి మీకు అనుమతి లేదు."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups నిలిపివేయబడింది, కానీ must-use ప్లగిన్‌ల ఫోల్డర్‌లోని దాని లోడర్ పురోగతిలో ఉన్న ఏదైనా బ్యాకప్ లేదా పునరుద్ధరణను మరియు దాని WP-CLI ఆదేశాలను పనిచేసేలా ఉంచుతుంది."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "ఇది నేపథ్యంలో రన్ కాకుండా ఆపండి"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "పునరుద్ధరణ ఈ సైట్ యొక్క ఫైల్‌లను మరియు డేటాబేస్‌ను భర్తీ చేస్తుందని నిర్ధారించడానికి పెట్టెను ఎంచుకోండి."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "ముందుగా గమ్యస్థానాన్ని భద్రపరచండి."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "కనెక్ట్ అయింది: ఒక టెస్ట్ ఫైల్ వ్రాయబడింది మరియు తీసివేయబడింది."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ముందుగా మీ Dropbox యాప్ యొక్క యాప్ కీని నమోదు చేయండి (ఫారమ్ పక్కన ఉన్న దశలను చూడండి)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "ఈ రకమైన నిల్వ సైన్ ఇన్ చేయదు."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "సైన్-ఇన్ గడువు ముగిసింది. మళ్లీ కనెక్ట్ చేయండి నొక్కండి."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox కనెక్ట్ చేయబడింది."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "సెట్టింగ్‌లు సేవ్ చేయబడ్డాయి. బ్యాక్‌గ్రౌండ్ లోడర్: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "సెట్టింగ్‌లు భద్రపరచబడ్డాయి."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "మరొక బ్యాకప్, పునరుద్ధరణ లేదా దిగుమతి ప్రక్రియ నడుస్తోంది. అది పూర్తయ్యే వరకు వేచి ఉండండి, లేదా దానిని రద్దు చేయండి."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "అప్‌లోడ్ సరిగ్గా ప్రారంభం కాలేదు. మళ్లీ ప్రారంభించండి."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "భాగం అందలేదు. మీ సర్వర్ అప్‌లోడ్ పరిమాణాలను పరిమితం చేయవచ్చు; మళ్ళీ ప్రయత్నించండి."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "దిగుమతి ఈ సైట్ యొక్క కంటెంట్ మరియు డేటాబేస్‌ను భర్తీ చేస్తుందని నిర్ధారించడానికి పెట్టెను ఎంచుకోండి."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "దిగుమతి చేయడానికి ఒక ఆర్కైవ్‌ను ఎంచుకోండి: దాన్ని అప్‌లోడ్ చేయండి, లింక్‌ను అతికించండి లేదా దిగుమతి ఫోల్డర్ నుండి ఒకదాన్ని ఎంచుకోండి."
 
@@ -1222,7 +1233,7 @@ msgstr "%1$s — %2$d సెకన్లలో మళ్లీ ప్రయత�
 msgid "Cancelled."
 msgstr "రద్దు చేయబడింది."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "బ్యాకప్‌లు ఒక నిల్వ గమ్యస్థానానికి వెళ్తాయి. వేరొకదాన్ని ఉపయోగించడానికి మీ వద్ద ఉన్నదాన్ని సవరించండి లేదా తీసివేయండి."
 
@@ -1366,6 +1377,179 @@ msgstr "%sలో ఎటువంటి WordPress కంటెంట్ లేద
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "ఈ .wpress ఫైల్ All-in-One WP Migration ద్వారా ఎన్‌క్రిప్ట్ లేదా కంప్రెస్ చేయబడింది. దయచేసి ఎన్‌క్రిప్షన్ మరియు కంప్రెషన్‌ను ఆపివేసి దాన్ని మళ్లీ ఎగుమతి చేయండి, ఆపై దాన్ని దిగుమతి చేయండి."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "చర్యను పూర్తి చేయడం సాధ్యం కాలేదు. మళ్ళీ ప్రయత్నించండి, మరియు అది విఫలమవుతూ ఉంటే, సైట్ నిర్వాహకుడిని సంప్రదించండి."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "AI యాప్‌ను కనెక్ట్ చేయండి"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "ఈ కనెక్షన్ అభ్యర్థన గడువు ముగిసింది. యాప్‌కి తిరిగి వెళ్లి మళ్లీ కనెక్ట్ చేయడం ప్రారంభించండి."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s ఈ సైట్‌లో %2$sని %3$sగా ఉపయోగించమని అడుగుతోంది. ఇది మీ WordPress ఖాతాకు అనుమతించబడిన పనులను మాత్రమే చేయగలదు, మరియు మీరు AI agents (MCP) సెట్టింగ్‌ల నుండి ఎప్పుడైనా దీన్ని డిస్‌కనెక్ట్ చేయవచ్చు."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s తనను %2$s నుండి గుర్తించింది."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s స్వయంచాలకంగా నమోదు చేయబడింది. మీరు దీన్ని %2$s నుండి ప్రారంభించినట్లయితే మాత్రమే కొనసాగించండి."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "మీ ఖాతా ఈ సైట్‌లో ఈ సాధనాలను ఉపయోగించలేదు. నిర్వాహకుడిని అడగండి."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "మీరు సమాధానమిచ్చిన తర్వాత మీరు %s కి తిరిగి వెళ్తారు."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "%sను అనుమతించండి"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "అనుమతించవద్దు"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude మరియు ChatGPT: బదులుగా సైన్ ఇన్ చేయండి"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "కనెక్షన్ చిరునామాను Claude లో అనుకూల కనెక్టర్‌గా లేదా ChatGPT లో అనుకూల MCP సర్వర్‌గా జోడించండి. మీరు వాటిని ఆమోదించడానికి అవి ఈ సైట్‌ను తెరుస్తాయి; కాపీ చేయడానికి పాస్‌వర్డ్ ఏదీ లేదు."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "మీ ఖాతాకు కనెక్ట్ చేయబడిన AI యాప్‌లు:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "డిస్‌కనెక్ట్ చేయండి"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "ఇతర AI యాప్‌లు: అప్లికేషన్ పాస్‌వర్డ్"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "అవసరమైన విలువ లేదు లేదా తప్పు ఆకృతిలో ఉంది. సామర్థ్యం యొక్క ఇన్‌పుట్ స్కీమాను తనిఖీ చేయండి."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "సైట్ అభ్యర్థనను తిరస్కరించింది."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "తెలియని సాధనం."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "AI ఏజెంట్లు (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Claude, Cursor లేదా VS Code వంటి AI అసిస్టెంట్‌లను MCP (Model Context Protocol) ద్వారా మీ కోసం ఈ సైట్‌లో పని చేయడానికి అనుమతించండి. వారు WordPress వినియోగదారుగా సైన్ ఇన్ చేస్తారు (Claude మరియు ChatGPTలను ఇక్కడ ఆమోదించడం ద్వారా, ఇతరులు అప్లికేషన్ పాస్‌వర్డ్‌తో) మరియు ఆ వినియోగదారుకు అనుమతించబడిన పనులను మాత్రమే చేయగలరు."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "AI ఏజెంట్లకు WordPress 6.9 లేదా ఆ తర్వాతి వెర్షన్ అవసరం. వాటిని ఉపయోగించడానికి WordPressను అప్‌డేట్ చేయండి."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "AI ఏజెంట్లను (MCP) అనుమతించండి"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "ఆఫ్: క్రింది సాధనాలు మరియు వాటి REST రూట్‌లు అస్సలు నమోదు కాలేదు."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "కనెక్షన్ చిరునామా (MCP ముగింపు స్థానం)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "మీ వినియోగదారు కోసం అప్లికేషన్ పాస్‌వర్డ్ సృష్టించండి"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "మీ వినియోగదారు పేరు మరియు ఆ పాస్‌వర్డ్‌తో దీన్ని మీ AI యాప్ యొక్క MCP సెట్టింగ్‌లకు జోడించండి:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: అదే ఎంట్రీని .vscode/mcp.json లో \"servers\" కింద ఉంచండి, \"mcpServers\" కింద కాదు."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "AI ఏజెంట్ ఇక్కడ ఉపయోగించగల సాధనాలు (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "వినియోగదారు గైడ్: AI ఏజెంట్లు మరియు MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "డెవలపర్ డాక్స్: సామర్థ్యాలు, REST మరియు MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "ఈ సైట్ యొక్క బ్యాకప్‌లు, ప్రోగ్రెస్‌లో ఉన్న బ్యాకప్ మరియు బ్యాకప్‌లు ఎక్కడ నిల్వ చేయబడి ఉన్నాయో చదవండి."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "ఈ సైట్ బ్యాకప్‌లు, చదవడానికి మాత్రమే: ఇక్కడ ఏదీ బ్యాకప్‌ను ప్రారంభించదు, పునరుద్ధరించదు లేదా తొలగించదు."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "బ్యాకప్‌లను జాబితా చేయండి"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "ఈ సైట్ ఉపయోగించే స్టోరేజ్‌లోని ప్రతి పూర్తి బ్యాకప్‌ను జాబితా చేస్తుంది, సరికొత్తది మొదటగా: అది ఎప్పుడు చేయబడింది, అది దేనిని కలిగి ఉంది, దాని పరిమాణం మరియు అది గుప్తీకరించబడిందా (పది నిమిషాల జాబితాకు బదులుగా fresh: true స్టోరేజ్‌ను మళ్లీ చదువుతుంది)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "బ్యాకప్ స్థితిని చదవండి"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "ప్రస్తుతం నడుస్తున్న బ్యాకప్, పునరుద్ధరణ లేదా దిగుమతి (దశ మరియు పురోగతి), మరియు చివరిగా పూర్తయిన పనులు ఒక్కొక్కటి ఎలా ముగిసాయో వివరాలను అందిస్తుంది."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "బ్యాకప్‌లు ఎక్కడ నిల్వ చేయబడి ఉన్నాయో జాబితా చేయండి"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "ఈ సైట్ బ్యాకప్ చేసే స్టోరేజ్‌ని జాబితా చేస్తుంది: దాని పేరు, దాని రకం (Dropbox, Google Drive, S3-అనుకూలమైనది), ఇది ఆన్ చేయబడిందా మరియు సైన్ ఇన్ చేయబడిందా లేదా అనేది. దాని సెట్టింగ్‌లు మరియు కీలు ఎప్పటికీ తిరిగి ఇవ్వబడవు."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "బ్యాకప్ స్టోరేజ్ చదవడం సాధ్యపడలేదు: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

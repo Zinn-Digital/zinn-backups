@@ -46,7 +46,9 @@ final class Settings {
 	 * loader keeps backups, restores and WP-CLI working when the plugin is switched off
 	 * ({@see Mu_Loader}). A plugin writes outside its own folder only on the site owner's action.
 	 *
-	 * @return array{destinations: array<int,array<string,mixed>>, include_core: bool, leave_out: string, part_mb: int, keep_running: bool}
+	 * `mcp` (default ON): the read-only AI agent (MCP) abilities ({@see Mcp\Abilities}).
+	 *
+	 * @return array{destinations: array<int,array<string,mixed>>, include_core: bool, leave_out: string, part_mb: int, keep_running: bool, mcp: bool}
 	 */
 	public static function all(): array {
 		$saved = get_option( self::OPTION, array() );
@@ -57,6 +59,7 @@ final class Settings {
 			'leave_out'    => isset( $saved['leave_out'] ) ? (string) $saved['leave_out'] : '',
 			'part_mb'      => isset( $saved['part_mb'] ) ? max( 10, min( 2000, (int) $saved['part_mb'] ) ) : 100,
 			'keep_running' => ! empty( $saved['keep_running'] ),
+			'mcp'          => ! array_key_exists( 'mcp', $saved ) || ! empty( $saved['mcp'] ),
 		);
 	}
 
@@ -73,6 +76,9 @@ final class Settings {
 		$all['part_mb']      = max( 10, min( 2000, (int) ( $input['part_mb'] ?? 100 ) ) );
 		if ( array_key_exists( 'keep_running', $input ) ) {
 			$all['keep_running'] = ! empty( $input['keep_running'] );
+		}
+		if ( array_key_exists( 'mcp', $input ) ) {
+			$all['mcp'] = ! empty( $input['mcp'] );
 		}
 		update_option( self::OPTION, $all, false );
 	}

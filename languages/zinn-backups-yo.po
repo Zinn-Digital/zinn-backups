@@ -36,159 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "Kò sí manifest.json nínú %s. Ṣe igbasilẹ gbogbo folda afẹyinti lati ibùdó-ìfipamọ́ rẹ; folda ti ko ni manifest jẹ afẹyinti ti ko pari."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s kò kì í ṣe àkójọ Zinn® Backups."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Afẹyinti yii jẹ fifipamọ pẹlu àsìrí. Ṣeto oniyipada ayika ZINN_BACKUPS_PASSPHRASE, tabi ṣiṣẹ olutọjade ninu ebute kan lati tẹ gbolohun ọrọ igbaniwọle sii."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Gbolohun aṣina fifipamọ́:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Afẹyinti yii jẹ fifipamọ ati PHP yii ko ni afikun sodium. Ṣiṣe olutọpa pẹlu PHP ti o ni sodium (o ti wa ni itumọ lati PHP 7.2)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s kì í ṣe fáìlì Zinn® Backups tí a se àkóddò rẹ̀."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "A kò le tú àkóónú %s: ọ̀rọ̀-ìwọlé náà kò tọ́ tàbí fáìlì náà ti bàjẹ́."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s kò pé: tún gbaálẹ̀."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s sonù nínú %2$s. Gbaálẹ̀ láti inú ibùdó-ìfipamọ́ rẹ sínú fódà yẹn kí o sì tún ẹ̀rọ ìyọkúrò náà ṣiṣẹ́ lẹ́ẹ̀kan sí i."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s kò bá checksum tó wà nínú manifest mu: tún un gbà sílẹ̀."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "PHP yìí kò le ka àwọn fáìlì tí a fún pọ̀ (zlib kò sí), nítorí náà a kò le ka atọ́ka afẹyinti náà."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "PHP yìí kò ní afikun zip. Fi php-zip sórí ẹ̀rọ (tàbí kí ẹ lo PHP tí ó ní in) kí ẹ sì tún olùyọkúrò náà ṣe àfihàn rẹ̀ lẹ́ẹ̀kan sí i."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s kì í ṣe fáìlì zip tó ṣeé kà: tún un gbà sílẹ̀."
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for yo: ['backup'] -> []
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr ""
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Fóldà afẹyinti"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for yo: ['backup', 'destination', 'path'] -> ['ibi']
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Ibi àfojúsùn"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Àfipwájú ipa-ọ̀nà"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Ìlò: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "Afẹyinti %1$s (%2$s), ti a ṣe %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Ojú-òpó: %1$s (WordPress %2$s, àsokúnwájú àtẹ %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Àwọn fáìlì: %1$d ní apá %2$d; tí a sọ di àkóòdù: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "Rárá"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "Bẹ́ẹ̀ni"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "O tún nilo folda afẹyinti iṣaaju %s lẹgbẹẹ eyi."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "Àwọn fáìlì %d, pẹ̀lú àkójọ dátà náà."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "A kò le ṣẹ̀dá ibi tí a ń lọ %s."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%1$s kò sí nínú %2$s."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "PHP yìí kò lè ka àwọn fáìlì tí a fúnpọ̀ (zlib kò sí níbẹ̀), nítorí náà a kò lè yọ àkójọ dátà náà jáde."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "A kọ àkójọ dátà sí %s"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "A kò kọ %d àwọn fáìlì tí ó ní ipa-ọ̀nà tí kò láàbò."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "A kọ àwọn fáìlì %1$d sí %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Àwọn ẹ̀dà afipamọ́"
 
@@ -631,7 +640,7 @@ msgid "Size of each part (MB)"
 msgstr "Iwọn apakan kọọkan (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Tesiwaju lati ma se afẹyinti nigbati a ba pa afikun na"
 
@@ -643,7 +652,7 @@ msgstr "Paa ayafi ti o ba tan-an. O n jẹ ki awọn ifipamọ, awọn mimu-pada
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Olùgbéjáde náà kò tíì wà ní àyè rẹ̀. Zinn® Backups kò kọ sínú àpò-ìwé àwọn àfikún dandan fúnrarẹ̀: da koodu tí ó wà ní ìsàlẹ̀ yìí kọ sínú fáìlì tuntun ní ipa-ọ̀nà yìí (WP-CLI ń tẹ̀ ẹ́ jáde pẹ̀lú: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Fipamọ́ àwọn ètò"
 
@@ -767,11 +776,11 @@ msgstr "Ibi ipamọ yẹn ko ti fipamọ sori aaye yii mọ."
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Awọn afẹyinti afikun ti o tẹle da lori eyi. Pa awọn yẹn rẹ ni akọkọ."
+msgstr "Àwọn àtìlẹ́yìn afikun Later ni a kọ lori eyi. Pa awọn yẹn rẹ ni akọkọ."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Kò sí ibi àfojúsùn tí ó ní ID yẹn. Wo: wp zinn-backups destination list"
 
@@ -943,86 +952,86 @@ msgstr "Ṣe adakọ koodu agberusoke sinu faili titun ni %s (oju-iwe awọn eto
 msgid "The loader could not be removed."
 msgstr "A ko le yọ olùrù jáde."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups le jẹ ki afẹyinti tabi mimu-pada-bọsipo ti n lọ lọwọ, ati awọn aṣẹ WP-CLI rẹ, tẹsiwaju lati ṣiṣẹ paapaa ti a ba pa afikun naa. O ṣe eyi pẹlu olutẹwọle kekere kan ti o daakọ sinu folda awọn afikun must-use; oju-iwe awọn eto n ṣe afihan koodu naa."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "Rárá, oṣe"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "A kò fún ọ láàyè láti bójútó àwọn àwòkọ́fipamọ́."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "A ti pa Zinn® Backups, ṣùgbọ́n ohun èlò ìrùsókè rẹ̀ nínú àpò àwọn ohun àfikún gbọ́dọ̀-lò (must-use plugins) ń jẹ́ kí àtìlẹ́yìn tàbí ìmúbọ̀sípò èyíkéyìí tí ń lọ lọ́wọ́, àti àwọn àṣẹ WP-CLI rẹ̀, tẹ̀síwájú láti máa ṣiṣẹ́."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Dẹkun ṣiṣe rẹ ni abẹlẹ"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Ṣayẹwo apoti naa lati jẹrisi pe imupadabọpo rọpo awọn faili ati ibi ipamọ data aaye yii."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Kọ́kọ́ fi ibi tí o ń lọ pamọ́."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "Ti sopọ: a kọ faili idanwo kan a si yọ ọ kuro."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Kọ́kọ́ tẹ kọ́kọ́rọ́ àfilọ́lẹ̀ ti àfilọ́lẹ̀ Dropbox rẹ síbẹ̀ (wo àwọn ìgbésẹ̀ lẹ́gbẹ̀ẹ́ fọ́ọ̀mù náà)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Irú ibi-ìpamọ́ yìí kì í wọlé."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "Wọle ti pari. Tẹ Sopọ lẹẹkansi."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "A ti so Dropbox pọ̀."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "A ti fi àwọn ètò pamọ́. Olùrù lẹ́yìn: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "A ti fi àwọn ètò pamọ́."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Afẹyinti, mimu-pada-bọsipo tabi gbigbe-wọle miiran n lọ lọwọ. Duro ki o pari, tabi fagilee rẹ."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Ìgbéwọlé náà kò bẹ̀rẹ̀ bí ó ti yẹ. Bẹ̀rẹ̀ lẹ́ẹ̀kan síi."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Apá náà kò dé. Olùpèsè rẹ le dín ìwọ̀n ìrùsókè kù; gbìyànjú lẹ́ẹ̀kan síi."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Ṣayẹwo apoti naa lati jẹrisi pe akowọle naa rọpo akoonu aaye yii ati data data."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Yan ibi ipamọ lati gbe wọle: gbe e si ori ayelujara, lẹ ọna asopọ kan, tabi yan ọkan lati inu folda agbewọle."
 
@@ -1216,7 +1225,7 @@ msgstr "%1$s — n gbiyanju lẹẹkansi ni iṣẹju-aaya %2$d."
 msgid "Cancelled."
 msgstr "Fagilee."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Awọn afẹyinti lọ si ibi ipamọ kan. Ṣatunkọ tabi yọ eyi ti o ni kuro lati lo ọkan ti o yatọ."
 
@@ -1360,6 +1369,179 @@ msgstr "%s kò ní àkóonu WordPress kankan (kò sí àpò wp-content àti kò 
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Fáìlì .wpress yìí jẹ́ èyí tí All-in-One WP Migration se ìfilọ́lọ́ tàbí súnkì. Tún un gbéjáde pẹ̀lú pípa ìfilọ́lọ́ àti ìsúnkì tì, lẹ́yìn náà gbé ìyẹn wọlé."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "A kò lè parí ìgbése náà. Gbìyànjú lẹ́ẹ̀kan síi, bí ó bá sì ń kùnà léraléra, kàn sí alámòójútó ojú-òpó náà."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "So àpù AI kan pọ̀"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Ìbéèrè ìsopọ̀ yìí ti parí. Padà sí àpù náà kí o sì bẹ̀rẹ̀ sí ní sopọ̀ lẹ́ẹ̀kan sí i."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s ń tọrọ láti lo %2$s lórí ojú-òpó yìí gẹ́gẹ́ bí %3$s. Ohun tí àkánsílẹ̀ WordPress yín ní àṣẹ láti ṣe nìkan ni ó lè ṣe, ẹ sì lè ge àsopọ̀ rẹ̀ kúrò nígbàkúgbà láti inú àwọn Ètò AI agents (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s ṣe idanimọ ararẹ lati %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s ti forukọsilẹ funra rẹ laifọwọyi. Tẹsiwaju nikan ti o ba bẹrẹ eyi lati %2$s."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Àkánsílẹ̀ rẹ kò lè lo àwọn Irinṣẹ́ wọ̀nyí lórí ojú-òpó yìí. Béèrè lọ́wọ́ alábòójútó."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Lẹ́yìn tí ẹ bá dáhùn, ẹ ó padà sí %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Gba %s laaye"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Maa ṣe gba laaye"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude àti ChatGPT: wọlé dípò"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Fi àdírẹ́sì ìsopọ̀ kún gẹ́gẹ́ bí asopọ̀ àṣà ní Claude, tàbí gẹ́gẹ́ bí olupin MCP àṣà ní ChatGPT. Wọ́n ń ṣí ojú-òpó yìí kí ẹ lè fọwọ́ sí wọn; kò sí ọ̀rọ̀ aṣínà láti ṣe ẹ̀dà rẹ̀."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Àwọn àpù AI tí a so pọ̀ mọ́ àkánsílẹ̀ rẹ:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Ge asopọ kuro"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Àwọn àmuso AI mìíràn: ọ̀rọ̀ aṣínà àmuso kan"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Iye ti a beere fun sonu tabi o ni fọọmu ti ko tọ. Ṣayẹwo ilana titẹ sii ti agbara naa."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Ojú-òpó náà kọ ìbéèrè náà."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Iṣẹ́-ìṣe tí a kò mọ̀."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "Àwọn aṣojú AI (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Jẹ́ kí àwọn olùrànlọ́wọ́ AI bíi Claude, Cursor tàbí VS Code ṣiṣẹ́ lórí ojú-òpó yìí fún yín nípasẹ̀ MCP (Model Context Protocol). Wọ́n ń wọlé gẹ́gẹ́ bí olùlò WordPress kan (Claude àti ChatGPT nípa fífọwọ́sí wọn níbí, àwọn yòókù pẹ̀lú ọ̀rọ̀ aṣínà ohun-èlò) wọ́n sì lè ṣe kìkì ohun tí a gba olùlò yẹn láàyè láti ṣe nìkan."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Awọn aṣoju AI nilo WordPress 6.9 tabi eyi ti o tẹle e. Ṣe imudojuiwọn WordPress lati lo wọn."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Gba awọn aṣoju AI (MCP) laaye"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Paa: àwọn Irinṣẹ́ tó wà nísàlẹ̀ yìí àti àwọn ipa-ọ̀nà REST wọn kò tíì fi orúkọ sílẹ̀ rárá."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Àdírẹ́ẹ̀sì ìsopọ̀ (ojú-ìparí MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Ṣẹda ọ̀rọ̀ aṣínà àfilọ́lẹ̀ kan fún olùlò rẹ"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Ṣafikun eyi si àwọn Ètò MCP ti àpù AI rẹ, pẹlu orukọ olumulo rẹ ati ọ̀rọ̀ aṣínà yẹn:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: fi àkọsílẹ̀ kan náà sábẹ́ \"servers\" nínú .vscode/mcp.json, kì í ṣe sábẹ́ \"mcpServers\"."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Àwọn Irinṣẹ́ tí aṣojú AI le lò níhìn-ín (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Itọsọna olumulo: Awọn aṣoju AI ati MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Àwọn àkọsílẹ̀ olùgbédàgbà: àwọn agbára, REST àti MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Ka àwọn àtìlẹ́yìn ojú-òpó yìí, afẹyinti tí ń lọ lọ́wọ́ àti ibi tí a fi àwọn àtìlẹ́yìn pamọ́ sí."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Àwọn àtìlẹ́yìn ojú-òpó yìí, kíkà nìkan: kò sí ohun tó ń bẹ̀rẹ̀, tó ń mú padà tàbí pa afẹyinti rẹ́ níhìn-ín."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Ṣe akojọ àwọn àtìlẹ́yìn"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Ṣe àkójọ gbogbo afẹyinti tó pé nínú ibùdó-ìfipamọ́ tí ojú-òpó yìí ń lò, èyí tuntun jùlọ ní àkọ́kọ́: ìgbà tí a ṣe é, ohun tí ó ní nínú, ìwọ̀n rẹ̀ àti bóyá a ti fi nọ́ńbà àṣírí pamọ́ sí i (fresh: true tún máa ka ibùdó-ìfipamọ́ lẹ́ẹ̀kan síi dípò àkójọ ìṣẹ́jú mẹ́wàá)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Ka ipò afẹyinti"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "N da afẹyinti, mimu-pada-bọ tabi gbigbe-wọle ti n ṣiṣẹ lọwọlọwọ (ipele ati ilọsiwaju) pada, ati awọn iṣẹ ti o pari kẹhin pẹlu bi ọkọọkan ṣe pari."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Ṣe àkójọ ibi tí a tọ́jú àwọn àtìlẹ́yìn sí"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Ṣàfihàn ibùdó-ìfipamọ́ tí ojú-òpó yìí ń ṣe àtìlẹ́yìn sí: orúkọ rẹ̀, irúfẹ́ rẹ̀ (Dropbox, Google Drive, tó bá S3 mu), yálà wọ́n tàn án àti yálà wọ́n ti wọlé sí i. A kì í dá àwọn Ètò àti àwọn kọ́kọ́rọ́ rẹ̀ padà láéláé."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Kò le ka ibùdó-ìfipamọ́ afẹyinti náà: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

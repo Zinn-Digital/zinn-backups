@@ -36,158 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "Дар %s ягон manifest.json нест. Папкаи пурраи нусхаи эҳтиётиро аз анбори худ зеркашӣ намоед; папкаи бе manifest нусхаи эҳтиётии нотамом аст."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s манифести Zinn® Backups нест."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Ин нусхаи эҳтиётӣ рамзгузорӣ шудааст. Тағйирёбандаи муҳити ZINN_BACKUPS_PASSPHRASE-ро таъйин кунед, ё барои ворид кардани ибораи рамзӣ барномаи истихроҷро дар терминал иҷро кунед."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Ибораи гузарвожаи рамзгузорӣ:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Ин нусхаи эҳтиётӣ рамзгузорӣ шудааст ва ин PHP ягон васеъшавии sodium надорад. Истихроҷкунандаро бо PHP-е, ки дорои sodium аст, оғоз кунед (он аз PHP 7.2 инҷониб ворид сохта шудааст)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s файли рамзгузоришудаи Zinn® Backups нест."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%s кушода нашуд: ибораи гузарвожа нодуруст аст ё файл вайрон шудааст."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s нопурра аст: лутфан онро дубора зеркашӣ кунед."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s дар %2$s ёфт намешавад. Онро аз анбори худ ба он ҷузвдон боргирӣ намуда, истихроҷкунандаро аз нав ба кор дароред."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s бо маблағи назоратӣ (checksum)-и дар манифест буда мувофиқат намекунад: лутфан, онро дубора зеркашӣ намоед."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "Ин PHP файлҳои фишурдаро хонда наметавонад (zlib мавҷуд нест), бинобар ин феҳристи нусхаи эҳтиётӣ хонда нашуд."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "Ин PHP васеъшавии zip надорад. php-zip-ро насб кунед (ё PHP-еро истифода баред, ки онро дорад) ва истихроҷкунандаро дубора ба кор дароред."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s файли zip-и хондашаванда нест: лутфан онро дубора боргирӣ кунед."
 
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr "Истифодабарӣ: php zinn-backups-extract.php info|list <backup folder>"
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Ҷузвдони нусхаи эҳтиётӣ"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for tg: ['backup', 'destination', 'path'] -> []
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Мақсад"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Пешванди роҳ"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Истифодабарӣ: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "Нусхаи эҳтиётӣ %1$s (%2$s), сохта шуд %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Сомона: %1$s (WordPress %2$s, пешванди ҷадвал %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Файлҳо: %1$d дар %2$d қисм; рамзгузоришуда: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "Не"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "Ҳа"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "Инчунин ҷузвдони пешинаи нусхаи эҳтиётӣ %s дар паҳлӯи ин лозим аст."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d файл, инчунин пойгоҳи додаҳо."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "Ҷойи таъйиноти %s сохта нашуд."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%1$s дар %2$s намерасад."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "Ин PHP файлҳои фишурдаро хонда наметавонад (zlib нест), бинобар ин пойгоҳи додаҳоро берун овардан имконнопазир буд."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "Пойгоҳи додаҳо ба %s навишта шуд"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "%d файл бо роҳи ноамн навишта нашуданд."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d файл ба %2$s навишта шуд"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Нусхаҳои эҳтиётӣ"
 
@@ -633,7 +643,7 @@ msgid "Size of each part (MB)"
 msgstr "Андозаи ҳар як қисм (МБ)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Идома додани нусхабардории эҳтиётӣ ҳангоми хомӯш будани плагин"
 
@@ -645,7 +655,7 @@ msgstr "Хомӯш аст, магар ин ки шумо онро фаъол с�
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Боркунанда ҳанӯз дар ҷои худ нест. Zinn® Backups худаш ба ҷузвдони плагинҳои ҳатмӣ наменависад: рамзи зеринро ба файли нав дар ин роҳ нусхабардорӣ намоед (WP-CLI онро бо чунин чоп мекунад: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Танзимотро сабт кунед"
 
@@ -773,11 +783,11 @@ msgstr "Он макони нигоҳдорӣ дигар дар ин сомона
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Нусхаҳои эҳтиётии афзояндаи баъдӣ дар асоси ҳамин сохта шудаанд. Аввал онҳоро нест кунед."
+msgstr "Нусхаҳои эҳтиётии афзояндаи Later дар асоси ин сохта шудаанд. Аввал онҳоро нест кунед."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Ҳеҷ як таъйинот бо ин шиноса вуҷуд надорад. Нигаред ба: wp zinn-backups destination list"
 
@@ -949,86 +959,86 @@ msgstr "Рамзи боркунандаро ба файли нав дар %s н�
 msgid "The loader could not be removed."
 msgstr "Боркунандаро нест кардан имконнопазир аст."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups метавонад нусхабардорӣ ё барқароркунии ҷориро, инчунин фармонҳои WP-CLI-и худро коршоям нигоҳ дорад, ҳатто агар плагин хомӯш карда шуда бошад. Он ин корро бо як боркунандаи хурде анҷом медиҳад, ки шумо ба ҷузвдони плагинҳои must-use нусхабардорӣ мекунед; саҳифаи танзимот рамзро нишон медиҳад."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "Не, ташаккур"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "Шумо барои идоракунии нусхаҳои эҳтиётӣ иҷозат надоред."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups хомӯш карда шудааст, аммо боркунандаи он дар ҷузвдони васлкунакҳои ҳатмӣ (must-use) ҳама гуна нусхабардорӣ ё барқароркунии ҷориро ва фармонҳои WP-CLI-и онро фаъол нигоҳ медорад."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Иҷрои онро дар пасманзар қатъ кунед"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Қуттиро қайд кунед, то тасдиқ намоед, ки барқароркунӣ файлҳо ва пойгоҳи додаҳои ин сомонаро иваз мекунад."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Аввал таъинотро захира кунед."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "Пайваст шуд: файли санҷишӣ навишта шуд ва тоза карда шуд."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Аввал калиди барномаи Dropbox-и худро ворид кунед (қадамҳои паҳлӯи шаклро бинед)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Ин намуди нигоҳдорӣ ворид намешавад."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "Муҳлати воридшавӣ ба охир расид. Тугмаи Пайваст карданро дубора пахш кунед."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox пайваст шуд."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Танзимот сабт шуд. Боркунандаи пасзамина: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "Танзимот сабт шуд."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Нусхабардории эҳтиётӣ, барқароркунӣ ё воридоти дигар иҷро шуда истодааст. Мунтазир бошед, то он ба итмом расад ё онро бекор кунед."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Боргузорӣ дуруст оғоз нашуд. Лутфан, аз нав оғоз кунед."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Қисм нарасид. Мумкин аст сервери шумо андозаи боргузориро маҳдуд кунад; бори дигар кӯшиш кунед."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Қуттиро қайд кунед, то тасдиқ намоед, ки воридот муҳтаво ва пойгоҳи додаҳои ин сомонаро иваз мекунад."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Архивро барои воридот интихоб кунед: онро боргузорӣ намоед, пайвандро гузоред ё аз ҷузвдони воридот интихоб кунед."
 
@@ -1223,7 +1233,7 @@ msgstr "%1$s — кӯшиши такрорӣ пас аз %2$d сония."
 msgid "Cancelled."
 msgstr "Бекор карда шуд."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Нусхаҳои эҳтиётӣ ба як макони нигоҳдорӣ мераванд. Барои истифодаи дигар, нусхаи мавҷударо таҳрир кунед ё нест кунед."
 
@@ -1367,6 +1377,179 @@ msgstr "%s дорои ягон муҳтавои WordPress нест (ягон ҷ�
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Ин файли .wpress тавассути All-in-One WP Migration рамзгузорӣ ё фишурда шудааст. Лутфан, онро бо хомӯш кардани рамзгузорӣ ва фишурдан дубора содир кунед ва сипас ворид намоед."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "Амалро анҷом додан ғайриимкон буд. Бори дигар кӯшиш кунед ва агар хатогӣ такрор шавад, ба мудири сомона муроҷиат намоед."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "Пайваст кардани барномаи зеҳни сунъӣ"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Муҳлати ин дархости пайвастшавӣ гузаштааст. Ба барнома баргардед ва пайвастшавиро аз нав оғоз кунед."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s барои истифодаи %2$s дар ин сомона ҳамчун %3$s дархост дорад. Он танҳо кореро карда метавонад, ки ҳисоби WordPress-и шумо иҷозати анҷом додани онро дорад, ва шумо метавонед онро дар ҳар вақт аз танзимоти AI agents (MCP) қатъ кунед."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s худро аз %2$s муайян кард."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s ба таври худкор худро сабти ном кард. Танҳо дар сурате идома диҳед, ки инро аз %2$s оғоз карда бошед."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Ҳисоби шумо наметавонад ин абзорҳоро дар ин сомона истифода барад. Аз мудири сомона пурсед."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Пас аз ҷавоб додан, шумо ба %s бармегардед."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Иҷозат додани %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Иҷозат надиҳед"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude ва ChatGPT: ба ҷои ин ворид шавед"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Суроғаи пайвастшавиро ҳамчун пайвасткунандаи фармоишӣ дар Claude ё ҳамчун сервери фармоишии MCP дар ChatGPT илова кунед. Онҳо ин сомонаро мекушоянд, то Шумо онҳоро тасдиқ кунед; ҳеҷ гузарвожа барои нусхабардорӣ нест."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Барномаҳои зеҳни сунъӣ (AI), ки ба ҳисоби шумо пайваст шудаанд:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Қатъ кардани пайваст"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Дигар барномаҳои AI: гузарвожаи барнома"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Қимати зарурӣ намерасад ё шакли нодуруст дорад. Нақшаи воридотии имкониятро санҷед."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Сомона дархостро рад кард."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Абзори номаълум."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "Агентҳои зеҳни сунъӣ (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Иҷозат диҳед ёварони зеҳни сунъӣ, ба монанди Claude, Cursor ё VS Code, тавассути MCP (Model Context Protocol) барои шумо дар ин сомона кор кунанд. Онҳо ҳамчун корбари WordPress ворид мешаванд (Claude ва ChatGPT бо розигии шумо дар ин ҷо, дигарон бо гузарвожаи барнома) ва танҳо кореро анҷом дода метавонанд, ки ба он корбар иҷозат дода шудааст."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Агентҳои зеҳни сунъӣ ба WordPress 6.9 ё навтар ниёз доранд. Барои истифодаи онҳо WordPress-ро навсозӣ кунед."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Иҷозат додан ба агентҳои зеҳни сунъӣ (MCP)"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Хомӯш: абзорҳои зерин ва масирҳои REST-и онҳо умуман ба қайд гирифта нашудаанд."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Суроғаи пайвастшавӣ (нуқтаи ниҳоии MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Барои корбари худ гузарвожаи барнома эҷод кунед"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Инро бо номи корбарӣ ва он гузарвожа ба танзимоти MCP-и барномаи AI-и худ илова кунед:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: ҳамон сабтро дар .vscode/mcp.json зери \"servers\" гузоред, на зери \"mcpServers\"."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Абзорҳое, ки агенти AI метавонад дар ин ҷо истифода барад (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Дастури корбар: агентҳои зеҳни сунъӣ ва MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Ҳуҷҷатҳои барноманавис: қобилиятҳо, REST ва MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Нусхаҳои эҳтиётии ин сомона, нусхаи эҳтиётии дар ҳоли иҷро буда ва ҷойи нигоҳдории нусхаҳои эҳтиётиро хонед."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Нусхаҳои эҳтиётии ин сомона, танҳо барои хондан: ҳеҷ чиз дар ин ҷо нусхаи эҳтиётиро оғоз намекунад, барқарор намекунад ё нест намекунад."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Рӯйхати нусхаҳои эҳтиётиро гиред"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Ҳар як нусхаи эҳтиётии пурраро дар анборе, ки ин сомона истифода мебарад, аз навтаринаш оғоз карда, номбар мекунад: кай сохта шудааст, чӣ дорад, андозаи он ва оё рамзгузорӣ шудааст (fresh: true ба ҷои рӯйхати даҳдақиқаӣ анборро дубора мехонад)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Ҳолати нусхаи эҳтиётиро хонед"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "Нусхаи эҳтиётӣ, барқароркунӣ ё воридоти дар ҳоли иҷро қарордошта (марҳила ва пешрафт) ва охирин вазифаҳои ба анҷом расидаро бо тарзи анҷомёбии ҳар яки онҳо бармегардонад."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Рӯйхати маконҳоеро, ки нусхаҳои эҳтиётӣ нигоҳ дошта мешаванд, нишон диҳед"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Анбореро, ки ин сомона дар он нусхаи эҳтиётӣ мегирад, номбар мекунад: номи он, навъи он (Dropbox, Google Drive, бо S3 мувофиқ), фаъол будан ва ворид шудан ба он. Танзимот ва калидҳои он ҳеҷ гоҳ баргардонида намешаванд."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Анбори нусхаҳои эҳтиётӣ хонда нашуд: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

@@ -36,158 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "Δεν υπάρχει manifest.json στο %s. Κάντε λήψη ολόκληρου του φακέλου αντιγράφου ασφαλείας από τον αποθηκευτικό χώρο σας· ένας φάκελος χωρίς δήλωση είναι ημιτελές αντίγραφο ασφαλείας."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "Το %s δεν είναι διασαφήρηση Zinn® Backups."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Αυτό το αντίγραφο ασφαλείας είναι κρυπτογραφημένο. Ορίστε τη μεταβλητή περιβάλλοντος ZINN_BACKUPS_PASSPHRASE ή εκτελέστε το πρόγραμμα εξαγωγής σε ένα τερματικό για να πληκτρολογήσετε τη συνθηματική φράση."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Φράση πρόσβασης κρυπτογράφησης:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Αυτό το αντίγραφο ασφαλείας είναι κρυπτογραφημένο και αυτή η PHP δεν διαθέτει την επέκταση sodium. Εκτελέστε το εργαλείο εξαγωγής με μια έκδοση PHP που διαθέτει sodium (είναι ενσωματωμένο από την έκδοση PHP 7.2)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "Το %s δεν είναι κρυπτογραφημένο αρχείο του Zinn® Backups."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "Δεν ήταν δυνατή η αποκρυπτογράφηση του %s: η φράση πρόσβασης είναι λανθασμένη ή το αρχείο είναι κατεστραμμένο."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "Το %s είναι ημιτελές: κάντε λήψη ξανά."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "Το %1$s λείπει από το %2$s. Κάντε λήψη του από τον αποθηκευτικό χώρο σας σε αυτόν τον φάκελο και εκτελέστε ξανά το πρόγραμμα εξαγωγής."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "Το %s δεν ταιριάζει με το άθροισμα ελέγχου (checksum) στο manifest: κάντε λήψη ξανά."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "Αυτή η έκδοση PHP δεν μπορεί να διαβάσει συμπιεσμένα αρχεία (λείπει το zlib), επομένως δεν ήταν δυνατή η ανάγνωση του ευρετηρίου του αντιγράφου ασφαλείας."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "Αυτή η έκδοση PHP δεν διαθέτει την επέκταση zip. Εγκαταστήστε το php-zip (ή χρησιμοποιήστε μια έκδοση PHP που το διαθέτει) και εκτελέστε τον εξαγωγέα ξανά."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "Το %s δεν είναι αναγνώσιμο αρχείο zip: κατεβάστε το ξανά."
 
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr "Χρήση: php zinn-backups-extract.php info|list <backup folder>"
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Φάκελος αντιγράφου ασφαλείας"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for el: ['backup', 'destination', 'path'] -> []
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Προορισμός"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Πρόθεμα διαδρομής"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Χρήση: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "Αντίγραφο ασφαλείας %1$s (%2$s), δημιουργήθηκε %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Ιστότοπος: %1$s (WordPress %2$s, πρόθεμα πινάκων %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Αρχεία: %1$d σε %2$d μέρη· κρυπτογραφημένο: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "Όχι"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "ναι"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "Χρειάζεται επίσης τον προηγούμενο φάκελο αντίγραφο ασφαλείας %s δίπλα σε αυτόν."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d αρχεία, συν τη βάση δεδομένων."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "Δεν ήταν δυνατή η δημιουργία του προορισμού %s."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "Το %1$s λείπει από το %2$s."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "Αυτή η έκδοση της PHP δεν μπορεί να διαβάσει συμπιεσμένα αρχεία (λείπει το zlib), επομένως δεν ήταν δυνατή η εξαγωγή της βάσης δεδομένων."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "Η βάση δεδομένων εγγράφηκε στο %s"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "%d αρχεία με μη ασφαλή διαδρομή δεν εγγράφηκαν."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d αρχεία εγγράφηκαν στο %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Αντίγραφα ασφαλείας"
 
@@ -633,7 +643,7 @@ msgid "Size of each part (MB)"
 msgstr "Μέγεθος κάθε μέρους (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Διατήρηση της εκτέλεσης αντιγράφων ασφαλείας όταν το πρόσθετο είναι απενεργοποιημένο"
 
@@ -645,7 +655,7 @@ msgstr "Απενεργοποιημένο εκτός εάν το ενεργοπο
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Το πρόγραμμα φόρτωσης δεν είναι ακόμη στη θέση του. Το Zinn® Backups δεν εγγράφει το ίδιο στον φάκελο των υποχρεωτικών προσθέτων: αντιγράψτε τον παρακάτω κώδικα σε ένα νέο αρχείο σε αυτήν τη διαδρομή (το WP-CLI τον εκτυπώνει με: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Αποθήκευση ρυθμίσεων"
 
@@ -773,11 +783,11 @@ msgstr "Αυτός ο προορισμός αποθήκευσης δεν είν�
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Τα μεταγενέστερα διαφορικά αντίγραφα ασφαλείας βασίζονται σε αυτό. Διαγράψτε πρώτα εκείνα."
+msgstr "Τα σταδιακά αντίγραφα ασφαλείας του Later βασίζονται σε αυτό. Διαγράψτε πρώτα αυτά."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Δεν υπάρχει προορισμός με αυτό το αναγνωριστικό. Δείτε: wp zinn-backups destination list"
 
@@ -949,86 +959,86 @@ msgstr "Αντιγράψτε τον κώδικα του προγράμματος
 msgid "The loader could not be removed."
 msgstr "Δεν ήταν δυνατή η αφαίρεση του φορτωτή."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Το Zinn® Backups μπορεί να διατηρήσει μια δημιουργία αντιγράφου ασφαλείας ή επαναφορά σε εξέλιξη, καθώς και τις εντολές του WP-CLI, σε λειτουργία ακόμη και αν το πρόσθετο είναι απενεργοποιημένο. Το κάνει αυτό με έναν μικρό φορτωτή που αντιγράφετε στον φάκελο των must-use προσθέτων· η σελίδα ρυθμίσεων εμφανίζει τον κώδικα."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "Όχι, ευχαριστώ"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "Δεν σας επιτρέπεται η διαχείριση αντιγράφων ασφαλείας."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Το Zinn® Backups είναι απενεργοποιημένο, αλλά το πρόγραμμα φόρτωσής του στον φάκελο των πρόσθετων αναγκαστικής χρήσης (must-use plugins) διατηρεί σε λειτουργία κάθε δημιουργία αντιγράφου ασφαλείας ή επαναφορά που βρίσκεται σε εξέλιξη, καθώς και τις εντολές του WP-CLI."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Διακόψτε την εκτέλεσή του στο παρασκήνιο"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Επιλέξτε το πλαίσιο για να επιβεβαιώσετε ότι η επαναφορά αντικαθιστά τα αρχεία και τη βάση δεδομένων αυτού του ιστότοπου."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Αποθηκεύστε πρώτα τον προορισμό."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "Συνδέθηκε: ένα δοκιμαστικό αρχείο εγγράφηκε και αφαιρέθηκε."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Εισαγάγετε πρώτα το κλειδί εφαρμογής της εφαρμογής Dropbox σας (δείτε τα βήματα δίπλα στη φόρμα)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Αυτός ο τύπος αποθήκευσης δεν συνδέεται."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "Η σύνδεση έληξε. Πατήστε ξανά Σύνδεση."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Το Dropbox είναι συνδεδεμένο."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν. Ο φορτωτής παρασκηνίου: %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Μια άλλη διαδικασία αντιγράφου ασφαλείας, επαναφοράς ή εισαγωγής βρίσκεται σε εξέλιξη. Περιμένετε να ολοκληρωθεί ή ακυρώστε την."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Η μεταφόρτωση δεν ξεκίνησε σωστά. Ξεκινήστε ξανά."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Το τμήμα δεν έφτασε. Ο διακομιστής σας ενδέχεται να περιορίζει τα μεγέθη μεταφόρτωσης· δοκιμάστε ξανά."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Επιλέξτε το πλαίσιο για να επιβεβαιώσετε ότι η εισαγωγή αντικαθιστά το περιεχόμενο και τη βάση δεδομένων αυτού του ιστότοπου."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Επιλέξτε ένα αρχείο συμπίεσης για εισαγωγή: μεταφορτώστε το, επικολλήστε έναν σύνδεσμο ή επιλέξτε ένα από τον φάκελο εισαγωγής."
 
@@ -1223,7 +1233,7 @@ msgstr "%1$s — νέα προσπάθεια σε %2$d δευτερόλεπτα.
 msgid "Cancelled."
 msgstr "Ακυρώθηκε."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Τα αντίγραφα ασφαλείας πηγαίνουν σε έναν προορισμό αποθήκευσης. Επεξεργαστείτε ή αφαιρέστε αυτόν που έχετε για να χρησιμοποιήσετε άλλον."
 
@@ -1367,6 +1377,179 @@ msgstr "Το %s δεν περιέχει περιεχόμενο του WordPress 
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Αυτό το αρχείο .wpress είναι κρυπτογραφημένο ή συμπιεσμένο από το All-in-One WP Migration. Εξαγάγετέ το ξανά με την κρυπτογράφηση και τη συμπίεση απενεργοποιημένες και, στη συνέχεια, εισαγάγετέ το."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "Η ενέργεια δεν ήταν δυνατό να ολοκληρωθεί. Δοκιμάστε ξανά και αν συνεχίσει να αποτυγχάνει, επικοινωνήστε με τον διαχειριστή του ιστοτόπου."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "Σύνδεση μιας εφαρμογής AI"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Αυτό το αίτημα σύνδεσης έχει λήξει. Επιστρέψτε στην εφαρμογή και ξεκινήστε ξανά τη σύνδεση."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "Το %1$s ζητά να χρησιμοποιήσει το %2$s σε αυτόν τον ιστότοπο ως %3$s. Μπορεί να κάνει μόνο ό,τι επιτρέπεται να κάνει ο WordPress λογαριασμός σας και μπορείτε να το αποσυνδέσετε ανά πάσα στιγμή από τις ρυθμίσεις AI agents (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "Το %1$s ταυτοποιήθηκε από %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "Το %1$s καταχωρίστηκε αυτόματα. Συνεχίστε μόνο εάν ξεκινήσατε αυτήν τη διαδικασία από το %2$s."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Ο λογαριασμός σας δεν μπορεί να χρησιμοποιήσει αυτά τα εργαλεία σε αυτόν τον ιστότοπο. Ρωτήστε έναν διαχειριστή."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Αφού απαντήσετε, θα επιστρέψετε στο %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Να επιτρέπεται το %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Να μην επιτρέπεται"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude και ChatGPT: συνδεθείτε αντ' αυτού"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Προσθέστε τη διεύθυνση σύνδεσης ως προσαρμοσμένο σύνδεσμο στο Claude ή ως προσαρμοσμένο διακομιστή MCP στο ChatGPT. Ανοίγουν αυτόν τον ιστότοπο, ώστε να μπορείτε να τα εγκρίνετε· δεν υπάρχει κωδικός πρόσβασης για αντιγραφή."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Εφαρμογές AI συνδεδεμένες με τον λογαριασμό σας:"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Αποσύνδεση"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Άλλες εφαρμογές AI: ένας κωδικός πρόσβασης εφαρμογής"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Λείπει μια απαιτούμενη τιμή ή έχει λανθασμένη μορφή. Ελέγξτε το σχήμα εισόδου της δυνατότητας."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Ο ιστότοπος απέρριψε το αίτημα."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Άγνωστο εργαλείο."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "Πράκτορες τεχνητής νοημοσύνης (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Επιτρέψτε σε βοηθούς τεχνητής νοημοσύνης όπως οι Claude, Cursor ή VS Code να εργαστούν σε αυτόν τον ιστότοπο για εσάς μέσω του MCP (Model Context Protocol). Συνδέονται ως χρήστης WordPress (το Claude και το ChatGPT με έγκρισή τους εδώ, άλλοι με έναν κωδικό πρόσβασης εφαρμογής) και μπορούν να κάνουν μόνο ό,τι επιτρέπεται σε αυτόν τον χρήστη."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Οι πράκτορες τεχνητής νοημοσύνης απαιτούν το WordPress 6.9 ή νεότερη έκδοση. Ενημερώστε το WordPress για να τους χρησιμοποιήσετε."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Να επιτρέπονται οι πράκτορες τεχνητής νοημοσύνης (MCP)"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Ανενεργό: τα παρακάτω εργαλεία και οι διαδρομές REST τους δεν έχουν καταχωρηθεί καθόλου."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Διεύθυνση σύνδεσης (τελικό σημείο MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Δημιουργήστε έναν κωδικό πρόσβασης εφαρμογής για τον χρήστη σας"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Προσθέστε αυτό στις ρυθμίσεις MCP της AI εφαρμογής σας, με το όνομα χρήστη σας και αυτόν τον κωδικό πρόσβασης:"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: τοποθετήστε την ίδια καταχώριση κάτω από το «servers» στο .vscode/mcp.json, όχι κάτω από το «mcpServers»."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Εργαλεία που μπορεί να χρησιμοποιήσει ένας πράκτορας AI εδώ (%d):"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Οδηγός χρήστη: Πράκτορες τεχνητής νοημοσύνης και MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Έγγραφα για προγραμματιστές: δυνατότητες, REST και MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Διαβάστε τα αντίγραφα ασφαλείας αυτού του ιστότοπου, το αντίγραφο ασφαλείας σε εξέλιξη και το πού αποθηκεύονται τα αντίγραφα ασφαλείας."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Αντίγραφα ασφαλείας αυτού του ιστοτόπου, μόνο για ανάγνωση: τίποτα εδώ δεν ξεκινά, δεν επαναφέρει και δεν διαγράφει ένα αντίγραφο ασφαλείας."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Προβολή λίστας αντιγράφων ασφαλείας"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Παραθέτει κάθε πλήρες αντίγραφο ασφαλείας στον αποθηκευτικό χώρο που χρησιμοποιεί αυτός ο ιστότοπος, με το νεότερο πρώτο: πότε δημιουργήθηκε, τι περιέχει, το μέγεθός του και αν είναι κρυπτογραφημένο (το fresh: true διαβάζει ξανά τον αποθηκευτικό χώρο αντί για τη λίστα δέκα λεπτών)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Διαβάστε την κατάσταση του αντιγράφου ασφαλείας"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "Επιστρέφει το αντίγραφο ασφαλείας, την επαναφορά ή την εισαγωγή που εκτελείται τώρα (στάδιο και πρόοδος), καθώς και τις τελευταίες ολοκληρωμένες εργασίες μαζί με τον τρόπο που έληξε η καθεμία."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Εμφάνιση της τοποθεσίας αποθήκευσης των αντιγράφων ασφαλείας"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Εμφανίζει τον αποθηκευτικό χώρο στον οποίο αυτός ο ιστότοπος δημιουργεί αντίγραφα ασφαλείας: το όνομά του, το είδος του (Dropbox, Google Drive, συμβατό με S3), εάν είναι ενεργοποιημένος και εάν είναι συνδεδεμένος. Οι ρυθμίσεις και τα κλειδιά του δεν επιστρέφονται ποτέ."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Δεν ήταν δυνατή η ανάγνωση του αποθηκευτικού χώρου αντιγράφων ασφαλείας: %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

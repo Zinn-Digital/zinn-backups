@@ -542,6 +542,10 @@ final class Admin {
 		 * Prints extra settings fields (Zinn® Backups Pro adds schedules, retention and encryption).
 		 */
 		do_action( 'zinn_backups_settings_fields' );
+		// AI agents (MCP): the switch (posted with this form as `mcp`), the address and the read-only tools.
+		if ( ! Mu_Loader::loaded_by_mu() ) {
+			Mcp\Abilities::render_panel();
+		}
 		echo '<p class="zb-actions"><button type="submit" class="button button-primary">' . esc_html__( 'Save settings', 'zinn-backups' ) . '</button> <span class="zb-form-result" role="status"></span></p>';
 		echo '</form></section>';
 	}

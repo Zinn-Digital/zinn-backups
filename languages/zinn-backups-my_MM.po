@@ -36,158 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "%s တွင် manifest.json မရှိပါ။ သင်၏ သိုလှောင်ခန်း မှ အရန်သိမ်းဆည်းမှု ဖိုင်တွဲတစ်ခုလုံးကို ဒေါင်းလုဒ်လုပ်ပါ၊ manifest မပါသော ဖိုင်တွဲတစ်ခုသည် မပြီးပြတ်သေးသော အရန်သိမ်းဆည်းမှု ဖြစ်ပါသည်။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s သည် Zinn® Backups မန်နီဖက်စ် မဟုတ်ပါ။"
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "ဤအရန်သိမ်းဆည်းမှုသည် ကုဒ်ဝှက်ထားသည်။ စကားဝှက်စာကြောင်းကို ရိုက်ထည့်ရန် ZINN_BACKUPS_PASSPHRASE ပတ်ဝန်းကျင်ပြောင်းလဲနိုင်သောတန်ဖိုးကို သတ်မှတ်ပါ သို့မဟုတ် terminal တွင် ထုတ်ယူသည့်ကိရိယာကို ဖွင့်ပါ။"
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "စာဝှက်စနစ် စကားဝှက်:"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "ဤအရန်သိမ်းဆည်းမှုကို ကုဒ်ဝှက်ထားပြီး ဤ PHP တွင် sodium တိုးချဲ့မှု မရှိပါ။ sodium ပါဝင်သော PHP ဖြင့် ထုတ်ယူကိရိယာကို လုပ်ဆောင်ပါ (၎င်းကို PHP 7.2 ကတည်းက ထည့်သွင်းထားသည်)။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s သည် ကုဒ်ဝှက်ထားသော Zinn® Backups ဖိုင် မဟုတ်ပါ။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%s ကို စကားဝှက် မဖော်နိုင်ပါ- စကားဝှက် မှားယွင်းနေသည် သို့မဟုတ် ဖိုင် ပျက်စီးနေပါသည်။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s မပြည့်စုံပါ- ၎င်းကို နောက်တစ်ကြိမ် ပြန်ဒေါင်းလုဒ်လုပ်ပါ။"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%2$s မှ %1$s ပျောက်ဆုံးနေပါသည်။ ၎င်းကို သင်၏ သိုလှောင်ခန်း မှ ထိုဖိုင်တွဲထဲသို့ ဒေါင်းလုဒ်လုပ်ပြီး ထုတ်ယူစနစ်ကို နောက်တစ်ကြိမ် ပြန်လည် run ပါ။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s သည် manifest ထဲရှိ ချက်ဆမ်း (checksum) နှင့် မကိုက်ညီပါ- ၎င်းကို နောက်တစ်ကြိမ် ပြန်လည်ဒေါင်းလုဒ်လုပ်ပါ။"
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "ဤ PHP သည် ဖိသိပ်ထားသော ဖိုင်များကို မဖတ်နိုင်ပါ (zlib ပျောက်ဆုံးနေပါသည်)၊ ထို့ကြောင့် အရန်သိမ်းဆည်းမှု အညွှန်းကို ဖတ်၍မရပါ။"
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "ဤ PHP တွင် zip တိုးချဲ့မှု မရှိပါ။ php-zip ကို ထည့်သွင်းပါ (သို့မဟုတ် ၎င်းရှိသော PHP ကို အသုံးပြုပါ) ပြီးနောက် ထုတ်ယူကိရိယာကို ထပ်မံဖွင့်ပါ။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s သည် ဖတ်ရှုနိုင်သော zip ဖိုင် မဟုတ်ပါ- ၎င်းကို ထပ်မံ ဒေါင်းလုဒ်လုပ်ပါ။"
 
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr "အသုံးပြုမှု- php zinn-backups-extract.php info|list <backup folder>"
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "အရန်သိမ်းဆည်းမှု ဖိုင်တွဲ"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for my: ['backup', 'destination', 'path'] -> []
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "သွားမည့်နေရာ"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "လမ်းကြောင်း ရှေ့ဆက်"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "အသုံးပြုမှု: %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "အရန်သိမ်းဆည်းမှု %1$s (%2$s)၊ ပြုလုပ်ခဲ့သည့်အချိန် %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "ဆိုက် - %1$s (WordPress %2$s၊ ဇယားရှေ့ဆက် %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "ဖိုင်များ: အပိုင်း %2$d ပိုင်းတွင် %1$d ဖိုင်၊ ကုဒ်ဝှက်ထားသည်: %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "မဟုတ်ပါ"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "ဟုတ်ကဲ့"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "ဤဖိုဒါဘေးတွင် ယခင်အရန်သိမ်းဆည်းမှု ဖိုဒါ %s လည်း လိုအပ်ပါသည်။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d ဖိုင်များနှင့် ဒေတာဘေ့စ်။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "သွားလိုရာခရီး %s ကို ဖန်တီး၍မရပါ။"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%2$s မှ %1$s ပျောက်ဆုံးနေပါသည်။"
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "ဤ PHP သည် ချုံ့ထားသော ဖိုင်များကို မဖတ်နိုင်ပါ (zlib ပျောက်ဆုံးနေပါသည်)၊ ထို့ကြောင့် ဒေတာဘေ့စ်ကို ထုတ်ယူ၍မရပါ။"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "ဒေတာဘေ့စ်ကို %s သို့ ရေးသားပြီးပါပြီ"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "လုံခြုံမှုမရှိသော လမ်းကြောင်းပါသည့် %d ဖိုင်များ ကို ရေးသားခြင်း မပြုခဲ့ပါ။"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d ဖိုင်များကို %2$s သို့ ရေးပြီးပါပြီ"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "အရန်သိမ်းဆည်းမှုများ"
 
@@ -630,7 +640,7 @@ msgid "Size of each part (MB)"
 msgstr "အပိုင်းတစ်ခုစီ၏ အရွယ်အစား (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ပလပ်အင်ကို ပိတ်ထားချိန်တွင်လည်း အရန်သိမ်းဆည်းမှုများကို ဆက်လက်လုပ်ဆောင်ပါ"
 
@@ -642,7 +652,7 @@ msgstr "သင်ဖွင့်မထားပါက ပိတ်ထားမ�
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "လုဒ်ဒါသည် နေရာတကျ မရှိသေးပါ။ Zinn® Backups သည် မဖြစ်မနေသုံးရမည့် ပလပ်အင်များ ဖိုင်တွဲထဲသို့ သူ့ဘာသာသူ ရေးသားခြင်း မပြုပါ- အောက်ပါကုဒ်ကို ဤလမ်းကြောင်းရှိ ဖိုင်အသစ်တစ်ခုထဲသို့ ကူးယူပါ (WP-CLI က ၎င်းကို ဤသို့ ရိုက်နှိပ်ဖော်ပြသည်- wp zinn-backups loader install)။"
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "ဆက်တင်များကို သိမ်းဆည်းရန်"
 
@@ -766,11 +776,11 @@ msgstr "ထိုသိုလှောင်ရာနေရာကို ဤဆ�
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "နောက်ပိုင်းအဆင့်တိုးအရန်ကူးယူမှုများသည် ဤအရာပေါ်တွင် အခြေခံထားပါသည်။ ၎င်းတို့ကို ဦးစွာပယ်ဖျက်ပါ။"
+msgstr "Later တိုးမြှင့်အရန်သိမ်းဆည်းမှုများကို ဤအရာပေါ်တွင် တည်ဆောက်ထားသည်။ ၎င်းတို့ကို အရင်ပယ်ဖျက်ပါ။"
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "ထို ID ဖြင့် ဦးတည်ရာ မရှိပါ။ ကြည့်ရှုရန်: wp zinn-backups destination list"
 
@@ -942,86 +952,86 @@ msgstr "လုဒ်ဒါကုဒ်ကို %s ရှိ ဖိုင်အ�
 msgid "The loader could not be removed."
 msgstr "လုဒ်ဒါကို ဖယ်ရှား၍ မရပါ။"
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "ပလပ်အင်ကို ပိတ်ထားလျှင်ပင် Zinn® Backups သည် လုပ်ဆောင်နေဆဲဖြစ်သော အရန်သိမ်းဆည်းမှု သို့မဟုတ် ပြန်လည်ရယူမှုနှင့် ၎င်း၏ WP-CLI ညွှန်ကြားချက်များကို ဆက်လက်အလုပ်လုပ်စေနိုင်ပါသည်။ ၎င်းကို သင်သည် must-use ပလပ်အင်များဖိုဒါထဲသို့ ကူးယူထည့်သွင်းရသည့် လိုဒါအသေးစားလေးဖြင့် ပြုလုပ်ပေးထားပြီး ဆက်တင်များစာမျက်နှာတွင် ကုဒ်ကို ပြသထားပါသည်။"
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "မလုပ်ပါ၊ ကျေးဇူးတင်ပါသည်"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "သင့်တွင် အရန်သိမ်းဆည်းမှုများကို စီမံခန့်ခွဲရန် ခွင့်ပြုချက်မရှိပါ။"
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups ကို ပိတ်ထားသော်လည်း must-use ပလဂ်အင်များ ဖိုဒါထဲရှိ ၎င်း၏ လုဒ်ဒါက လုပ်ဆောင်ဆဲဖြစ်သော မည်သည့် အရန်သိမ်းဆည်းမှု သို့မဟုတ် ပြန်လည်ရယူမှုကိုမဆို ဆက်လက်အလုပ်လုပ်စေပြီး ၎င်း၏ WP-CLI ညွှန်ကြားချက်များကိုလည်း ဆက်လက်အလုပ်လုပ်စေပါသည်။"
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "နောက်ခံတွင် အလုပ်လုပ်နေခြင်းကို ရပ်တန့်ပါ"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "ပြန်လည်ရယူခြင်းသည် ဤဝဘ်ဆိုက်၏ ဖိုင်များနှင့် ဒေတာဘေ့စ်ကို အစားထိုးမည်ဖြစ်ကြောင်း အတည်ပြုရန် အကွက်ကို အမှန်ခြစ်ပါ။"
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "ဦးစွာ ဦးတည်ရာကို သိမ်းဆည်းပါ။"
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "ချိတ်ဆက်ပြီးပါပြီ- စမ်းသပ်ဖိုင်တစ်ခုကို ရေးသားပြီး ဖယ်ရှားခဲ့သည်။"
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ပထမဦးစွာ သင်၏ Dropbox အက်ပ်၏ အက်ပ်ကီးကို ထည့်ပါ (ဖောင်ဘေးရှိ အဆင့်များကို ကြည့်ပါ)။"
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "ဤကဲ့သို့သော သိုလှောင်မှုသည် အကောင့်သို့ မဝင်ရောက်ပါ။"
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "အကောင့်ဝင်ရောက်မှု သက်တမ်းကုန်ဆုံးသွားပါပြီ။ ချိတ်ဆက်ရန် ကို ထပ်မံနှိပ်ပါ။"
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox ကို ချိတ်ဆက်ထားသည်။"
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "ဆက်တင်များကို သိမ်းဆည်းပြီးပါပြီ။ နောက်ခံဖွင့်စနစ်- %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "ဆက်တင်များကို သိမ်းဆည်းပြီးပါပြီ။"
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "အခြား အရန်သိမ်းဆည်းမှု၊ ပြန်လည်ရယူမှု သို့မဟုတ် ထည့်သွင်းမှု လုပ်ဆောင်နေပါသည်။ ၎င်းပြီးဆုံးသည်အထိ စောင့်ပါ သို့မဟုတ် ၎င်းကို ပယ်ဖျက်ပါ။"
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "အပ်လုဒ်တင်ခြင်း ကောင်းမွန်စွာ မစတင်ခဲ့ပါ။ ထပ်မံစတင်ပါ။"
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "အပိုင်းအစ မရောက်ရှိပါ။ သင့်ဆာဗာသည် အပ်လုဒ်အရွယ်အစားများကို ကန့်သတ်ထားနိုင်သည်၊ ထပ်မံကြိုးစားပါ။"
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "တင်သွင်းမှုသည် ဤဆိုဒ်၏ အကြောင်းအရာနှင့် ဒေတာဘေ့စ်ကို အစားထိုးမည်ဖြစ်ကြောင်း အတည်ပြုရန် အကွက်ကို အမှန်ခြစ်ပါ။"
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "တင်သွင်းရန် မော်ကွန်းတိုက်တစ်ခုကို ရွေးချယ်ပါ- ၎င်းကို တင်ပါ၊ လင့်ခ်တစ်ခုကို ကူးထည့်ပါ၊ သို့မဟုတ် တင်သွင်းမှုဖိုင်တွဲမှ တစ်ခုကို ရွေးပါ။"
 
@@ -1215,7 +1225,7 @@ msgstr "%1$s — %2$d စက္ကန့်အတွင်း ထပ်မံက
 msgid "Cancelled."
 msgstr "ပယ်ဖျက်ပြီးပါပြီ။"
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "အရန်သိမ်းဆည်းမှုများသည် သိုလှောင်ရာနေရာတစ်ခုတည်းသို့ ရောက်ရှိပါသည်။ အခြားတစ်ခုကို အသုံးပြုရန် သင့်တွင်ရှိသောအရာကို တည်းဖြတ်ပါ သို့မဟုတ် ဖယ်ရှားပါ။"
 
@@ -1359,6 +1369,179 @@ msgstr "%s တွင် မည်သည့် WordPress အကြောင်း
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "ဤ .wpress ဖိုင်ကို All-in-One WP Migration မှ ကုဒ်ဝှက်ထားခြင်း သို့မဟုတ် ချုံ့ထားခြင်း ဖြစ်သည်။ ကုဒ်ဝှက်ခြင်းနှင့် ချုံ့ခြင်းတို့ကို ပိတ်ပြီး ၎င်းကို ထပ်မံထုတ်ယူပါ၊ ထို့နောက် ၎င်းကို ထည့်သွင်းပါ။"
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "လုပ်ဆောင်ချက် မပြီးမြောက်နိုင်ပါ။ နောက်တစ်ကြိမ် ထပ်ကြိုးစားပါ၊ ဆက်လက် မအောင်မြင်ပါက ဆိုက် အက်ဒမင်ထံ ဆက်သွယ်ပါ။"
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "AI အက်ပ်တစ်ခု ချိတ်ဆက်ပါ"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "ဤချိတ်ဆက်မှုတောင်းဆိုချက် သက်တမ်းကုန်သွားပါပြီ။ အက်ပ်သို့ ပြန်သွားပြီး ချိတ်ဆက်မှုကို နောက်တစ်ကြိမ် ပြန်စတင်ပါ။"
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s သည် ဤဆိုက်တွင် %3$s အဖြစ် %2$s ကို အသုံးပြုရန် တောင်းဆိုနေပါသည်။ ၎င်းသည် သင်၏ WordPress အကောင့်ကို ခွင့်ပြုထားသည့် အရာများကိုသာ လုပ်ဆောင်နိုင်ပြီး AI agents (MCP) ဆက်တင်များမှ ၎င်းကို အချိန်မရွေး ချိတ်ဆက်မှု ဖြတ်တောက်နိုင်ပါသည်။"
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s သည် %2$s မှ မိမိကိုယ်ကို သတ်မှတ်ဖော်ပြခဲ့သည်။"
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s သည် အလိုအလျောက် မှတ်ပုံတင်ပြီးပါပြီ။ ၎င်းကို %2$s မှ သင်စတင်ခဲ့ပါကသာ ဆက်လုပ်ပါ။"
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "သင့်အကောင့်သည် ဤဆိုက်တွင် ဤကိရိယာများကို အသုံးမပြုနိုင်ပါ။ အက်ဒမင်ကို မေးမြန်းပါ။"
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "သင်ဖြေကြားပြီးနောက် %s သို့ ပြန်သွားပါမည်။"
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "%s ကို ခွင့်ပြုပါ"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "ခွင့်မပြုပါနှင့်"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude နှင့် ChatGPT- အစားထိုး အကောင့်ဝင်ပါ"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "ချိတ်ဆက်မှု လိပ်စာကို Claude တွင် စိတ်ကြိုက်ချိတ်ဆက်ကိရိယာအဖြစ် သို့မဟုတ် ChatGPT တွင် စိတ်ကြိုက် MCP ဆာဗာအဖြစ် ထည့်သွင်းပါ။ ၎င်းတို့ကို သင် အတည်ပြုနိုင်စေရန် ဤဆိုက်ကို ၎င်းတို့က ဖွင့်ပေးပါသည်၊ ကူးယူရန် စကားဝှက် မရှိပါ။"
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "သင့်အကောင့်နှင့် ချိတ်ဆက်ထားသော AI အက်ပ်များ-"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "ချိတ်ဆက်မှု ဖြတ်ရန်"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "အခြား AI အက်ပ်များ- အက်ပ်စကားဝှက်တစ်ခု"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "လိုအပ်သော တန်ဖိုးတစ်ခု ပျောက်ဆုံးနေပါသည် သို့မဟုတ် ပုံစံ မှားယွင်းနေပါသည်။ စွမ်းဆောင်ရည်၏ ထည့်သွင်းမှု စကီးမားကို စစ်ဆေးပါ။"
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "ဆိုက်က တောင်းဆိုချက်ကို ငြင်းပယ်ခဲ့သည်။"
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "အမည်မသိ ကိရိယာ။"
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "AI အေဂျင့်များ (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Claude၊ Cursor သို့မဟုတ် VS Code ကဲ့သို့သော AI အကူအညီပေးသူများကို MCP (Model Context Protocol) မှတစ်ဆင့် သင့်အတွက် ဤဆိုက်တွင် အလုပ်လုပ်ခွင့်ပြုပါ။ ၎င်းတို့သည် WordPress အသုံးပြုသူအဖြစ် လက်မှတ်ထိုးဝင်ရောက်ကြပြီး (Claude နှင့် ChatGPT ကို ဤနေရာတွင် အတည်ပြုပေးခြင်းဖြင့်လည်းကောင်း၊ အခြားအရာများကို အက်ပ်စကားဝှက်ဖြင့်လည်းကောင်း)၊ ထိုအသုံးပြုသူ လုပ်ဆောင်ခွင့်ရှိသည့်အရာများကိုသာ လုပ်ဆောင်နိုင်ပါသည်။"
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "AI အေးဂျင့်များသည် WordPress 6.9 သို့မဟုတ် နောက်ပိုင်းဗားရှင်း လိုအပ်ပါသည်။ ၎င်းတို့ကို အသုံးပြုရန် WordPress ကို အပ်ဒိတ်လုပ်ပါ။"
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "AI အေးဂျင့်များ (MCP) ကို ခွင့်ပြုရန်"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "ပိတ်ထားသည်- အောက်ဖော်ပြပါ ကိရိယာများနှင့် ၎င်းတို့၏ REST လမ်းကြောင်းများကို လုံးဝမှတ်ပုံတင်မထားပါ။"
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "ချိတ်ဆက်မှု လိပ်စာ (MCP အဆုံးမှတ်)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "သင့်အသုံးပြုသူအတွက် အက်ပ်စကားဝှက်တစ်ခု ဖန်တီးပါ"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "သင့်အသုံးပြုသူအမည်နှင့် ထိုစကားဝှက်ဖြင့် ၎င်းကို သင့် AI အက်ပ်၏ MCP ဆက်တင်များသို့ ထည့်ပါ-"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code: တူညီသောထည့်သွင်းမှုကို .vscode/mcp.json ရှိ \"mcpServers\" အောက်တွင် မဟုတ်ဘဲ \"servers\" အောက်တွင် ထည့်ပါ။"
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "AI အေးဂျင့် ဤနေရာတွင် သုံးနိုင်သော ကိရိယာများ (%d) -"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "အသုံးပြုသူလမ်းညွှန်- AI အေးဂျင့်များနှင့် MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "ဆော့ဖ်ဝဲရေးသားသူ စာရွက်စာတမ်းများ- စွမ်းဆောင်ရည်များ၊ REST နှင့် MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "ဤဆိုက်၏ အရန်သိမ်းဆည်းမှုများ၊ လုပ်ဆောင်ဆဲ အရန်သိမ်းဆည်းမှုနှင့် အရန်သိမ်းဆည်းမှုများကို မည်သည့်နေရာတွင် သိမ်းဆည်းထားသည်ကို ဖတ်ရှုပါ။"
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "ဤဆိုက်၏ အရန်သိမ်းဆည်းမှုများ၊ ဖတ်ရှုရန်သာ- ဤနေရာရှိ မည်သည့်အရာကမျှ အရန်သိမ်းဆည်းမှုကို စတင်ခြင်း၊ ပြန်လည်ရယူခြင်း သို့မဟုတ် ဖျက်ပစ်ခြင်း မပြုလုပ်ပါ။"
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "အရန်သိမ်းဆည်းမှုများကို စာရင်းပြုစုပါ"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "ဤဆိုက် အသုံးပြုသည့် သိုလှောင်ခန်းထဲရှိ ပြီးပြည့်စုံသော အရန်သိမ်းဆည်းမှုတိုင်းကို အသစ်ဆုံးမှစ၍ စာရင်းပြုစုသည်- ၎င်းကို မည်သည့်အချိန်တွင် ပြုလုပ်ခဲ့သည်၊ ၎င်းတွင် အဘယ်အရာပါဝင်သည်၊ ၎င်း၏အရွယ်အစားနှင့် ၎င်းကို ကုဒ်ဝှက်ထားခြင်း ရှိမရှိ (fresh: true သည် ဆယ်မိနစ်စာရင်းအစား သိုလှောင်ခန်းကို ထပ်မံဖတ်ရှုသည်)။"
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "အရန်သိမ်းဆည်းမှု အခြေအနေကို ဖတ်ရှုပါ"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "လတ်တလော လုပ်ဆောင်နေသော အရန်သိမ်းဆည်းမှု၊ ပြန်လည်ရယူမှု သို့မဟုတ် ထည့်သွင်းမှု (အဆင့်နှင့် တိုးတက်မှု) နှင့် တစ်ခုစီ မည်သို့ပြီးဆုံးခဲ့သည်နှင့်အတူ နောက်ဆုံးပြီးစီးခဲ့သော လုပ်ငန်းများကို ပြန်ပေးသည်။"
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "အရန်သိမ်းဆည်းမှုများ သိမ်းဆည်းထားသည့်နေရာကို စာရင်းပြုစုပါ"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "ဤဆိုက်မှ အရန်သိမ်းဆည်းမည့် သိုလှောင်ခန်းကို စာရင်းပြုစုသည်- ၎င်း၏ အမည်၊ ၎င်း၏ အမျိုးအစား (Dropbox၊ Google Drive၊ S3-တွဲဖက်သုံးနိုင်သော)၊ ၎င်းကို ဖွင့်ထားခြင်း ရှိမရှိ နှင့် ၎င်းသို့ အကောင့်ဝင်ထားခြင်း ရှိမရှိ။ ၎င်း၏ ဆက်တင်များနှင့် သော့များကို မည်သည့်အခါမျှ ပြန်လည်မပေးပို့ပါ။"
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "အရန်သိမ်းဆည်းမှု သိုလှောင်ခန်းကို ဖတ်၍မရပါ- %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

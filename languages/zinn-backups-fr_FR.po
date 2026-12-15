@@ -36,159 +36,168 @@ msgid "https://zinndigital.com"
 msgstr "https://zinndigital.com"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:118
+#: bin/zinn-backups-extract.php:138
 #, php-format
 msgid "No manifest.json in %s. Download the whole backup folder from your storage; a folder without a manifest is an unfinished backup."
 msgstr "Aucun fichier manifest.json dans %s. Téléchargez l’intégralité du dossier de sauvegarde depuis votre stockage ; un dossier sans manifeste est une sauvegarde inachevée."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:123
+#: bin/zinn-backups-extract.php:143
 #, php-format
 msgid "%s is not a Zinn® Backups manifest."
 msgstr "%s n’est pas un manifeste Zinn® Backups."
 
-#: bin/zinn-backups-extract.php:144
+#: bin/zinn-backups-extract.php:164
 msgid "This backup is encrypted. Set the ZINN_BACKUPS_PASSPHRASE environment variable, or run the extractor in a terminal to type the passphrase."
 msgstr "Cette sauvegarde est chiffrée. Définissez la variable d’environnement ZINN_BACKUPS_PASSPHRASE ou exécutez l’extracteur dans un terminal pour saisir la phrase de passe."
 
-#: bin/zinn-backups-extract.php:146
+#: bin/zinn-backups-extract.php:166
 msgid "Encryption passphrase:"
 msgstr "Phrase secrète de chiffrement :"
 
-#: bin/zinn-backups-extract.php:168
+#: bin/zinn-backups-extract.php:188
 msgid "This backup is encrypted and this PHP has no sodium extension. Run the extractor with a PHP that has sodium (it is built in since PHP 7.2)."
 msgstr "Cette sauvegarde est chiffrée et ce PHP n’a pas d’extension sodium. Exécutez l’extracteur avec un PHP disposant de sodium (intégré depuis PHP 7.2)."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:174
+#: bin/zinn-backups-extract.php:194
 #, php-format
 msgid "%s is not an encrypted Zinn® Backups file."
 msgstr "%s n’est pas un fichier Zinn® Backups chiffré."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:191
+#: bin/zinn-backups-extract.php:211
 #, php-format
 msgid "%s could not be decrypted: the passphrase is wrong or the file is damaged."
 msgstr "%s n’a pas pu être déchiffré : la phrase secrète est incorrecte ou le fichier est endommagé."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:201
+#: bin/zinn-backups-extract.php:221
 #, php-format
 msgid "%s is incomplete: download it again."
 msgstr "%s est incomplet : téléchargez-le à nouveau."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:222
+#: bin/zinn-backups-extract.php:242
 #, php-format
 msgid "%1$s is missing from %2$s. Download it from your storage into that folder and run the extractor again."
 msgstr "%1$s est manquant dans %2$s. Téléchargez-le depuis votre stockage dans ce dossier et réexécutez l’extracteur."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:226
+#: bin/zinn-backups-extract.php:246
 #, php-format
 msgid "%s does not match the checksum in the manifest: download it again."
 msgstr "%s ne correspond pas à la somme de contrôle dans le manifeste : veuillez le télécharger à nouveau."
 
-#: bin/zinn-backups-extract.php:252
+#: bin/zinn-backups-extract.php:272
 msgid "This PHP cannot read compressed files (zlib is missing), so the backup index could not be read."
 msgstr "Ce PHP ne peut pas lire les fichiers compressés (zlib est manquant), l’index de la sauvegarde n’a donc pas pu être lu."
 
-#: bin/zinn-backups-extract.php:282
+#: bin/zinn-backups-extract.php:302
 msgid "This PHP has no zip extension. Install php-zip (or use a PHP that has it) and run the extractor again."
 msgstr "Cette version de PHP ne dispose pas de l’extension zip. Installez php-zip (ou utilisez une version de PHP qui la contient) et réexécutez l’extracteur."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:287
+#: bin/zinn-backups-extract.php:307
 #, php-format
 msgid "%s is not a readable zip file: download it again."
 msgstr "%s n’est pas un fichier zip lisible : veuillez le télécharger à nouveau."
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for fr: ['backup'] -> ['dossier']
-#: bin/zinn-backups-extract.php:313
-msgid "Usage: php zinn-backups-extract.php info|list <backup folder>"
-msgstr ""
+#: bin/zinn-backups-extract.php:335
+msgid "backup folder"
+msgstr "Dossier de sauvegarde"
 
-#. zinn-i18n: not translated — TranslationRejectedError: tag structure changed for fr: ['backup', 'destination', 'path'] -> ['dossier', 'destination']
-#: bin/zinn-backups-extract.php:314
-msgid "       php zinn-backups-extract.php extract <backup folder> <destination> [--only=<path prefix>]"
-msgstr ""
+#: bin/zinn-backups-extract.php:336
+msgid "destination"
+msgstr "Destination"
+
+#: bin/zinn-backups-extract.php:337
+msgid "path prefix"
+msgstr "Préfixe du chemin"
+
+#. translators: %s: the command line, e.g. "php zinn-backups-extract.php info|list <backup folder>".
+#: bin/zinn-backups-extract.php:339
+#, php-format
+msgid "Usage: %s"
+msgstr "Utilisation : %s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:326
+#: bin/zinn-backups-extract.php:352
 #, php-format
 msgid "Backup %1$s (%2$s), made %3$s"
 msgstr "Sauvegarde %1$s (%2$s), créée le %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:328
+#: bin/zinn-backups-extract.php:354
 #, php-format
 msgid "Site: %1$s (WordPress %2$s, table prefix %3$s)"
 msgstr "Site : %1$s (WordPress %2$s, préfixe des tables %3$s)"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 #, php-format
 msgid "Files: %1$d in %2$d parts; encrypted: %3$s"
 msgstr "Fichiers : %1$d en %2$d parties ; chiffré : %3$s"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "no"
 msgstr "Non"
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:330
+#: bin/zinn-backups-extract.php:356
 msgid "yes"
 msgstr "oui"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:334
+#: bin/zinn-backups-extract.php:360
 #, php-format
 msgid "Also needs the earlier backup folder %s beside this one."
 msgstr "Nécessite également le dossier de sauvegarde précédent %s à côté de celui-ci."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:345
+#: bin/zinn-backups-extract.php:371
 #, php-format
 msgid "%d files, plus the database."
 msgstr "%d fichiers, ainsi que la base de données."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:371
+#: bin/zinn-backups-extract.php:397
 #, php-format
 msgid "The destination %s could not be created."
 msgstr "La destination %s n’a pas pu être créée."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:404
+#: bin/zinn-backups-extract.php:430
 #, php-format
 msgid "%1$s is missing from %2$s."
 msgstr "%1$s est manquant dans %2$s."
 
-#: bin/zinn-backups-extract.php:422
+#: bin/zinn-backups-extract.php:448
 msgid "This PHP cannot read compressed files (zlib is missing), so the database could not be extracted."
 msgstr "Cette version de PHP ne peut pas lire les fichiers compressés (zlib est manquant), la base de données n’a donc pas pu être extraite."
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:431
+#: bin/zinn-backups-extract.php:457
 #, php-format
 msgid "Database written to %s"
 msgstr "Base de données écrite dans %s"
 
 #. translators: %s is a file name, folder, backup id or count.
-#: bin/zinn-backups-extract.php:435
+#: bin/zinn-backups-extract.php:461
 #, php-format
 msgid "%d files with an unsafe path were not written."
 msgstr "%d fichiers avec un chemin non sécurisé n’ont pas été écrits."
 
 #. translators: the placeholders are file names, folders, backup ids, dates or counts, in order.
-#: bin/zinn-backups-extract.php:438
+#: bin/zinn-backups-extract.php:464
 #, php-format
 msgid "%1$d files written to %2$s"
 msgstr "%1$d fichiers écrits dans %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
+#: includes/mcp/class-abilities.php:57
 msgid "Backups"
 msgstr "Sauvegardes"
 
@@ -637,7 +646,7 @@ msgid "Size of each part (MB)"
 msgstr "Taille de chaque partie (Mo)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Continuer à exécuter les sauvegardes lorsque l’extension est désactivée"
 
@@ -649,7 +658,7 @@ msgstr "Désactivé à moins que vous ne l’activiez. Maintient l’exécution 
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Le chargeur n’est pas encore en place. Zinn® Backups n’écrit pas lui-même dans le dossier des extensions indispensables : copiez le code ci-dessous dans un nouveau fichier à cet emplacement (WP-CLI l’affiche avec : wp zinn-backups loader install)."
 
-#: includes/class-admin.php:545
+#: includes/class-admin.php:549
 msgid "Save settings"
 msgstr "Enregistrer les réglages"
 
@@ -781,11 +790,11 @@ msgstr "Cette destination de stockage n’est plus enregistrée sur ce site."
 
 #: includes/class-catalog.php:141
 msgid "Later incremental backups are built on this one. Delete those first."
-msgstr "Les sauvegardes incrémentielles ultérieures reposent sur celle-ci. Supprimez-les d’abord."
+msgstr "Les sauvegardes incrémentielles de Later reposent sur celle-ci. Supprimez-les d’abord."
 
 #: includes/class-cli.php:313
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:241
+#: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Aucune destination avec cet identifiant. Consultez : wp zinn-backups destination list"
 
@@ -957,86 +966,86 @@ msgstr "Copiez le code du chargeur dans un nouveau fichier sous %s (la page des 
 msgid "The loader could not be removed."
 msgstr "Le chargeur n’a pas pu être supprimé."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups peut maintenir une sauvegarde ou une restauration en cours, ainsi que ses commandes WP-CLI, en état de fonctionnement même si l’extension est désactivée. Il le fait grâce à un petit chargeur que vous copiez dans le dossier des extensions indispensables (must-use) ; la page des réglages affiche le code."
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:149
 msgid "No thanks"
 msgstr "Non, merci"
 
-#: includes/class-plugin.php:127
-#: includes/class-plugin.php:144
-#: includes/class-plugin.php:173
-#: includes/class-plugin.php:211
+#: includes/class-plugin.php:160
+#: includes/class-plugin.php:177
+#: includes/class-plugin.php:206
+#: includes/class-plugin.php:244
 msgid "You are not allowed to manage backups."
 msgstr "Vous n’êtes pas autorisé à gérer les sauvegardes."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups est désactivé, mais son chargeur dans le dossier des extensions indispensables (must-use plugins) maintient en fonctionnement toute sauvegarde ou restauration en cours, ainsi que ses commandes WP-CLI."
 
-#: includes/class-plugin.php:163
+#: includes/class-plugin.php:196
 msgid "Stop it running in the background"
 msgstr "Arrêter l’exécution en arrière-plan"
 
-#: includes/class-plugin.php:311
+#: includes/class-plugin.php:344
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Cochez la case pour confirmer que la restauration remplace les fichiers et la base de données de ce site."
 
-#: includes/class-plugin.php:386
-#: includes/class-plugin.php:405
+#: includes/class-plugin.php:419
+#: includes/class-plugin.php:438
 msgid "Save the destination first."
 msgstr "Enregistrez d’abord la destination."
 
-#: includes/class-plugin.php:389
+#: includes/class-plugin.php:422
 msgid "Connected: a test file was written and removed."
 msgstr "Connecté : un fichier de test a été écrit et supprimé."
 
-#: includes/class-plugin.php:421
+#: includes/class-plugin.php:454
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Saisissez d’abord la clé d’application de votre application Dropbox (voir les étapes à côté du formulaire)."
 
-#: includes/class-plugin.php:434
+#: includes/class-plugin.php:467
 msgid "This kind of storage does not sign in."
 msgstr "Ce type de stockage ne se connecte pas."
 
-#: includes/class-plugin.php:451
+#: includes/class-plugin.php:484
 msgid "The sign-in expired. Press Connect again."
 msgstr "La connexion a expiré. Veuillez appuyer de nouveau sur Connecter."
 
-#: includes/class-plugin.php:457
+#: includes/class-plugin.php:490
 msgid "Dropbox is connected."
 msgstr "Dropbox est connecté."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:530
+#: includes/class-plugin.php:564
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Réglages enregistrés. Le chargeur en arrière-plan : %s"
 
-#: includes/class-plugin.php:532
+#: includes/class-plugin.php:566
 msgid "Settings saved."
 msgstr "Réglages enregistrés."
 
-#: includes/class-plugin.php:548
+#: includes/class-plugin.php:582
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Une autre sauvegarde, restauration ou importation est en cours. Veuillez attendre qu’elle se termine ou l’annuler."
 
-#: includes/class-plugin.php:574
+#: includes/class-plugin.php:608
 msgid "The upload was not started properly. Start again."
 msgstr "Le téléversement n’a pas démarré correctement. Veuillez recommencer."
 
-#: includes/class-plugin.php:578
+#: includes/class-plugin.php:612
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Le fragment n’est pas arrivé. Votre serveur limite peut-être la taille des téléversements ; veuillez réessayer."
 
-#: includes/class-plugin.php:602
+#: includes/class-plugin.php:636
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Cochez la case pour confirmer que l’importation remplace le contenu et la base de données de ce site."
 
-#: includes/class-plugin.php:668
+#: includes/class-plugin.php:702
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Choisissez une archive à importer : téléversez-la, collez un lien ou choisissez-en une dans le dossier d’importation."
 
@@ -1232,7 +1241,7 @@ msgstr "%1$s — nouvelle tentative dans %2$d secondes."
 msgid "Cancelled."
 msgstr "Annulé."
 
-#: includes/class-settings.php:165
+#: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Les sauvegardes vont vers une seule destination de stockage. Modifiez ou supprimez celle que vous avez pour en utiliser une autre."
 
@@ -1376,6 +1385,179 @@ msgstr "%s ne contient aucun contenu WordPress (aucun dossier wp-content et aucu
 #: includes/import/class-formats.php:155
 msgid "This .wpress file is encrypted or compressed by All-in-One WP Migration. Export it again with encryption and compression switched off, then import that."
 msgstr "Ce fichier .wpress est chiffré ou compressé par All-in-One WP Migration. Veuillez l’exporter à nouveau en désactivant le chiffrement et la compression, puis importez-le."
+
+#: includes/mcp-kit/class-ability.php:94
+msgid "The action could not be completed. Try again, and if it keeps failing, contact the site administrator."
+msgstr "L’action n’a pas pu être effectuée. Veuillez réessayer et, si le problème persiste, contactez l’administrateur du site."
+
+#: includes/mcp-kit/class-oauth.php:727
+#: includes/mcp-kit/class-oauth.php:738
+msgid "Connect an AI app"
+msgstr "Connecter une application d’IA"
+
+#: includes/mcp-kit/class-oauth.php:740
+#: includes/mcp-kit/class-oauth.php:746
+#: includes/mcp-kit/class-oauth.php:787
+msgid "This connection request has expired. Go back to the app and start connecting again."
+msgstr "Cette demande de connexion a expiré. Retournez sur l’application et recommencez la connexion."
+
+#. translators: 1: the AI app's name, 2: the plugin's MCP server name, 3: the WordPress user's display name.
+#: includes/mcp-kit/class-oauth.php:754
+#, php-format
+msgid "%1$s is asking to use %2$s on this site as %3$s. It can do only what your WordPress account is allowed to do, and you can disconnect it at any time from the AI agents (MCP) settings."
+msgstr "%1$s demande à utiliser %2$s sur ce site en tant que %3$s. Il peut uniquement faire ce que votre compte WordPress est autorisé à faire, et vous pouvez le déconnecter à tout moment depuis les paramètres de AI agents (MCP)."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:757
+#, php-format
+msgid "%1$s identified itself from %2$s."
+msgstr "%1$s s’est identifié depuis %2$s."
+
+#. translators: 1: the AI app's name, 2: a domain name.
+#: includes/mcp-kit/class-oauth.php:760
+#, php-format
+msgid "%1$s registered itself automatically. Only continue if you started this from %2$s."
+msgstr "%1$s s’est enregistré automatiquement. Ne continuez que si vous avez initié cette action depuis %2$s."
+
+#: includes/mcp-kit/class-oauth.php:764
+msgid "Your account cannot use these tools on this site. Ask an administrator."
+msgstr "Votre compte ne peut pas utiliser ces outils sur ce site. Demandez à un administrateur."
+
+#. translators: %s: a domain name.
+#: includes/mcp-kit/class-oauth.php:767
+#, php-format
+msgid "After you answer you will go back to %s."
+msgstr "Après avoir répondu, vous reviendrez à %s."
+
+#. translators: %s: the AI app's name.
+#: includes/mcp-kit/class-oauth.php:772
+#, php-format
+msgid "Allow %s"
+msgstr "Autoriser %s"
+
+#: includes/mcp-kit/class-oauth.php:773
+msgid "Do not allow"
+msgstr "Ne pas autoriser"
+
+#: includes/mcp-kit/class-oauth.php:1194
+msgid "Claude and ChatGPT: sign in instead"
+msgstr "Claude et ChatGPT : connectez-vous plutôt"
+
+#: includes/mcp-kit/class-oauth.php:1195
+msgid "Add the connection address as a custom connector in Claude, or as a custom MCP server in ChatGPT. They open this site so you can approve them; no password to copy."
+msgstr "Ajoutez l’adresse de connexion en tant que connecteur personnalisé dans Claude, ou en tant que serveur MCP personnalisé dans ChatGPT. Ils ouvrent ce site afin que vous puissiez les approuver ; aucun mot de passe à copier."
+
+#: includes/mcp-kit/class-oauth.php:1197
+msgid "AI apps connected to your account:"
+msgstr "Applications d’IA connectées à votre compte :"
+
+#: includes/mcp-kit/class-oauth.php:1206
+msgid "Disconnect"
+msgstr "Déconnecter"
+
+#: includes/mcp-kit/class-oauth.php:1212
+msgid "Other AI apps: an application password"
+msgstr "Autres applications d’IA : un mot de passe d’application"
+
+#: includes/mcp-kit/class-rest-bridge.php:351
+msgid "A required value is missing or has the wrong form. Check the ability's input schema."
+msgstr "Une valeur requise est manquante ou a un format incorrect. Vérifiez le schéma d’entrée de la capacité."
+
+#: includes/mcp-kit/class-rest-bridge.php:384
+msgid "The site refused the request."
+msgstr "Le site a refusé la requête."
+
+#: includes/mcp-kit/class-server.php:159
+msgid "Unknown tool."
+msgstr "Outil inconnu."
+
+#: includes/mcp-kit/class-server.php:362
+msgid "AI agents (MCP)"
+msgstr "Agents IA (MCP)"
+
+#: includes/mcp-kit/class-server.php:363
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
+msgstr "Permettez à des assistants d’IA tels que Claude, Cursor ou VS Code de travailler pour vous sur ce site via le MCP (Model Context Protocol). Ils se connectent en tant qu’utilisateur WordPress (Claude et ChatGPT en les approuvant ici, les autres avec un mot de passe d’application) et ne peuvent faire que ce que cet utilisateur est autorisé à faire."
+
+#: includes/mcp-kit/class-server.php:365
+msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
+msgstr "Les agents IA nécessitent WordPress 6.9 ou une version ultérieure. Mettez à jour WordPress pour les utiliser."
+
+#: includes/mcp-kit/class-server.php:371
+msgid "Allow AI agents (MCP)"
+msgstr "Autoriser les agents IA (MCP)"
+
+#: includes/mcp-kit/class-server.php:373
+msgid "Off: the tools below and their REST routes are not registered at all."
+msgstr "Désactivé : les outils ci-dessous et leurs routes REST ne sont pas du tout enregistrés."
+
+#: includes/mcp-kit/class-server.php:378
+msgid "Connection address (MCP endpoint)"
+msgstr "Adresse de connexion (point de terminaison MCP)"
+
+#: includes/mcp-kit/class-server.php:384
+msgid "Create an application password for your user"
+msgstr "Créez un mot de passe d’application pour votre utilisateur"
+
+#: includes/mcp-kit/class-server.php:385
+msgid "Add this to your AI app’s MCP settings, with your username and that password:"
+msgstr "Ajoutez ceci aux paramètres MCP de votre application d’AI, avec votre nom d’utilisateur et ce mot de passe :"
+
+#: includes/mcp-kit/class-server.php:387
+msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
+msgstr "VS Code : placez la même entrée sous « servers » dans .vscode/mcp.json, pas sous « mcpServers »."
+
+#. translators: %d: how many tools an AI agent can use.
+#: includes/mcp-kit/class-server.php:391
+#, php-format
+msgid "Tools an AI agent can use here (%d):"
+msgstr "Outils qu’un agent IA peut utiliser ici (%d) :"
+
+#: includes/mcp-kit/class-server.php:402
+msgid "User guide: AI agents and MCP"
+msgstr "Guide d’utilisation : agents IA et MCP"
+
+#: includes/mcp-kit/class-server.php:405
+msgid "Developer docs: abilities, REST and MCP"
+msgstr "Documentation pour les développeurs : capacités, REST et MCP"
+
+#: includes/mcp/class-abilities.php:52
+msgid "Read this site’s backups, the backup in progress and where backups are stored."
+msgstr "Consultez les sauvegardes de ce site, la sauvegarde en cours et l’emplacement où les sauvegardes sont stockées."
+
+#: includes/mcp/class-abilities.php:58
+msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
+msgstr "Sauvegardes de ce site, lecture seule : rien ici ne démarre, ne restaure ou ne supprime une sauvegarde."
+
+#: includes/mcp/class-abilities.php:88
+msgid "List the backups"
+msgstr "Lister les sauvegardes"
+
+#: includes/mcp/class-abilities.php:89
+msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
+msgstr "Liste chaque sauvegarde complète présente dans le stockage utilisé par ce site, de la plus récente à la plus ancienne : la date de création, le contenu, la taille et l’état de chiffrement (fresh : true lit à nouveau le stockage au lieu de la liste de dix minutes)."
+
+#: includes/mcp/class-abilities.php:98
+msgid "Read the backup status"
+msgstr "Consulter l’état de la sauvegarde"
+
+#: includes/mcp/class-abilities.php:99
+msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
+msgstr "Renvoie la sauvegarde, la restauration ou l’importation en cours d’exécution (étape et progression), ainsi que les dernières tâches terminées avec la manière dont chacune s’est achevée."
+
+#: includes/mcp/class-abilities.php:104
+msgid "List where backups are stored"
+msgstr "Lister les emplacements où les sauvegardes sont stockées"
+
+#: includes/mcp/class-abilities.php:105
+msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
+msgstr "Répertorie le stockage vers lequel ce site effectue des sauvegardes : son nom, son type (Dropbox, Google Drive, compatible S3), s’il est activé et s’il est connecté. Ses paramètres et ses clés ne sont jamais retournés."
+
+#. translators: %s: the storage's own error message.
+#: includes/mcp/class-abilities.php:148
+#, php-format
+msgid "The backup storage could not be read: %s"
+msgstr "Le stockage des sauvegardes n’a pas pu être lu : %s"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"
