@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.3.0
+Stable tag: 1.3.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,12 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.3.2 =
+* AI agents: with Zinn® Backups Pro 1.1.0, get-schedule and set-schedule join the free abilities, so an assistant can read and change the backup schedule.
+
+= 1.3.1 =
+* Developers: a zinn_backups_abilities_init action fires after the abilities are registered, so an add-on can add its own to the same category.
 
 = 1.3.0 =
 * AI agents (MCP): two new read-only abilities. "Read the protection overview" says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and names every reason it is not. "Read the backup settings" returns the backup settings; storage keys are never returned.

@@ -23,7 +23,7 @@ Everything in Zinn® Backups keeps working without it.
 
 | | |
 |---|---|
-| Version | `1.3.0` |
+| Version | `1.3.2` |
 | Requires WordPress | 6.6 or later |
 | Tested up to | WordPress **7.2** |
 | Requires PHP | 8.2 or later |
