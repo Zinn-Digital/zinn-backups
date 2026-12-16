@@ -198,7 +198,7 @@ msgstr "%1$d கோப்புகள் %2$s இல் எழுதப்பட
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "காப்புப்பிரதிகள்"
 
@@ -787,51 +787,51 @@ msgstr "அந்தச் சேமிப்பக இலக்கு இந்
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Later அதிகரிக்கும் காப்புப்பிரதிகள் இதன் மேல் உருவாக்கப்பட்டுள்ளன. முதலில் அவற்றை நீக்கவும்."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "அந்த ஐடியுடன் இலக்கு எதுவும் இல்லை. பார்க்க: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "பயன்பாடு: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "கட்டளை வரியில் விசையை இட வேண்டாம். அதை STDIN வழியாக அனுப்பவும், அல்லது --from-env மூலம் சூழல் மாறியைக் குறிப்பிடவும்."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "%2$s இலக்குக்காக %1$s சேமிக்கப்பட்டது: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "இலக்கு %2$s இலிருந்து %1$s ஐ அகற்றவா? புதிய ஒன்று அமைக்கப்படும் வரை அதற்கான காப்புப் பிரதிகள் நிறுத்தப்படும்."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "%2$s இலக்கிலிருந்து %1$s நீக்கப்பட்டது."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "ஏற்றி அதன் இடத்தில் உள்ளது."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "ஏற்றி அகற்றப்பட்டது."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "பயன்பாடு: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "அந்த சூழல் மாறி அமைக்கப்படவில்லை அல்லது காலியாக உள்ளது."
 
@@ -1608,40 +1608,56 @@ msgstr "பயனர் வழிகாட்டி: AI முகவர்கள
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "டெவலப்பர் ஆவணங்கள்: திறன்கள், REST மற்றும் MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "இந்த தளத்தின் காப்புப்பிரதிகள், செயல்பாட்டில் உள்ள காப்புப்பிரதி மற்றும் காப்புப்பிரதிகள் எங்கு சேமிக்கப்பட்டுள்ளன என்பதைப் படிக்கவும்."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "இந்த தளத்தின் காப்புப்பிரதிகள், படிக்க மட்டும்: இங்கு எதுவும் ஒரு காப்புப்பிரதியைத் தொடங்கவோ, மீட்டமைக்கவோ அல்லது நீக்கவோ செய்யாது."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "காப்புப்பிரதிகளைப் பட்டியலிடுங்கள்"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "இந்த தளம் பயன்படுத்தும் சேமிப்பகத்தில் உள்ள ஒவ்வொரு முழுமையான காப்புப்பிரதியையும் பட்டியலிடுகிறது, புதியது முதலில்: அது எப்போது உருவாக்கப்பட்டது, அதில் என்ன உள்ளது, அதன் அளவு மற்றும் அது என்க்ரிப்ட் செய்யப்பட்டுள்ளதா (fresh: true என்பது பத்து நிமிட பட்டியலுக்கு பதிலாக சேமிப்பகத்தை மீண்டும் படிக்கிறது)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "காப்புப்பிரதி நிலையைப் படிக்கவும்"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "தற்போது இயங்கும் காப்புப்பிரதி, மீட்டமைத்தல் அல்லது இறக்குமதி (நிலை மற்றும் முன்னேற்றம்), மற்றும் கடைசியாக முடிந்த பணிகள் ஒவ்வொன்றும் எவ்வாறு முடிந்தன என்பதையும் வழங்குகிறது."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "காப்புப்பிரதிகள் எங்கு சேமிக்கப்படுகின்றன என்பதைப் பட்டியலிடுங்கள்"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "இந்த தளம் காப்புப் பிரதி எடுக்கும் சேமிப்பகத்தைப் பட்டியலிடுகிறது: அதன் பெயர், அதன் வகை (Dropbox, Google Drive, S3-இணக்கமானது), அது இயக்கப்பட்டுள்ளதா மற்றும் உள்நுழைந்துள்ளதா என்பது. அதன் அமைப்புகள் மற்றும் விசைகள் எப்போதும் திருப்பித் தரப்படாது."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "பாதுகாப்பு மேலோட்டத்தைப் படிக்கவும்"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "இந்தத் தளம் இப்போது பாதுகாக்கப்பட்டுள்ளதா (உள்நுழைந்த சேமிப்பகம் மற்றும் கடந்த 7 நாட்களில் ஒரு வெற்றிகரமான காப்புப்பிரதி) என்பதையும், அவ்வாறு இல்லையெனில், அதற்கான ஒவ்வொரு காரணத்தையும் கூறுகிறது: சேமிப்பகம் இல்லை, சேமிப்பகம் உள்நுழையப்படவில்லை, ஒருபோதும் காப்புப்பிரதி எடுக்கப்படவில்லை, கடைசி காப்புப்பிரதி மிகவும் பழையது, கடைசி காப்புப்பிரதி தோல்வியடைந்தது. மேலும் கடைசி மற்றும் கடைசி வெற்றிகரமான காப்புப்பிரதி, எத்தனை சேமிப்பகங்கள் தயாராக உள்ளன மற்றும் பணி ஏதேனும் இயங்குகிறதா என்பதையும் திருப்பி அனுப்புகிறது."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "காப்புப்பிரதி அமைப்புகளைப் படிக்கவும்"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "காப்புப்பிரதி அமைப்புகளை வழங்குகிறது: WordPress அடிப்படை கோப்புகள் சேர்க்கப்பட்டுள்ளனவா, தவிர்க்கப்பட்ட கோப்புறைகள், MB இல் காப்பகப் பகுதியின் அளவு, தொடர்ந்து இயங்கும் ஏற்றி இயக்கத்தில் உள்ளதா மற்றும் AI முகவர்கள் அனுமதிக்கப்பட்டுள்ளார்களா என்பது இதில் அடங்கும். சேமிப்பக விசைகள் ஒருபோதும் வழங்கப்படாது."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "காப்புப்பிரதி சேமிப்பகத்தைப் படிக்க முடியவில்லை: %s"

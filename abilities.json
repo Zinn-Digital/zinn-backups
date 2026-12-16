@@ -18,6 +18,58 @@
   },
   "abilities": [
     {
+      "name": "zinn-backups/get-overview",
+      "label": "Read the protection overview",
+      "description": "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running.",
+      "edition": "free",
+      "capability": "manage_options",
+      "annotations": {
+        "readonly": true,
+        "destructive": false,
+        "idempotent": true
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": [],
+        "additionalProperties": false,
+        "default": {}
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "rest": {
+        "method": "GET",
+        "path": "/wp-json/wp-abilities/v1/abilities/zinn-backups/get-overview/run"
+      },
+      "mcp_tool": "zinn-backups-get-overview"
+    },
+    {
+      "name": "zinn-backups/get-settings",
+      "label": "Read the backup settings",
+      "description": "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned.",
+      "edition": "free",
+      "capability": "manage_options",
+      "annotations": {
+        "readonly": true,
+        "destructive": false,
+        "idempotent": true
+      },
+      "input_schema": {
+        "type": "object",
+        "properties": [],
+        "additionalProperties": false,
+        "default": {}
+      },
+      "output_schema": {
+        "type": "object"
+      },
+      "rest": {
+        "method": "GET",
+        "path": "/wp-json/wp-abilities/v1/abilities/zinn-backups/get-settings/run"
+      },
+      "mcp_tool": "zinn-backups-get-settings"
+    },
+    {
       "name": "zinn-backups/get-status",
       "label": "Read the backup status",
       "description": "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended.",

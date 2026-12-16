@@ -198,7 +198,7 @@ msgstr "%1$d souborů zapsáno do %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "Zálohy"
 
@@ -801,51 +801,51 @@ msgstr "Toto úložiště již není na tomto webu uloženo."
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Later přírůstkové zálohy jsou vytvořeny na této. Nejprve odstraňte je."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Cíl s tímto ID neexistuje. Podívejte se na: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "Použití: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "Nezadávejte klíč do příkazového řádku. Předejte jej přes STDIN, nebo určete proměnnou prostředí pomocí --from-env."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "Uloženo %1$s pro cíl %2$s: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "Odebrat %1$s z cíle %2$s? Zálohování do něj se zastaví, dokud nenastavíte nový."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "Položka %1$s byla odstraněna z cíle %2$s."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "Zavaděč je na svém místě."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "Zavaděč byl odebrán."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Použití: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "Tato proměnná prostředí není nastavena nebo je prázdná."
 
@@ -1624,40 +1624,56 @@ msgstr "Uživatelská příručka: AI agenti a MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumentace pro vývojáře: schopnosti, REST a MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Přečtěte si zálohy tohoto webu, probíhající zálohu a místo, kde jsou zálohy uloženy."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "Zálohy tohoto webu, pouze pro čtení: nic zde nespouští, neobnovuje ani nemaže zálohu."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "Zobrazit seznam záloh"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Vypíše každou kompletní zálohu v úložišti, které tento web používá, od nejnovější: kdy byla vytvořena, co obsahuje, její velikost a zda je šifrována (fresh: true načte úložiště znovu namísto desetiminutového seznamu)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "Přečtěte stav zálohy"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Vrací právě běžící zálohu, obnovení nebo import (fázi a průběh) a poslední dokončené úlohy včetně způsobu jejich ukončení."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "Vypsat, kde jsou zálohy uloženy"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Vypisuje úložiště, do kterého tento web zálohuje: jeho název, jeho druh (Dropbox, Google Drive, kompatibilní s S3), zda je zapnuto a zda je přihlášeno. Jeho nastavení a klíče se nikdy nevrací."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "Přečtěte si přehled ochrany"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "Uvádí, zda je tento web nyní chráněn (přihlášené úložiště a úspěšná záloha za posledních 7 dní), a pokud ne, každý důvod proč: žádné úložiště, nepřihlášené úložiště, nikdy nezálohováno, poslední záloha je příliš stará, poslední záloha selhala. Také vrací poslední a poslední úspěšnou zálohu, kolik úložišť je připraveno a zda běží úloha."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "Přečtěte si nastavení zálohy"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "Vrací nastavení zálohy: zda jsou zahrnuty základní soubory WordPressu, vynechané složky, velikost části archivu v MB, zda je zapnut zavaděč trvalého běhu a zda jsou povoleni agenti AI. Klíče úložiště se nikdy nevracejí."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Úložiště záloh se nepodařilo přečíst: %s"

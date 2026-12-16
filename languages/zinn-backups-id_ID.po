@@ -198,7 +198,7 @@ msgstr "%1$d file ditulis ke %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "Cadangan"
 
@@ -780,51 +780,51 @@ msgstr "Tujuan penyimpanan tersebut tidak lagi disimpan di situs ini."
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Cadangan inkremental Later dibuat berdasarkan cadangan ini. Hapus cadangan tersebut terlebih dahulu."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Tidak ada tujuan dengan ID tersebut. Lihat: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "Penggunaan: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "Jangan letakkan kunci pada baris perintah. Teruskan melalui STDIN, atau tentukan variabel lingkungan dengan --from-env."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "Menyimpan %1$s untuk tujuan %2$s: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "Hapus %1$s dari tujuan %2$s? Cadangan ke tujuan ini akan berhenti hingga yang baru ditentukan."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s telah dihapus dari tujuan %2$s."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "Pemuat sudah berada di tempatnya."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "Pemuat telah dihapus."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Penggunaan: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "Variabel lingkungan tersebut belum diatur atau kosong."
 
@@ -1600,40 +1600,56 @@ msgstr "Panduan pengguna: Agen AI dan MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumentasi pengembang: kemampuan, REST, dan MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Baca cadangan situs ini, cadangan yang sedang berlangsung, dan tempat cadangan disimpan."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "Cadangan situs ini, hanya baca: tidak ada di sini yang memulai, memulihkan, atau menghapus cadangan."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "Buat daftar cadangan"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Mencantumkan setiap cadangan lengkap dalam penyimpanan yang digunakan situs ini, yang terbaru lebih dulu: kapan dibuat, apa isinya, ukurannya, dan apakah dienkripsi (fresh: true membaca penyimpanan lagi alih-alih daftar sepuluh menit)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "Baca status cadangan"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Mengembalikan cadangan, pemulihan, atau impor yang sedang berjalan saat ini (tahap dan progres), serta tugas terakhir yang selesai beserta bagaimana masing-masing berakhir."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "Tampilkan daftar tempat cadangan disimpan"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Mencantumkan penyimpanan tempat situs ini mencadangkan data: namanya, jenisnya (Dropbox, Google Drive, kompatibel dengan S3), apakah diaktifkan dan apakah sudah masuk. Pengaturan dan kuncinya tidak pernah dikembalikan."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "Baca ringkasan perlindungan"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "Menyatakan apakah situs ini dilindungi sekarang (penyimpanan yang masuk dan cadangan yang berhasil dalam 7 hari terakhir) dan, jika tidak, setiap alasannya: tidak ada penyimpanan, penyimpanan belum masuk, tidak pernah dicadangkan, cadangan terakhir terlalu lama, cadangan terakhir gagal. Juga mengembalikan cadangan terakhir dan cadangan terakhir yang berhasil, berapa banyak penyimpanan yang siap, dan apakah suatu tugas sedang berjalan."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "Baca pengaturan cadangan"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "Mengembalikan pengaturan cadangan: apakah file inti WordPress disertakan, folder yang dilewati, ukuran bagian arsip dalam MB, apakah pemuat tetap-berjalan aktif, dan apakah agen AI diizinkan. Kunci penyimpanan tidak pernah dikembalikan."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Penyimpanan cadangan tidak dapat dibaca: %s"

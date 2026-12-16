@@ -13,6 +13,7 @@ use ZinnDigital\Backups\Catalog;
 use ZinnDigital\Backups\McpKit\Ability;
 use ZinnDigital\Backups\McpKit\Rest_Bridge;
 use ZinnDigital\Backups\McpKit\Server;
+use ZinnDigital\Backups\Overview;
 use ZinnDigital\Backups\Runner;
 use ZinnDigital\Backups\Settings;
 use ZinnDigital\Backups\Storage\Destinations;
@@ -106,6 +107,18 @@ final class Abilities {
 				$empty,
 				array( self::class, 'list_destinations' ),
 			),
+			'zinn-backups/get-overview'      => array(
+				__( 'Read the protection overview', 'zinn-backups' ),
+				__( 'Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running.', 'zinn-backups' ),
+				$empty,
+				array( self::class, 'get_overview' ),
+			),
+			'zinn-backups/get-settings'      => array(
+				__( 'Read the backup settings', 'zinn-backups' ),
+				__( 'Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned.', 'zinn-backups' ),
+				$empty,
+				array( self::class, 'get_settings' ),
+			),
 		);
 
 		foreach ( $defs as $name => $def ) {
@@ -153,6 +166,26 @@ final class Abilities {
 			'backups' => array_values( $backups ),
 			'count'   => count( $backups ),
 		);
+	}
+
+	/**
+	 * Is this site protected now, and why not (rival gap Duplicator 5.2.0).
+	 *
+	 * @return array<string, mixed>
+	 */
+	public static function get_overview(): array {
+		return Overview::now();
+	}
+
+	/**
+	 * The backup settings, without the destinations (their keys stay sealed).
+	 *
+	 * @return array<string, mixed>
+	 */
+	public static function get_settings(): array {
+		$settings = Settings::all();
+		unset( $settings['destinations'] );
+		return $settings;
 	}
 
 	/**

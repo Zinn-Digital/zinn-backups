@@ -198,7 +198,7 @@ msgstr "%1$d faylasha waxaa lagu qoray %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "Kaydinta xogta"
 
@@ -787,51 +787,51 @@ msgstr "Goobtaas wax lagu kaydiyo dib dambe looguma kaydinayo goobtan."
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Koobiyada kaydka ah ee kordhinta ee Later waxay ku dhisan yihiin kan. Marka hore tirtir kuwaas."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Ma jirto meel leh aqoonsigaas. Eeg: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "Adeegsiga: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "Ha gelin furaha khadka taliska. Ku dhex dhuumi STDIN, ama ku magacow doorsoomaha deegaanka --from-env."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "Waxa loo keydiyey %1$s meesha loo socdo ee %2$s: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "Ma ka saartaa %1$s barta loo socdo ee %2$s? Nuqul kaydinta lagu sameeyo halkaas way joogsanaysaa ilaa mid cusub laga dejiyo."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s laga saaray meesha loo socday ee %2$s."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "Rarka ayaa yaalla goobtiisa."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "Soorareha waa laga saaray."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Adeegsiga: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "Doorsoomaha deegaankaas lama dejin ama waa maran yahay."
 
@@ -1608,40 +1608,56 @@ msgstr "Hagaha isticmaalaha: Wakiilada AI iyo MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dukumentiyada barnaamij-sameeyaha: awoodaha, REST iyo MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Akhri koobiyada kaydka ah ee boggan, kaydinta xogta ee socota iyo meesha lagu kaydiyo koobiyada kaydka ah."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "Koobiyada kaydka ah ee boggan, akhris kaliya: waxba halkan kama bilaabayaan, dib uma soo celinayaan mana tirtirayaan kaydinta xogta."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "Liis garee koobiyada kaydka ah"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Waxay taxdaa kaydinta xogta oo kasta oo dhammaystiran ee ku jirta kaydinta uu bogga isticmaalo, tan ugu cusub ayaa soo horraysa: goorta la sameeyay, waxa ku jira, cabbirkeeda iyo haddii la xafiday (fresh: true waxay dib u akhrisaa kaydinta halkii ay ka isticmaali lahayd liiska tobanka daqiiqo)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "Akhriso heerka kaydinta xogta"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Waxay soo celisaa kaydinta xogta, dib-u-soo-celinta ama soo-dejinta hadda socota (heerka iyo horumarka), iyo shaqooyinkii ugu dambeeyay ee dhammaaday oo ay ku jirto sidii mid kastaa u dhammaaday."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "Liis garee meesha koobiyada kaydka ah lagu kaydiyo"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Waxay taxdaa kaydinta uu boggani u kaydiyo koobiyada: magaceeda, nooceeda (Dropbox, Google Drive, S3-la-jaanqaadi kara), haddii ay daaran tahay iyo haddii la galay. Habsoceedkeeda iyo furayaasheeda marnaba dib looma soo celiyo."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "Akhri dulmarka ilaalinta"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "Waxay sheegaysaa bal in bogga hadda la ilaaliyo (kaydinta oo la galay iyo kaydinta xogta oo lagu guulaystay 7-dii maalmood ee la soo dhaafay) iyo, haddii kale, sabab kasta sababta: ma jirto kaydinta, kaydinta lama gelin, waligeed kaydinta xogta lama samayn, kaydinta xogta ugu dambaysay aad bay u duugowday, kaydinta xogta ugu dambaysay way fashilantay. Waxa kale oo ay soo celinaysaa kaydinta xogta ugu dambaysay iyo tii ugu dambaysay ee lagu guulaystay, tirada kaydinta ee diyaarka ah iyo haddii shaqo socoto."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "Akhriso habsocodka kaydinta xogta"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "Waxay soo celisaa habsocodka kaydinta xogta: haddii faylasha asaasiga ah ee WordPress lagu daray, galalka laga tagay, cabbirka qaybta xog-ururinta ee MB, haddii rakibaha shaqada sii wada uu shidan yahay iyo haddii wakiilada AI la oggol yahay. Furayaasha kaydinta marnaba lama soo celiyo."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Kaydinta kaydinta xogta lama akhrin karin: %s"

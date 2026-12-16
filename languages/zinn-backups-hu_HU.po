@@ -198,7 +198,7 @@ msgstr "%1$d fájl kiírva ide: %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "Biztonsági mentések"
 
@@ -787,51 +787,51 @@ msgstr "Ez a tárolási célhely már nincs elmentve ezen az oldalon."
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "A Later növekményes biztonsági mentések erre épülnek. Először azokat törölje."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Nincs ilyen azonosítójú célállomás. Lásd: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "Használat: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "Ne adjon meg kulcsot a parancssorban. Továbbítsa STDIN-en keresztül, vagy nevezzen meg egy környezeti változót a --from-env segítségével."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "%1$s mentve a(z) %2$s célhelyhez: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "%1$s eltávolítása innen: %2$s célhely? A rá készülő biztonsági mentések leállnak, amíg új nem lesz beállítva."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s eltávolítva a(z) %2$s célhelyről."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "A betöltő a helyén van."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "A betöltő eltávolítva."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Használat: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "Ez a környezeti változó nincs beállítva vagy üres."
 
@@ -1608,40 +1608,56 @@ msgstr "Felhasználói kézikönyv: MI-ügynökök és MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Fejlesztői dokumentáció: képességek, REST és MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Olvassa el a webhely biztonsági mentéseit, a folyamatban lévő biztonsági mentést és a biztonsági mentések tárolási helyét."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "A webhely biztonsági mentései, csak olvasható: itt semmi sem indít, állít vissza vagy töröl biztonsági mentést."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "Biztonsági mentések listázása"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Felsorol minden teljes biztonsági mentést a webhely által használt tárhelyen, a legújabbal kezdve: mikor készült, mit tartalmaz, mekkora a mérete és titkosítva van-e (a fresh: true újra beolvassa a tárhelyet a tízperces lista helyett)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "A biztonsági mentés állapotának megtekintése"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Visszaadja a jelenleg futó biztonsági mentést, visszaállítást vagy importálást (a szakaszt és a folyamatot), valamint a legutóbb befejezett feladatokat azok befejezési állapotával együtt."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "Biztonsági mentések tárolási helyeinek listázása"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Felsorolja azt a tárhelyet, ahová ez a webhely biztonsági mentést készít: a nevét, a típusát (Dropbox, Google Drive, S3-kompatibilis), hogy be van-e kapcsolva, és hogy be van-e jelentkezve. A beállítások és a kulcsok soha nem kerülnek visszaadásra."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "A védelem áttekintésének elolvasása"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "Jelzi, hogy ez a webhely védett-e jelenleg (bejelentkezett tárhely és sikeres biztonsági mentés az elmúlt 7 napban), és ha nem, megadja az összes okot: nincs tárhely, a tárhely nincs bejelentkeztetve, soha nem készült biztonsági mentés, a legutóbbi biztonsági mentés túl régi, a legutóbbi biztonsági mentés sikertelen volt. Visszaadja továbbá a legutóbbi és a legutóbbi sikeres biztonsági mentést, a kész tárhelyek számát, valamint azt, hogy fut-e feladat."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "A biztonsági mentés beállításainak elolvasása"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "Visszaadja a biztonsági mentés beállításait: a WordPress magfájljai szerepelnek-e benne, a kihagyott mappákat, az archívum részméretét MB-ban, a futásban tartó betöltő be van-e kapcsolva, valamint engedélyezettek-e az MI-ügynökök. A tárolási kulcsok soha nem kerülnek visszaadásra."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "A biztonsági mentés tárolóját nem sikerült beolvasni: %s"

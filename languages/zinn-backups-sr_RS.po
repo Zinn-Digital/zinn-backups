@@ -198,7 +198,7 @@ msgstr "%1$d датотека је записано у %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "Резервне копије"
 
@@ -794,51 +794,51 @@ msgstr "То одредиште за складиштење више није с
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Инкременталне резервне копије Later направљене су на основу ове. Прво обришите њих."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Нема одредишта са тим ID-јем. Погледајте: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "Употреба: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "Не уносите кључ у командну линију. Проследите га преко STDIN-а или наведите променљиву окружења помоћу --from-env."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "Сачувано %1$s за одредиште %2$s: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "Уклонити %1$s са одредишта %2$s? Прављење резервних копија на њега се прекида док се не постави ново."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s је уклоњено из одредишта %2$s."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "Учитавач је на месту."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "Учитавач је уклоњен."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Употреба: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "Та променљива окружења није постављена или је празна."
 
@@ -1617,40 +1617,56 @@ msgstr "Кориснички водич: АИ агенти и MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Документација за програмере: могућности, REST и MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Прочитајте резервне копије овог сајта, резервну копију у току и где се резервне копије складиште."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "Резервне копије овог сајта, само за читање: ништа овде не покреће, не враћа нити брише резервну копију."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "Наведите резервне копије"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Наводи сваку потпуну резервну копију у складишту које овај сајт користи, од најновије: када је направљена, шта садржи, њену величину и да ли је шифрована (fresh: true поново чита складиште уместо десетоминутне листе)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "Прочитајте статус резервне копије"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Враћа резервну копију, враћање или увоз који се тренутно извршавају (фазу и напредак), као и последње завршене задатке са исходом сваког од њих."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "Прикажите листу места где се чувају резервне копије"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Наводи складиште на које овај сајт прави резервне копије: његов назив, његову врсту (Dropbox, Google Drive, компатибилно са S3), да ли је укључено и да ли је пријављено. Његова подешавања и кључеви се никада не враћају."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "Прочитајте преглед заштите"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "Обавештава да ли је овај сајт сада заштићен (пријављено складиште и успешна резервна копија у последњих 7 дана) и, ако није, наводи сваки разлог зашто: нема складишта, складиште није пријављено, резервна копија никада није направљена, последња резервна копија је сувише стара, последња резервна копија није успела. Такође враћа последњу и последњу успешну резервну копију, колико је складишта спремно и да ли се задатак извршава."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "Прочитајте подешавања резервне копије"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "Враћа подешавања резервне копије: да ли су датотеке сржи WordPress-а укључене, изостављене фасцикле, величину дела архиве у MB, да ли је учитавалац за непрекидан рад укључен и да ли су AI агенти дозвољени. Кључеви складишта се никада не враћају."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Складиште резервних копија није могло да се прочита: %s"

@@ -26,6 +26,8 @@ defined( 'ABSPATH' ) || exit;
  *     printf '%s' "$R2_SECRET" | wp zinn-backups key set secret-key
  *     wp zinn-backups key get
  *     wp zinn-backups loader status
+ *     wp zinn-backups overview --format=json
+ *     wp zinn-backups settings set --part-mb=200 --include-core=no
  */
 final class Cli {
 
@@ -534,6 +536,140 @@ final class Cli {
 		} catch ( \InvalidArgumentException | \RuntimeException $e ) {
 			self::fail( $e );
 		}
+	}
+
+	/**
+	 * Is this site protected now, and if not, why not.
+	 *
+	 * Protected = a switched-on storage is signed in AND a backup finished in the last 7 days.
+	 * Exits 1 when the site is not protected, so a monitor can run it.
+	 *
+	 * [--format=<format>]
+	 * : table or json.
+	 * ---
+	 * default: table
+	 * ---
+	 *
+	 * @param array<int,string>    $args  Positional.
+	 * @param array<string,string> $assoc Options.
+	 * @return void
+	 */
+	public function overview( array $args, array $assoc ): void {
+		$view = Overview::now();
+		if ( 'json' === ( $assoc['format'] ?? 'table' ) ) {
+			\WP_CLI::line( (string) wp_json_encode( $view, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) );
+		} else {
+			$rows = array(
+				array(
+					'field' => 'protected',
+					'value' => $view['protected'] ? 'yes' : 'no',
+				),
+				array(
+					'field' => 'problems',
+					'value' => implode( ', ', $view['problems'] ),
+				),
+				array(
+					'field' => 'last_backup',
+					'value' => null === $view['last_backup'] ? '' : $view['last_backup']['status'] . ' ' . $view['last_backup']['at'],
+				),
+				array(
+					'field' => 'last_successful_backup',
+					'value' => null === $view['last_successful_backup'] ? '' : $view['last_successful_backup']['at'],
+				),
+				array(
+					'field' => 'destinations_ready',
+					'value' => $view['destinations_ready'] . '/' . $view['destinations'],
+				),
+				array(
+					'field' => 'running',
+					'value' => $view['running'] ? 'yes' : 'no',
+				),
+			);
+			\WP_CLI\Utils\format_items( 'table', $rows, array( 'field', 'value' ) );
+		}
+		if ( ! $view['protected'] ) {
+			\WP_CLI::halt( 1 );
+		}
+	}
+
+	/**
+	 * Read or change the backup settings (storage is managed with `destination`).
+	 *
+	 * <action>
+	 * : get or set.
+	 * ---
+	 * options:
+	 *   - get
+	 *   - set
+	 * ---
+	 *
+	 * [--include-core=<yes|no>]
+	 * : Include WordPress core files in a backup.
+	 *
+	 * [--part-mb=<mb>]
+	 * : Archive part size in MB (10 to 2000).
+	 *
+	 * [--leave-out=<paths>]
+	 * : Folders to leave out, one per line (relative to the WordPress root).
+	 *
+	 * [--mcp=<yes|no>]
+	 * : Allow AI agents (MCP) to read this site's backups.
+	 *
+	 * @param array<int,string>    $args  Positional.
+	 * @param array<string,string> $assoc Options.
+	 * @return void
+	 */
+	public function settings( array $args, array $assoc ): void {
+		if ( 'set' === ( $args[0] ?? 'get' ) ) {
+			try {
+				Settings::save_general( self::settings_input( Settings::all(), $assoc ) );
+			} catch ( \InvalidArgumentException $e ) {
+				self::fail( $e );
+			}
+		}
+		$settings = Settings::all();
+		unset( $settings['destinations'] );
+		\WP_CLI::line( (string) wp_json_encode( $settings, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) );
+	}
+
+	/**
+	 * The save_general() input for `settings set`: current values, with only the given flags changed.
+	 *
+	 * @param array<string,mixed>  $current Settings::all().
+	 * @param array<string,string> $assoc   Options.
+	 * @return array<string,mixed>
+	 * @throws \InvalidArgumentException When a yes/no flag or the part size is not valid.
+	 */
+	public static function settings_input( array $current, array $assoc ): array {
+		$input = array(
+			'include_core' => ! empty( $current['include_core'] ),
+			'leave_out'    => (string) ( $current['leave_out'] ?? '' ),
+			'part_mb'      => (int) ( $current['part_mb'] ?? 100 ),
+		);
+		foreach ( array(
+			'include-core' => 'include_core',
+			'mcp'          => 'mcp',
+		) as $flag => $key ) {
+			if ( ! array_key_exists( $flag, $assoc ) ) {
+				continue;
+			}
+			$value = strtolower( (string) $assoc[ $flag ] );
+			if ( ! in_array( $value, array( 'yes', 'no' ), true ) ) {
+				throw new \InvalidArgumentException( sprintf( '--%s must be yes or no.', esc_html( $flag ) ) );
+			}
+			$input[ $key ] = 'yes' === $value;
+		}
+		if ( array_key_exists( 'part-mb', $assoc ) ) {
+			$mb = (string) $assoc['part-mb'];
+			if ( ! ctype_digit( $mb ) || (int) $mb < 10 || (int) $mb > 2000 ) {
+				throw new \InvalidArgumentException( '--part-mb must be a whole number from 10 to 2000.' );
+			}
+			$input['part_mb'] = (int) $mb;
+		}
+		if ( array_key_exists( 'leave-out', $assoc ) ) {
+			$input['leave_out'] = str_replace( '\n', "\n", (string) $assoc['leave-out'] );
+		}
+		return $input;
 	}
 
 	/**

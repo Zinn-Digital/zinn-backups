@@ -198,7 +198,7 @@ msgstr "%1$d ficheiros escritos em %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "Cópias de segurança"
 
@@ -794,51 +794,51 @@ msgstr "Esse destino de armazenamento já não está guardado neste site."
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "As cópias de segurança incrementais de Later são baseadas nesta. Elimine essas primeiro."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Nenhum destino com esse id. Consulte: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "Uso: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "Não coloque uma chave na linha de comandos. Envie-a através do STDIN ou indique uma variável de ambiente com --from-env."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "Guardou %1$s para o destino %2$s: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "Remover %1$s do destino %2$s? As cópias de segurança para o mesmo serão interrompidas até que seja definido um novo."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s removido do destino %2$s."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "O carregador está no lugar."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "O carregador foi removido."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "Utilização: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "Essa variável de ambiente não está definida ou está vazia."
 
@@ -1616,40 +1616,56 @@ msgstr "Manual do utilizador: agentes de IA e MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Documentação para programadores: capacidades, REST e MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Leia as cópias de segurança deste site, a cópia de segurança em curso e onde as cópias de segurança são guardadas."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "Cópias de segurança deste site, apenas de leitura: nada aqui inicia, restaura ou elimina uma cópia de segurança."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "Listar as cópias de segurança"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Lista cada cópia de segurança completa no armazenamento que este site utiliza, da mais recente para a mais antiga: quando foi efetuada, o que contém, o seu tamanho e se está encriptada (fresh: true lê o armazenamento novamente em vez da lista de dez minutos)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "Leia o estado da cópia de segurança"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Devolve a cópia de segurança, o restauro ou a importação em execução neste momento (fase e progresso), bem como os últimos trabalhos concluídos com a indicação de como cada um terminou."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "Listar onde as cópias de segurança são guardadas"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Lista o armazenamento no qual este site cria cópias de segurança: o seu nome, o seu tipo (Dropbox, Google Drive, compatível com S3), se está ativado e se tem a sessão iniciada. As suas definições e chaves nunca são devolvidas."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "Leia a visão geral da proteção"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "Indica se este site está protegido agora (um armazenamento com sessão iniciada e uma cópia de segurança com êxito nos últimos 7 dias) e, se não estiver, todos os motivos: nenhum armazenamento, armazenamento sem sessão iniciada, cópia de segurança nunca realizada, última cópia de segurança demasiado antiga, última cópia de segurança falhou. Também devolve a última cópia de segurança e a última com êxito, quantos armazenamentos estão prontos e se uma tarefa está em execução."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "Leia as definições da cópia de segurança"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "Devolve as definições da cópia de segurança: se os ficheiros do núcleo do WordPress estão incluídos, as pastas excluídas, o tamanho da parte do arquivo em MB, se o carregador de execução contínua está ativo e se os agentes de IA são permitidos. As chaves de armazenamento nunca são devolvidas."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Não foi possível ler o armazenamento das cópias de segurança: %s"

@@ -198,7 +198,7 @@ msgstr "%1$d ဖိုင်များကို %2$s သို့ ရေးပ
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "အရန်သိမ်းဆည်းမှုများ"
 
@@ -780,51 +780,51 @@ msgstr "ထိုသိုလှောင်ရာနေရာကို ဤဆ�
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Later တိုးမြှင့်အရန်သိမ်းဆည်းမှုများကို ဤအရာပေါ်တွင် တည်ဆောက်ထားသည်။ ၎င်းတို့ကို အရင်ပယ်ဖျက်ပါ။"
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "ထို ID ဖြင့် ဦးတည်ရာ မရှိပါ။ ကြည့်ရှုရန်: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "အသုံးပြုပုံ- wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "command line တွင် ကီးကို မထည့်ပါနှင့်။ ၎င်းကို STDIN ဖြင့် ပိုက်လိုင်းမှတစ်ဆင့် ပေးပို့ပါ သို့မဟုတ် --from-env ဖြင့် ပတ်ဝန်းကျင် ပြောင်းလဲနိုင်သောတန်ဖိုးကို သတ်မှတ်ပါ။"
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "ဦးတည်ရာ %2$s အတွက် %1$s ကို သိမ်းဆည်းပြီးပါပြီ- %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "ဦးတည်ရာ %2$s မှ %1$s ကို ဖယ်ရှားမလား။ အသစ်တစ်ခု မသတ်မှတ်မချင်း ၎င်းသို့ အရန်ကူးယူမှုများ ရပ်တန့်သွားပါမည်။"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "%1$s ကို ဦးတည်ရာ %2$s မှ ဖယ်ရှားလိုက်ပါပြီ။"
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "လုဒ်လုပ်ပေးသည့်အရာ နေရာတကျရှိနေပါပြီ။"
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "လုဒ်ဒါကို ဖယ်ရှားလိုက်ပါပြီ။"
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "အသုံးပြုပုံ- wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "ထိုပတ်ဝန်းကျင်ပြောင်းလဲနိုင်သောတန်ဖိုးကို မသတ်မှတ်ရသေးပါ သို့မဟုတ် ဗလာဖြစ်နေပါသည်။"
 
@@ -1600,40 +1600,56 @@ msgstr "အသုံးပြုသူလမ်းညွှန်- AI အေး�
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "ဆော့ဖ်ဝဲရေးသားသူ စာရွက်စာတမ်းများ- စွမ်းဆောင်ရည်များ၊ REST နှင့် MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "ဤဆိုက်၏ အရန်သိမ်းဆည်းမှုများ၊ လုပ်ဆောင်ဆဲ အရန်သိမ်းဆည်းမှုနှင့် အရန်သိမ်းဆည်းမှုများကို မည်သည့်နေရာတွင် သိမ်းဆည်းထားသည်ကို ဖတ်ရှုပါ။"
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "ဤဆိုက်၏ အရန်သိမ်းဆည်းမှုများ၊ ဖတ်ရှုရန်သာ- ဤနေရာရှိ မည်သည့်အရာကမျှ အရန်သိမ်းဆည်းမှုကို စတင်ခြင်း၊ ပြန်လည်ရယူခြင်း သို့မဟုတ် ဖျက်ပစ်ခြင်း မပြုလုပ်ပါ။"
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "အရန်သိမ်းဆည်းမှုများကို စာရင်းပြုစုပါ"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "ဤဆိုက် အသုံးပြုသည့် သိုလှောင်ခန်းထဲရှိ ပြီးပြည့်စုံသော အရန်သိမ်းဆည်းမှုတိုင်းကို အသစ်ဆုံးမှစ၍ စာရင်းပြုစုသည်- ၎င်းကို မည်သည့်အချိန်တွင် ပြုလုပ်ခဲ့သည်၊ ၎င်းတွင် အဘယ်အရာပါဝင်သည်၊ ၎င်း၏အရွယ်အစားနှင့် ၎င်းကို ကုဒ်ဝှက်ထားခြင်း ရှိမရှိ (fresh: true သည် ဆယ်မိနစ်စာရင်းအစား သိုလှောင်ခန်းကို ထပ်မံဖတ်ရှုသည်)။"
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "အရန်သိမ်းဆည်းမှု အခြေအနေကို ဖတ်ရှုပါ"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "လတ်တလော လုပ်ဆောင်နေသော အရန်သိမ်းဆည်းမှု၊ ပြန်လည်ရယူမှု သို့မဟုတ် ထည့်သွင်းမှု (အဆင့်နှင့် တိုးတက်မှု) နှင့် တစ်ခုစီ မည်သို့ပြီးဆုံးခဲ့သည်နှင့်အတူ နောက်ဆုံးပြီးစီးခဲ့သော လုပ်ငန်းများကို ပြန်ပေးသည်။"
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "အရန်သိမ်းဆည်းမှုများ သိမ်းဆည်းထားသည့်နေရာကို စာရင်းပြုစုပါ"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "ဤဆိုက်မှ အရန်သိမ်းဆည်းမည့် သိုလှောင်ခန်းကို စာရင်းပြုစုသည်- ၎င်း၏ အမည်၊ ၎င်း၏ အမျိုးအစား (Dropbox၊ Google Drive၊ S3-တွဲဖက်သုံးနိုင်သော)၊ ၎င်းကို ဖွင့်ထားခြင်း ရှိမရှိ နှင့် ၎င်းသို့ အကောင့်ဝင်ထားခြင်း ရှိမရှိ။ ၎င်း၏ ဆက်တင်များနှင့် သော့များကို မည်သည့်အခါမျှ ပြန်လည်မပေးပို့ပါ။"
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "အကာအကွယ်ဆိုင်ရာ ခြုံငုံသုံးသပ်ချက်ကို ဖတ်ရှုပါ"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "ဤဆိုက်ကို ယခု ကာကွယ်ထားခြင်း ရှိမရှိ (အကောင့်ဝင်ထားသော သိုလှောင်ခန်း နှင့် လွန်ခဲ့သော ၇ ရက်အတွင်း အောင်မြင်သော အရန်သိမ်းဆည်းမှု တစ်ခု) နှင့် မရှိပါက အကြောင်းရင်းအားလုံးကို ဖော်ပြသည်- သိုလှောင်ခန်း မရှိခြင်း၊ သိုလှောင်ခန်းသို့ အကောင့်မဝင်ထားခြင်း၊ ဘယ်သောအခါမျှ အရန်သိမ်းဆည်းမထားခြင်း၊ နောက်ဆုံး အရန်သိမ်းဆည်းမှုသည် ဟောင်းလွန်းနေခြင်း၊ နောက်ဆုံး အရန်သိမ်းဆည်းမှု မအောင်မြင်ခြင်း။ ထို့အပြင် နောက်ဆုံးနှင့် နောက်ဆုံး အောင်မြင်သော အရန်သိမ်းဆည်းမှု၊ အဆင်သင့်ဖြစ်နေသော သိုလှောင်ခန်း မည်မျှရှိသည်နှင့် လုပ်ဆောင်ချက်တစ်ခု လည်ပတ်နေခြင်း ရှိမရှိတို့ကိုလည်း ပြန်ပေးသည်။"
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "အရန်သိမ်းဆည်းမှု ဆက်တင်များကို ဖတ်ရန်"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "အရန်သိမ်းဆည်းမှု ဆက်တင်များကို ပြန်ပေးသည်- WordPress ပင်မဖိုင်များ ပါဝင်ခြင်း ရှိ၊ မရှိ၊ ချန်လှပ်ထားသော ဖိုဒါများ၊ MB ဖြင့် မှတ်တမ်းအစိတ်အပိုင်း အရွယ်အစား၊ ဆက်လက်လည်ပတ်စေသော လုဒ်ဒါ ဖွင့်ထားခြင်း ရှိ၊ မရှိနှင့် AI အေးဂျင့်များကို ခွင့်ပြုထားခြင်း ရှိ၊ မရှိ။ သိုလှောင်ခန်း ကီးများကို မည်သည့်အခါမျှ ပြန်ပေးမည်မဟုတ်ပါ။"
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "အရန်သိမ်းဆည်းမှု သိုလှောင်ခန်းကို ဖတ်၍မရပါ- %s"

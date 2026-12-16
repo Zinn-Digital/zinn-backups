@@ -198,7 +198,7 @@ msgstr "%1$d개 파일이 %2$s에 쓰여졌습니다"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "백업"
 
@@ -780,51 +780,51 @@ msgstr "해당 저장 위치는 더 이상 이 사이트에 저장되지 않습�
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Later 증분 백업은 이 백업을 기반으로 작성되었습니다. 먼저 해당 백업을 삭제하십시오."
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "해당 ID를 가진 대상이 없습니다. 다음을 참조하세요: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "사용법: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "명령줄에 키를 입력하지 마십시오. STDIN을 통해 전달하거나 --from-env를 사용하여 환경 변수를 지정하십시오."
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "대상 %2$s에 대한 %1$s을(를) 저장했습니다: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "%2$s 대상에서 %1$s을(를) 제거하시겠습니까? 새 대상이 설정될 때까지 해당 대상에 대한 백업이 중지됩니다."
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "대상 %2$s에서 %1$s을(를) 삭제했습니다."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "로더가 제자리에 있습니다."
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "로더가 제거되었습니다."
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "사용법: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "해당 환경 변수가 설정되지 않았거나 비어 있습니다."
 
@@ -1600,40 +1600,56 @@ msgstr "사용자 가이드: AI 에이전트 및 MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "개발자 문서: 기능, REST 및 MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "이 사이트의 백업, 진행 중인 백업 및 백업이 저장되는 위치를 읽습니다."
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "이 사이트의 백업, 읽기 전용: 이곳에서는 백업을 시작, 복원 또는 삭제하지 않습니다."
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "백업 나열"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "이 사이트에서 사용하는 저장 공간의 모든 전체 백업을 최신순으로 나열합니다: 생성 시간, 포함된 내용, 크기 및 암호화 여부 (fresh: true는 10분 목록 대신 저장 공간을 다시 읽습니다)."
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "백업 상태 읽기"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "현재 실행 중인 백업, 복원 또는 가져오기(단계 및 진행 상황)와 가장 최근에 완료된 작업 및 각 작업의 종료 상태를 반환합니다."
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "백업이 저장된 위치 나열"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "이 사이트가 백업하는 저장 공간을 나열합니다: 이름, 종류(Dropbox, Google Drive, S3 호환), 켜져 있는지 여부 및 로그인되어 있는지 여부. 설정과 키는 절대 반환되지 않습니다."
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "보호 개요 읽기"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "이 사이트가 현재 보호되고 있는지(로그인된 저장 공간 및 지난 7일 이내의 성공적인 백업) 여부를 나타내며, 보호되지 않는 경우 모든 이유(저장 공간 없음, 저장 공간에 로그인되지 않음, 백업된 적 없음, 마지막 백업이 너무 오래됨, 마지막 백업 실패)를 표시합니다. 또한 최근 백업 및 최근 성공한 백업, 준비된 저장 공간 수, 작업 실행 여부도 반환합니다."
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "백업 설정 읽기"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "백업 설정을 반환합니다: WordPress 핵심 파일 포함 여부, 제외된 폴더, 아카이브 파트 크기(MB), 계속 실행 로더 활성화 여부, AI 에이전트 허용 여부. 저장 공간 키는 절대 반환되지 않습니다."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "백업 저장 공간을 읽을 수 없습니다: %s"

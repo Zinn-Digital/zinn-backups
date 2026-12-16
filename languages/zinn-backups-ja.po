@@ -198,7 +198,7 @@ msgstr "%1$d 個のファイルが %2$s に書き込まれました"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:57
+#: includes/mcp/class-abilities.php:58
 msgid "Backups"
 msgstr "バックアップ"
 
@@ -780,51 +780,51 @@ msgstr "その保存先はこのサイトに保存されていません。"
 msgid "Later incremental backups are built on this one. Delete those first."
 msgstr "Later 増分バックアップはこのバックアップに基づいて作成されています。先にそれらを削除してください。"
 
-#: includes/class-cli.php:313
+#: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
 #: includes/class-settings.php:247
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "その ID の宛先はありません。次を参照してください: wp zinn-backups destination list"
 
-#: includes/class-cli.php:391
+#: includes/class-cli.php:393
 msgid "Use: wp zinn-backups key set|get|remove [<name>]"
 msgstr "使用法: wp zinn-backups key set|get|remove [<name>]"
 
-#: includes/class-cli.php:395
+#: includes/class-cli.php:397
 msgid "Do not put a key on the command line. Pipe it in on STDIN, or name an environment variable with --from-env."
 msgstr "コマンドラインにキーを入力しないでください。STDIN 経由でパイプするか、--from-env で環境変数を指定してください。"
 
 #. translators: 1: key name, 2: destination id, 3: the key with all but its last characters hidden.
-#: includes/class-cli.php:414
+#: includes/class-cli.php:416
 #, php-format
 msgid "Saved %1$s for destination %2$s: %3$s"
 msgstr "宛先 %2$s の %1$s を保存しました: %3$s"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:420
+#: includes/class-cli.php:422
 #, php-format
 msgid "Remove %1$s from destination %2$s? Backups to it stop until a new one is set."
 msgstr "送信先 %2$s から %1$s を削除しますか ?新しい送信先が設定されるまで、そこへのバックアップは停止します。"
 
 #. translators: 1: key name, 2: destination id.
-#: includes/class-cli.php:425
+#: includes/class-cli.php:427
 #, php-format
 msgid "Removed %1$s from destination %2$s."
 msgstr "送信先 %2$s から %1$s を削除しました。"
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is in place."
 msgstr "ローダーは配置されています。"
 
-#: includes/class-cli.php:469
+#: includes/class-cli.php:471
 msgid "The loader is removed."
 msgstr "ローダーが削除されました。"
 
-#: includes/class-cli.php:497
+#: includes/class-cli.php:499
 msgid "Use: wp zinn-backups loader status|install|remove"
 msgstr "使用法: wp zinn-backups loader status|install|remove"
 
-#: includes/class-cli.php:515
+#: includes/class-cli.php:517
 msgid "That environment variable is not set or is empty."
 msgstr "その環境変数が設定されていないか、空です。"
 
@@ -1600,40 +1600,56 @@ msgstr "ユーザーガイド: AI エージェントと MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "開発者向けドキュメント: アビリティ、REST、MCP"
 
-#: includes/mcp/class-abilities.php:52
+#: includes/mcp/class-abilities.php:53
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "このサイトのバックアップ、進行中のバックアップ、バックアップの保存場所を読み取ります。"
 
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:59
 msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
 msgstr "このサイトのバックアップ、読み取り専用: ここにあるものはバックアップの開始、復元、または削除を行いません。"
 
-#: includes/mcp/class-abilities.php:88
+#: includes/mcp/class-abilities.php:89
 msgid "List the backups"
 msgstr "バックアップを一覧表示"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:90
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "このサイトが使用しているストレージ内のすべての完全なバックアップを新しい順に一覧表示します: 作成日時、含まれる内容、サイズ、暗号化の有無 (fresh: true は10分間のリストではなくストレージを再度読み込みます)。"
 
-#: includes/mcp/class-abilities.php:98
+#: includes/mcp/class-abilities.php:99
 msgid "Read the backup status"
 msgstr "バックアップの状態を読み取る"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:100
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "現在実行中のバックアップ、復元、またはインポート (ステージと進行状況)、および最後に完了したジョブとそれぞれの終了状態を返します。"
 
-#: includes/mcp/class-abilities.php:104
+#: includes/mcp/class-abilities.php:105
 msgid "List where backups are stored"
 msgstr "バックアップの保存場所を一覧表示"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:106
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "このサイトのバックアップ先であるストレージを一覧表示します: その名前、種類 (Dropbox、Google Drive、S3 互換)、有効になっているかどうか、サインインしているかどうか。その設定とキーが返されることはありません。"
 
+#: includes/mcp/class-abilities.php:111
+msgid "Read the protection overview"
+msgstr "保護の概要を読む"
+
+#: includes/mcp/class-abilities.php:112
+msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
+msgstr "このサイトが現在保護されているか (過去7日間にサインイン済みのストレージと成功したバックアップがあるか)、保護されていない場合はそのすべての理由 (ストレージがない、ストレージにサインインしていない、バックアップが一度も作成されていない、最後のバックアップが古すぎる、最後のバックアップが失敗した) を示します。また、最新および最新の成功したバックアップ、準備ができているストレージの数、ジョブが実行中かどうかも返します。"
+
+#: includes/mcp/class-abilities.php:117
+msgid "Read the backup settings"
+msgstr "バックアップ設定を読む"
+
+#: includes/mcp/class-abilities.php:118
+msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
+msgstr "バックアップ設定を返します: WordPress コアファイルが含まれているか、除外されたフォルダー、アーカイブのパートサイズ (MB)、キープランニングローダーがオンになっているか、AI エージェントが許可されているか。ストレージキーが返されることはありません。"
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:148
+#: includes/mcp/class-abilities.php:161
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "バックアップストレージを読み取ることができませんでした: %s"

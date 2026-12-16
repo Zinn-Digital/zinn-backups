@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,10 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.3.0 =
+* AI agents (MCP): two new read-only abilities. "Read the protection overview" says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and names every reason it is not. "Read the backup settings" returns the backup settings; storage keys are never returned.
+* WP-CLI: wp zinn-backups overview prints the same overview and exits 1 when the site is not protected, so a monitor can run it. wp zinn-backups settings get|set reads and changes the backup settings; only the options you give change, and a mistyped value is refused.
 
 = 1.2.0 =
 * New: a Zinn® Backups section on Tools > Site Health > Info (and so in "Copy site info to clipboard"): where your backups go (each destination's name, kind, switched on, ready), the last backup and the last successful one, whether one is running, the keep-running loader and the AI agent setting. No key, password or file path is ever shown, and everything but the version stays out of a copy made for WordPress.org support.
