@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -640,7 +641,8 @@ msgid "Size of each part (MB)"
 msgstr "ຂະໜາດຂອງແຕ່ລະສ່ວນ (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ສືບຕໍ່ສຳຮອງຂໍ້ມູນໄວ້ເມື່ອປລັກອິນຖືກປິດ"
 
@@ -952,86 +954,86 @@ msgstr "ສຳເນົາລະຫັດຕົວໂຫລດລົງໃນໄ
 msgid "The loader could not be removed."
 msgstr "ບໍ່ສາມາດລຶບຕົວໂຫລດໄດ້."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups ສາມາດຮັກສາການສຳຮອງຂໍ້ມູນ ຫຼື ການກູ້ຄືນທີ່ກຳລັງດຳເນີນຢູ່, ແລະ ຄຳສັ່ງ WP-CLI ຂອງມັນ ໃຫ້ເຮັດວຽກຕໍ່ໄປໄດ້ ເຖິງແມ່ນວ່າປລັກອິນຈະຖືກປິດໄວ້ກໍຕາມ. ມັນເຮັດສິ່ງນີ້ໄດ້ດ້ວຍຕົວໂຫລດຂະໜາດນ້ອຍທີ່ທ່ານສຳເນົາໃສ່ໃນໂຟນເດີປລັກອິນ must-use; ໜ້າການຕັ້ງຄ່າຈະສະແດງລະຫັດ."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "ບໍ່, ຂອບໃຈ"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ຈັດການການສຳຮອງຂໍ້ມູນ."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups ຖືກປິດໄວ້, ແຕ່ຕົວໂຫລດຂອງມັນຢູ່ໃນໂຟນເດີປລັກອິນ must-use ຍັງຄົງຮັກສາການສຳຮອງຂໍ້ມູນ ຫຼື ການກູ້ຄືນທີ່ກຳລັງດຳເນີນຢູ່, ພ້ອມທັງຄຳສັ່ງ WP-CLI ຂອງມັນ, ໃຫ້ເຮັດວຽກຕໍ່ໄປ."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "ຢຸດການເຮັດວຽກຂອງມັນຢູ່ໃນພື້ນຫຼັງ"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "ໝາຍຕິກໃສ່ຫ້ອງເພື່ອຢືນຢັນວ່າການກູ້ຄືນຈະປ່ຽນແທນໄຟລ໌ ແລະ ຖານຂໍ້ມູນຂອງເວັບໄຊນີ້."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "ບັນທຶກປາຍທາງກ່ອນ."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "ເຊື່ອມຕໍ່ແລ້ວ: ໄຟລ໌ທົດສອບຖືກຂຽນ ແລະ ລຶບອອກແລ້ວ."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ກະລຸນາປ້ອນຄີແອັບຂອງ Dropbox ແອັບຂອງທ່ານກ່ອນ (ເບິ່ງຂັ້ນຕອນຢູ່ຂ້າງແບບຟອມ)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "ບ່ອນຈັດເກັບຂໍ້ມູນປະເພດນີ້ບໍ່ໄດ້ເຂົ້າສູ່ລະບົບ."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "ໝົດເວລາເຂົ້າສູ່ລະບົບແລ້ວ. ກະລຸນາກົດ ເຊື່ອມຕໍ່ ອີກຄັ້ງ."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox ເຊື່ອມຕໍ່ແລ້ວ."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "ບັນທຶກການຕັ້ງຄ່າແລ້ວ. ຕົວໂຫຼດພື້ນຫຼັງ: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "ບັນທຶກການຕັ້ງຄ່າແລ້ວ."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "ການສຳຮອງຂໍ້ມູນ, ການກູ້ຄືນ ຫຼື ການນຳເຂົ້າອື່ນກຳລັງເຮັດວຽກຢູ່. ລໍຖ້າໃຫ້ມັນສຳເລັດ, ຫຼື ຍົກເລີກມັນ."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "ການອັບໂຫຼດບໍ່ໄດ້ເລີ່ມຕົ້ນຢ່າງຖືກຕ້ອງ. ກະລຸນາເລີ່ມຕົ້ນໃໝ່."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "ສ່ວນຂໍ້ມູນບໍ່ມາຮອດ. ເຊີບເວີຂອງທ່ານອາດຈະຈຳກັດຂະໜາດການອັບໂຫຼດ; ກະລຸນາລອງໃໝ່ອີກຄັ້ງ."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "ໝາຍຕິກໃສ່ຫ້ອງເພື່ອຢືນຢັນວ່າການນຳເຂົ້າຈະປ່ຽນແທນເນື້ອຫາ ແລະ ຖານຂໍ້ມູນຂອງເວັບໄຊນີ້."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "ເລືອກບ່ອນຈັດເກັບຂໍ້ມູນເພື່ອຕື່ມເຂົ້າ: ອັບໂຫຼດມັນ, ວາງລິ້ງ, ຫຼື ເລືອກອັນໜຶ່ງຈາກໂຟນເດີຕື່ມເຂົ້າ."
 
@@ -1228,6 +1230,99 @@ msgstr "ຍົກເລີກແລ້ວ."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ການສຳຮອງຂໍ້ມູນຈະໄປຍັງບ່ອນເກັບຂໍ້ມູນດຽວ. ແກ້ໄຂ ຫຼື ລຶບອັນທີ່ທ່ານມີເພື່ອໃຊ້ອັນອື່ນ."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "ແມ່ນ"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "ບໍ່"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "ລຸ້ນ"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "ບໍ່ມີຊື່"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "ເປີດຢູ່"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "ປິດຢູ່"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "ພ້ອມແລ້ວ"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "ບໍ່ພ້ອມ (ຕ້ອງການການເຊື່ອມຕໍ່)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "ປາຍທາງການສຳຮອງຂໍ້ມູນ"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "ບໍ່ມີ: ການສຳຮອງຂໍ້ມູນຈະຢູ່ເທິງເຊີບເວີນີ້ເທົ່ານັ້ນ"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "ການສຳຮອງຂໍ້ມູນຫຼ້າສຸດ"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "ຍັງບໍ່ມີເທື່ອ"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "ການສຳຮອງຂໍ້ມູນທີ່ສຳເລັດຫຼ້າສຸດ"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "ການສຳຮອງຂໍ້ມູນ ຫຼື ການກູ້ຄືນກຳລັງເຮັດວຽກຢູ່"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (ຕິດຕັ້ງຕົວໂຫຼດແລ້ວ: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "ຄວາມສາມາດຂອງຕົວແທນ AI (MCP) ແບບອ່ານຢ່າງດຽວ"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "ບ່ອນທີ່ການສຳຮອງຂໍ້ມູນຂອງເວັບໄຊນີ້ໄປ ແລະ ເວລາທີ່ການສຳຮອງຂໍ້ມູນຫຼ້າສຸດໄດ້ເຮັດວຽກ. ບໍ່ມີຄີ ຫຼື ລະຫັດຜ່ານໃດໆ ຖືກສະແດງຢູ່ນີ້."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "ສຳເລັດແລ້ວ"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "ຫຼົ້ມເຫຼວ"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "ຍົກເລີກແລ້ວ"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "ກຳລັງເຮັດວຽກ"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

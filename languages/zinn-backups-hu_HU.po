@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Az egyes részek mérete (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Biztonsági mentések futtatása a bővítmény kikapcsolt állapotában is"
 
@@ -959,86 +961,86 @@ msgstr "Másolja a betöltő kódját egy új fájlba itt: %s (a beállítások 
 msgid "The loader could not be removed."
 msgstr "A betöltőt nem sikerült eltávolítani."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "A Zinn® Backups képes működésben tartani a folyamatban lévő biztonsági mentést vagy visszaállítást, valamint a hozzá tartozó WP-CLI parancsokat még akkor is, ha a bővítmény ki van kapcsolva. Ezt egy kisméretű betöltővel éri el, amelyet a must-use bővítmények mappájába kell másolni; a beállítások oldalon látható a kód."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Nem, köszönöm"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "A biztonsági mentések kezelése nem engedélyezett."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "A Zinn® Backups ki van kapcsolva, de a must-use beépülő modulok mappájában lévő betöltője biztosítja a folyamatban lévő biztonsági mentések vagy visszaállítások, valamint a hozzá tartozó WP-CLI-parancsok zavartalan működését."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "A háttérben való futás leállítása"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "A négyzet bejelölésével megerősíthető, hogy a visszaállítás felülírja a webhely fájljait és adatbázisát."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Előbb a cél mentése szükséges."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Csatlakozva: a tesztfájl kiírásra és törlésre került."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Először adja meg a Dropbox alkalmazás alkalmazáskulcsát (lásd az űrlap melletti lépéseket)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Ez a fajta tárhely nem jelentkezik be."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "A bejelentkezés lejárt. Nyomja meg újra a Csatlakozás gombot."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "A Dropbox csatlakoztatva van."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Beállítások mentve. A háttérbeli betöltő: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Beállítások elmentve."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Egy másik biztonsági mentés, visszaállítás vagy importálás van folyamatban. Várjon, amíg befejeződik, vagy szakítsa meg a folyamatot."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "A feltöltés nem indult el megfelelően. Próbálja újra a kezdéstől."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "A darab nem érkezett meg. A szerver korlátozhatja a feltöltési méretet; próbálja meg újra."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Jelölje be a négyzetet annak megerősítéséhez, hogy az importálás felülírja a webhely tartalmát és adatbázisát."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Archívum kiválasztása az importáláshoz: feltöltés, hivatkozás beillesztése vagy választás az importálási mappából."
 
@@ -1236,6 +1238,99 @@ msgstr "Törölve."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "A biztonsági mentések egyetlen tárhelycélra kerülnek. Másik használatához szerkeszteni vagy törölni kell a meglévőt."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Igen"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Nem"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Verzió"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Névtelen"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "bekapcsolva"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "kikapcsolva"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Kész"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "nem áll készen (csatlakoztatást igényel)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Biztonsági mentés célhelyei"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Nincs: a biztonsági mentések csak ezen a kiszolgálón maradnak"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Legutóbbi biztonsági mentés"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Még nincs"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Utolsó sikeres biztonsági mentés"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Biztonsági mentés vagy visszaállítás van folyamatban"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (betöltő telepítve: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Csak olvasható MI-ügynök (MCP) képességek"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Hová kerülnek ennek a webhelynek a biztonsági mentései, és mikor futott le a legutóbbi. Kulcsok vagy jelszavak itt soha nem jelennek meg."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Befejezve"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Sikertelen"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Törölve"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Fut"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

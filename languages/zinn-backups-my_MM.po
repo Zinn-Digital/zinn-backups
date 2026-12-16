@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -640,7 +641,8 @@ msgid "Size of each part (MB)"
 msgstr "အပိုင်းတစ်ခုစီ၏ အရွယ်အစား (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ပလပ်အင်ကို ပိတ်ထားချိန်တွင်လည်း အရန်သိမ်းဆည်းမှုများကို ဆက်လက်လုပ်ဆောင်ပါ"
 
@@ -952,86 +954,86 @@ msgstr "လုဒ်ဒါကုဒ်ကို %s ရှိ ဖိုင်အ�
 msgid "The loader could not be removed."
 msgstr "လုဒ်ဒါကို ဖယ်ရှား၍ မရပါ။"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "ပလပ်အင်ကို ပိတ်ထားလျှင်ပင် Zinn® Backups သည် လုပ်ဆောင်နေဆဲဖြစ်သော အရန်သိမ်းဆည်းမှု သို့မဟုတ် ပြန်လည်ရယူမှုနှင့် ၎င်း၏ WP-CLI ညွှန်ကြားချက်များကို ဆက်လက်အလုပ်လုပ်စေနိုင်ပါသည်။ ၎င်းကို သင်သည် must-use ပလပ်အင်များဖိုဒါထဲသို့ ကူးယူထည့်သွင်းရသည့် လိုဒါအသေးစားလေးဖြင့် ပြုလုပ်ပေးထားပြီး ဆက်တင်များစာမျက်နှာတွင် ကုဒ်ကို ပြသထားပါသည်။"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "မလုပ်ပါ၊ ကျေးဇူးတင်ပါသည်"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "သင့်တွင် အရန်သိမ်းဆည်းမှုများကို စီမံခန့်ခွဲရန် ခွင့်ပြုချက်မရှိပါ။"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups ကို ပိတ်ထားသော်လည်း must-use ပလဂ်အင်များ ဖိုဒါထဲရှိ ၎င်း၏ လုဒ်ဒါက လုပ်ဆောင်ဆဲဖြစ်သော မည်သည့် အရန်သိမ်းဆည်းမှု သို့မဟုတ် ပြန်လည်ရယူမှုကိုမဆို ဆက်လက်အလုပ်လုပ်စေပြီး ၎င်း၏ WP-CLI ညွှန်ကြားချက်များကိုလည်း ဆက်လက်အလုပ်လုပ်စေပါသည်။"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "နောက်ခံတွင် အလုပ်လုပ်နေခြင်းကို ရပ်တန့်ပါ"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "ပြန်လည်ရယူခြင်းသည် ဤဝဘ်ဆိုက်၏ ဖိုင်များနှင့် ဒေတာဘေ့စ်ကို အစားထိုးမည်ဖြစ်ကြောင်း အတည်ပြုရန် အကွက်ကို အမှန်ခြစ်ပါ။"
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "ဦးစွာ ဦးတည်ရာကို သိမ်းဆည်းပါ။"
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "ချိတ်ဆက်ပြီးပါပြီ- စမ်းသပ်ဖိုင်တစ်ခုကို ရေးသားပြီး ဖယ်ရှားခဲ့သည်။"
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ပထမဦးစွာ သင်၏ Dropbox အက်ပ်၏ အက်ပ်ကီးကို ထည့်ပါ (ဖောင်ဘေးရှိ အဆင့်များကို ကြည့်ပါ)။"
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "ဤကဲ့သို့သော သိုလှောင်မှုသည် အကောင့်သို့ မဝင်ရောက်ပါ။"
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "အကောင့်ဝင်ရောက်မှု သက်တမ်းကုန်ဆုံးသွားပါပြီ။ ချိတ်ဆက်ရန် ကို ထပ်မံနှိပ်ပါ။"
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox ကို ချိတ်ဆက်ထားသည်။"
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "ဆက်တင်များကို သိမ်းဆည်းပြီးပါပြီ။ နောက်ခံဖွင့်စနစ်- %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "ဆက်တင်များကို သိမ်းဆည်းပြီးပါပြီ။"
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "အခြား အရန်သိမ်းဆည်းမှု၊ ပြန်လည်ရယူမှု သို့မဟုတ် ထည့်သွင်းမှု လုပ်ဆောင်နေပါသည်။ ၎င်းပြီးဆုံးသည်အထိ စောင့်ပါ သို့မဟုတ် ၎င်းကို ပယ်ဖျက်ပါ။"
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "အပ်လုဒ်တင်ခြင်း ကောင်းမွန်စွာ မစတင်ခဲ့ပါ။ ထပ်မံစတင်ပါ။"
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "အပိုင်းအစ မရောက်ရှိပါ။ သင့်ဆာဗာသည် အပ်လုဒ်အရွယ်အစားများကို ကန့်သတ်ထားနိုင်သည်၊ ထပ်မံကြိုးစားပါ။"
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "တင်သွင်းမှုသည် ဤဆိုဒ်၏ အကြောင်းအရာနှင့် ဒေတာဘေ့စ်ကို အစားထိုးမည်ဖြစ်ကြောင်း အတည်ပြုရန် အကွက်ကို အမှန်ခြစ်ပါ။"
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "တင်သွင်းရန် မော်ကွန်းတိုက်တစ်ခုကို ရွေးချယ်ပါ- ၎င်းကို တင်ပါ၊ လင့်ခ်တစ်ခုကို ကူးထည့်ပါ၊ သို့မဟုတ် တင်သွင်းမှုဖိုင်တွဲမှ တစ်ခုကို ရွေးပါ။"
 
@@ -1228,6 +1230,99 @@ msgstr "ပယ်ဖျက်ပြီးပါပြီ။"
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "အရန်သိမ်းဆည်းမှုများသည် သိုလှောင်ရာနေရာတစ်ခုတည်းသို့ ရောက်ရှိပါသည်။ အခြားတစ်ခုကို အသုံးပြုရန် သင့်တွင်ရှိသောအရာကို တည်းဖြတ်ပါ သို့မဟုတ် ဖယ်ရှားပါ။"
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "ဟုတ်ကဲ့"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "မဟုတ်ပါ"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "ဗားရှင်း"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "အမည်မရှိ"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "ဖွင့်ထားသည်"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "ပိတ်ထားသည်"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "အဆင်သင့်ဖြစ်ပါပြီ"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "အဆင်သင့်မဖြစ်သေးပါ (ချိတ်ဆက်ရန် လိုအပ်သည်)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "အရန်သိမ်းဆည်းမှု ပန်းတိုင်များ"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "မရှိပါ- အရန်သိမ်းဆည်းမှုများသည် ဤဆာဗာတွင်သာ ကျန်ရှိပါမည်"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "နောက်ဆုံး အရန်သိမ်းဆည်းမှု"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "မရှိသေးပါ"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "နောက်ဆုံး အောင်မြင်သော အရန်သိမ်းဆည်းမှု"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "အရန်သိမ်းဆည်းမှု သို့မဟုတ် ပြန်လည်ရယူမှုတစ်ခု လုပ်ဆောင်နေပါသည်"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (လုဒ်ဒါ ထည့်သွင်းပြီး- %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "ဖတ်ရန်အတွက်သာဖြစ်သော AI အေးဂျင့် (MCP) စွမ်းဆောင်ရည်များ"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "ဤဆိုက်၏ အရန်သိမ်းဆည်းမှုများ မည်သည့်နေရာသို့ ရောက်ရှိသွားပြီး နောက်ဆုံးအကြိမ်ကို မည်သည့်အချိန်တွင် လုပ်ဆောင်ခဲ့သည်။ မည်သည့်ကီးများ သို့မဟုတ် စကားဝှက်များကိုမျှ ဤနေရာတွင် ဘယ်တော့မှ ပြသမထားပါ။"
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "ပြီးစီးပါပြီ"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "မအောင်မြင်ပါ"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "ပယ်ဖျက်ပြီး"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "လည်ပတ်နေသည်"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

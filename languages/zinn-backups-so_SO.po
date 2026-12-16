@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Cabirka qayb kasta (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Sii wad kaydinta xogta marka furaha la damiyo"
 
@@ -959,86 +961,86 @@ msgstr "Ku koobiyeey koodhka rariyaha gal cusub oo ku yaalla %s (bogga dejinta a
 msgid "The loader could not be removed."
 msgstr "Soo-dejiyaha lama saari karin."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups waxay sii wadi kartaa kaydinta ama soo celinta socota, iyo amarradeeda WP-CLI, inay shaqeeyaan xitaa haddii furaha la demiyo. Waxay tan ku samaysaa soo-raris yar oo aad ku koobiyayso galka furayaasha must-use; bogga habaynta ayaa muujinaya koodka."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Maya, mahadsanid"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Laguma oggola inaad maamusho koobiyada kaydka ah."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups waa la damiyay, laakiin raraha ku jira faylka must-use plugins wuxuu ka dhigayaa mid shaqaynaya kayd kasta ama soo celin kasta oo socota, iyo sidoo kale amarradiisa WP-CLI."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Jooji inay gadaal ka socoto"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Calaamadee sanduuqa si aad u xaqiijiso in dib-u-soo-celintu ay beddelayso faylasha iyo xog-ururinta boggan."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Marka hore kaydi halka loo socdo."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Waa ku xidhan yahay: fayl tijaabo ah ayaa la qoray oo meesha laga saaray."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Marka hore geli furaha app-ka ee Dropbox-kaaga (eeg tillaabooyinka ku xiga foomka)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Kaydkan noocan ah ma galo."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Galitaanku wuu dhacay. Mar kale riix Ku xidh."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox waa ku xiran yahay."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Habsocodka waa la keydiyay. Xamuuliyaha gadaal ka shaqeeya: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Habsocodka waa la keydiyay."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Kayd kale, soo celin ama soo dejin ayaa socota. Sug inta ay ka dhammaanayso, ama jooji."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Soo-gelintu si sax ah uma bilaaban. Dib u bilow."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Qaybtu ma soo gaarin. Seerfarkaagu waxa laga yaabaa inuu xaddido cabbirka soo gelinta; mar kale isku day."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Calaamadee sanduuqa si aad u xaqiijiso in soo dejintu beddelayso nuxurka iyo xog-ururinta boggan."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Dooro kayd aad soo dejiso: soo geli, dheji xiriiriye, ama mid ka dooro galka soo dejinta."
 
@@ -1236,6 +1238,99 @@ msgstr "Waa la joojiyay."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Koobiyada kaydka ah waxay aadaan hal meel oo kaydin ah. Wax ka beddel ama ka saar kan aad haysato si aad mid kale u isticmaasho."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Haa"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Maya"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Nooc"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Aan magac lahayn"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "furantahay"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "damiye"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Diyaar"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "diyaar ma aha (waxay u baahan tahay isku xirid)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Goobaha kaydinta xogta"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Midna: koobiyada kaydka ah waxay ku harayaan seerfarkan kaliya"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Kaydinta xogta ee ugu dambaysay"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Weli ma jiraan"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Kaydinta xogta ee ugu dambaysay ee guulaysatay"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Kaydinta xogta ama soo celinta ayaa socota"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (rariyaha waa la rakibay: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Awoodaha wakiilka AI (MCP) ee aqrinta kaliya ah"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Halka ay koobiyada kaydka ah ee boggan tagaan iyo goorta la sameeyay kii ugu dambeeyay. Furayaal ama ereyo-sir ah laguma soo bandhigo halkan."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Dhammaaday"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Wuu fashilmay"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "La baajiyay"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Shaqeynaya"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

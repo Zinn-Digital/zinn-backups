@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -646,7 +647,8 @@ msgid "Size of each part (MB)"
 msgstr "Rozmiar każdej części (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Twórz kopie zapasowe nawet wtedy, gdy wtyczka jest wyłączona"
 
@@ -966,86 +968,86 @@ msgstr "Skopiuj kod loadera do nowego pliku w %s (strona ustawień go wyświetla
 msgid "The loader could not be removed."
 msgstr "Nie udało się usunąć loadera."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups może podtrzymać trwające tworzenie kopii zapasowej lub przywracanie, a także polecenia WP-CLI, nawet jeśli wtyczka zostanie wyłączona. Robi to za pomocą małego pliku ładującego, który kopiujesz do folderu wtyczek must-use; strona ustawień wyświetla ten kod."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Nie, dziękuję"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Nie masz uprawnień do zarządzania kopiami zapasowymi."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups jest wyłączony, ale jego moduł ładujący w folderze wtyczek must-use utrzymuje działanie wszelkich trwających kopii zapasowych lub przywracania danych, a także jego poleceń WP-CLI."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Zatrzymaj działanie w tle"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Zaznacz pole, aby potwierdzić, że przywrócenie zastąpi pliki i bazę danych tej witryny."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Najpierw zapisz miejsce docelowe."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Połączono: plik testowy został zapisany i usunięty."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Wprowadź najpierw klucz aplikacji Dropbox (zobacz kroki obok formularza)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Ten rodzaj pamięci masowej nie loguje się."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Logowanie wygasło. Naciśnij ponownie Połącz."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox jest połączony."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Ustawienia zapisane. Wczytywanie w tle: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Ustawienia zapisane."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Inna kopia zapasowa, przywracanie lub importowanie jest w toku. Poczekaj, aż się zakończy, lub anuluj operację."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Przesyłanie nie rozpoczęło się poprawnie. Zacznij od nowa."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Fragment nie dotarł. Twój serwer może ograniczać rozmiar przesyłanych plików; spróbuj ponownie."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Zaznacz to pole, aby potwierdzić, że import zastąpi zawartość i bazę danych tej witryny."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Wybierz archiwum do zaimportowania: prześlij je, wklej link lub wybierz plik z folderu importu."
 
@@ -1244,6 +1246,99 @@ msgstr "Anulowano."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Kopie zapasowe trafiają do jednego miejsca docelowego. Edytuj lub usuń istniejące, aby użyć innego."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Tak"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Nie"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Wersja"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Bez nazwy"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "włączone"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "wyłączone"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Gotowe"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "niegotowe (wymaga połączenia)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Miejsca docelowe kopii zapasowej"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Brak: kopie zapasowe pozostają tylko na tym serwerze"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Ostatnia kopia zapasowa"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Jeszcze brak"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Ostatnia udana kopia zapasowa"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Trwa tworzenie kopii zapasowej lub przywracanie"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (program ładujący zainstalowany: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Możliwości agenta AI (MCP) tylko do odczytu"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Gdzie trafiają kopie zapasowe tej witryny i kiedy została uruchomiona ostatnia. Żadne klucze ani hasła nigdy nie są tutaj wyświetlane."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Ukończono"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Nie powiodło się"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Anulowano"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Uruchomiono"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

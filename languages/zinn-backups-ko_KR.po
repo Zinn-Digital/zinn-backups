@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -640,7 +641,8 @@ msgid "Size of each part (MB)"
 msgstr "각 부분의 크기(MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "플러그인이 꺼져 있을 때도 백업 계속 실행"
 
@@ -952,86 +954,86 @@ msgstr "%s 위치의 새 파일에 로더 코드를 복사하세요(설정 페�
 msgid "The loader could not be removed."
 msgstr "로더를 제거할 수 없습니다."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups는 플러그인이 꺼져 있어도 진행 중인 백업 또는 복원과 해당 WP-CLI 명령이 계속 작동하도록 유지할 수 있습니다. 이는 must-use 플러그인 폴더에 복사하는 작은 로더를 통해 수행되며, 설정 페이지에 코드가 표시됩니다."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "아니요, 괜찮습니다"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "백업을 관리할 권한이 없습니다."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups가 꺼져 있지만, must-use 플러그인 폴더에 있는 로더 덕분에 진행 중인 백업 또는 복원 작업과 해당 WP-CLI 명령이 계속 작동합니다."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "백그라운드에서 실행되지 않도록 중지"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "복원 시 이 사이트의 파일과 데이터베이스가 대체됨을 확인하려면 확인란을 선택하세요."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "대상을 먼저 저장하세요."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "연결됨: 테스트 파일이 작성된 후 삭제되었습니다."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "먼저 Dropbox 앱의 앱 키를 입력하세요(양식 옆의 단계 참조)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "이러한 유형의 스토리지는 로그인하지 않습니다."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "로그인 시간이 만료되었습니다. 다시 연결을 누르세요."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox가 연결되었습니다."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "설정이 저장되었습니다. 백그라운드 로더: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "설정이 저장되었습니다."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "다른 백업, 복원 또는 가져오기가 실행 중입니다. 완료될 때까지 기다리거나 취소하세요."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "업로드가 제대로 시작되지 않았습니다. 다시 시작해 주세요."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "청크가 도착하지 않았습니다. 서버에서 업로드 크기를 제한할 수 있습니다. 다시 시도해 주세요."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "가져오기가 이 사이트의 콘텐츠와 데이터베이스를 대체함을 확인하려면 확인란을 선택하세요."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "가져올 아카이브를 선택하세요. 업로드하거나 링크를 붙여넣거나 가져오기 폴더에서 선택하세요."
 
@@ -1228,6 +1230,99 @@ msgstr "취소됨."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "백업은 하나의 저장 위치로 전송됩니다. 다른 위치를 사용하려면 기존 위치를 편집하거나 제거하세요."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "예"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "아니요"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "버전"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "이름 없음"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "켜짐"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "꺼짐"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "준비됨"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "준비되지 않음(연결 필요)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "백업 대상 위치"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "없음: 백업은 이 서버에만 유지됩니다"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "마지막 백업"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "아직 없음"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "마지막 성공한 백업"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "백업 또는 복원이 실행 중입니다"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (로더 설치됨: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "읽기 전용 AI 에이전트(MCP) 기능"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "이 사이트의 백업 저장 위치와 마지막 백업이 실행된 시간입니다. 키나 비밀번호는 여기에 절대 표시되지 않습니다."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "완료됨"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "실패함"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "취소됨"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "실행 중"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

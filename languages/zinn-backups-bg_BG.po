@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Размер на всяка част (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Продължаване на архивирането при деактивиране на разширението"
 
@@ -959,86 +961,86 @@ msgstr "Копирайте кода на зареждащата програма
 msgid "The loader could not be removed."
 msgstr "Зареждащата програма не можа да бъде премахната."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups може да поддържа текущо архивиране или възстановяване, както и своите WP-CLI команди, работещи дори ако разширението е изключено. Това се осъществява чрез малък зареждащ модул, който копирате в папката за задължителни разширения (must-use); страницата с настройки показва кода."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Не, благодаря"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Нямате право да управлявате резервни копия."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups е изключен, но неговият зареждащ модул в папката за задължителни разширения (must-use plugins) поддържа в работно състояние всяко текущо архивиране или възстановяване, както и неговите команди за WP-CLI."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Спрете изпълнението му във фонов режим"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Поставете отметка в квадратчето, за да потвърдите, че възстановяването ще замени файловете и базата данни на този сайт."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Първо запазете дестинацията."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Свързано: тестов файл беше записан и премахнат."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Първо въведете ключа на вашето Dropbox приложение (вижте стъпките до формуляра)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Този вид хранилище не влиза в профила."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Срокът за влизане изтече. Натиснете Свързване отново."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox е свързан."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Настройките са запазени. Зареждането във фонов режим: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Настройките са запазени."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "В момента се изпълнява друго резервно копие, възстановяване или импортиране. Изчакайте да завърши или го отменете."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Качването не започна правилно. Започнете отново."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Частта не пристигна. Вашият сървър може да ограничава размера на качванията; опитайте отново."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Поставете отметка в квадратчето, за да потвърдите, че импортирането ще замени съдържанието и базата данни на този сайт."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Изберете архив за импортиране: качете го, поставете връзка или изберете такъв от папката за импортиране."
 
@@ -1236,6 +1238,99 @@ msgstr "Отменено."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Резервните копия отиват в едно местоназначение за съхранение. Редактирайте или премахнете съществуващото, за да използвате друго."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Да"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Не"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Версия"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Без име"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "включено"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "изключено"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Готово"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "не е готово (изисква свързване)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Дестинации за резервно копие"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Няма: резервните копия остават само на този сървър"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Последно резервно копие"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Все още няма"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Последно успешно резервно копие"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Изпълнява се резервно копие или възстановяване"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (инсталиран заредител: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Възможности на AI агент (MCP) само за четене"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Къде отиват резервните копия на този сайт и кога е изпълнено последното. Тук никога не се показват ключове или пароли."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Завършено"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Неуспешно"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Отменено"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Работи"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

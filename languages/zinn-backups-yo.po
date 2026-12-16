@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -640,7 +641,8 @@ msgid "Size of each part (MB)"
 msgstr "Iwọn apakan kọọkan (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Tesiwaju lati ma se afẹyinti nigbati a ba pa afikun na"
 
@@ -952,86 +954,86 @@ msgstr "Ṣe adakọ koodu agberusoke sinu faili titun ni %s (oju-iwe awọn eto
 msgid "The loader could not be removed."
 msgstr "A ko le yọ olùrù jáde."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups le jẹ ki afẹyinti tabi mimu-pada-bọsipo ti n lọ lọwọ, ati awọn aṣẹ WP-CLI rẹ, tẹsiwaju lati ṣiṣẹ paapaa ti a ba pa afikun naa. O ṣe eyi pẹlu olutẹwọle kekere kan ti o daakọ sinu folda awọn afikun must-use; oju-iwe awọn eto n ṣe afihan koodu naa."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Rárá, oṣe"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "A kò fún ọ láàyè láti bójútó àwọn àwòkọ́fipamọ́."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "A ti pa Zinn® Backups, ṣùgbọ́n ohun èlò ìrùsókè rẹ̀ nínú àpò àwọn ohun àfikún gbọ́dọ̀-lò (must-use plugins) ń jẹ́ kí àtìlẹ́yìn tàbí ìmúbọ̀sípò èyíkéyìí tí ń lọ lọ́wọ́, àti àwọn àṣẹ WP-CLI rẹ̀, tẹ̀síwájú láti máa ṣiṣẹ́."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Dẹkun ṣiṣe rẹ ni abẹlẹ"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Ṣayẹwo apoti naa lati jẹrisi pe imupadabọpo rọpo awọn faili ati ibi ipamọ data aaye yii."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Kọ́kọ́ fi ibi tí o ń lọ pamọ́."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Ti sopọ: a kọ faili idanwo kan a si yọ ọ kuro."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Kọ́kọ́ tẹ kọ́kọ́rọ́ àfilọ́lẹ̀ ti àfilọ́lẹ̀ Dropbox rẹ síbẹ̀ (wo àwọn ìgbésẹ̀ lẹ́gbẹ̀ẹ́ fọ́ọ̀mù náà)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Irú ibi-ìpamọ́ yìí kì í wọlé."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Wọle ti pari. Tẹ Sopọ lẹẹkansi."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "A ti so Dropbox pọ̀."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "A ti fi àwọn ètò pamọ́. Olùrù lẹ́yìn: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "A ti fi àwọn ètò pamọ́."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Afẹyinti, mimu-pada-bọsipo tabi gbigbe-wọle miiran n lọ lọwọ. Duro ki o pari, tabi fagilee rẹ."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Ìgbéwọlé náà kò bẹ̀rẹ̀ bí ó ti yẹ. Bẹ̀rẹ̀ lẹ́ẹ̀kan síi."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Apá náà kò dé. Olùpèsè rẹ le dín ìwọ̀n ìrùsókè kù; gbìyànjú lẹ́ẹ̀kan síi."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Ṣayẹwo apoti naa lati jẹrisi pe akowọle naa rọpo akoonu aaye yii ati data data."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Yan ibi ipamọ lati gbe wọle: gbe e si ori ayelujara, lẹ ọna asopọ kan, tabi yan ọkan lati inu folda agbewọle."
 
@@ -1228,6 +1230,99 @@ msgstr "Fagilee."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Awọn afẹyinti lọ si ibi ipamọ kan. Ṣatunkọ tabi yọ eyi ti o ni kuro lati lo ọkan ti o yatọ."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Bẹ́ẹ̀ni"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Rárá"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Àtúnṣe"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Láìlórúkọ"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "ti tan"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "ti wa ni pipa"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Ṣetan"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "kò tíì ṣetán (nílò ìsopọ̀)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Àwọn ibi afẹ́yìntì sí"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Kò sí: àwọn àtìlẹ́yìn yóò wà lórí olupin yìí nìkan"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Afẹyinti to kẹhin"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Kò tíì sí"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Afẹyinti aṣeyọri to kẹhin"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Afẹyinti tabi mimu-pada-bọsipo n ṣiṣẹ lọwọ"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (olùgberù tí a fi sori ẹrọ: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Àwọn agbára aṣojú AI (MCP) kíkà-nìkan"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Níbò ni àwọn àtìlẹ́yìn ojú-òpó yìí ń lọ àti ìgbà tí èyí tó kẹ́yìn sáré. Kò sí àwọn kọ́kọ́rọ́ tàbí ọ̀rọ̀ìpamọ́ kankan tí a máa ń fi hàn níhìn-ín láé."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Ti parí"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Kùnà"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Fagilee"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Nṣiṣẹ lọwọ"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

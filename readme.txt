@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,9 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.2.0 =
+* New: a Zinn® Backups section on Tools > Site Health > Info (and so in "Copy site info to clipboard"): where your backups go (each destination's name, kind, switched on, ready), the last backup and the last successful one, whether one is running, the keep-running loader and the AI agent setting. No key, password or file path is ever shown, and everything but the version stays out of a copy made for WordPress.org support.
 
 = 1.1.0 =
 * AI agents (MCP): read-only abilities to list backups, read the backup status and history, and list where backups are stored. Nothing an agent can call starts, restores or deletes a backup.

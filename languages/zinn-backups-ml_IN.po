@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "ഓരോ ഭാഗത്തിന്റെയും വലുപ്പം (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "പ്ലഗിൻ ഓഫ് ചെയ്തിരിക്കുമ്പോഴും ബാക്കപ്പുകൾ പ്രവർത്തിക്കുന്നത് തുടരുക"
 
@@ -959,86 +961,86 @@ msgstr "ലോഡർ കോഡ് %s-ലെ ഒരു പുതിയ ഫയല�
 msgid "The loader could not be removed."
 msgstr "ലോഡർ നീക്കംചെയ്യാൻ കഴിഞ്ഞില്ല."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "പ്ലഗിൻ ഓഫ് ചെയ്‌തിരിക്കുകയാണെങ്കിൽ പോലും പുരോഗമിച്ചുകൊണ്ടിരിക്കുന്ന ബാക്കപ്പും പുനഃസ്ഥാപിക്കലും, അതിന്റെ WP-CLI കമാൻഡുകളും പ്രവർത്തിപ്പിക്കാൻ Zinn® Backups-ന് കഴിയും. must-use പ്ലഗിൻ ഫോൾഡറിലേക്ക് നിങ്ങൾ പകർത്തുന്ന ഒരു ചെറിയ ലോഡർ ഉപയോഗിച്ചാണ് ഇത് ചെയ്യുന്നത്; ക്രമീകരണ പേജ് കോഡ് കാണിക്കുന്നു."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "വേണ്ട, നന്ദി"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "ബാക്കപ്പുകൾ കൈകാര്യം ചെയ്യാൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups ഓഫാക്കിയിരിക്കുന്നു, എന്നാൽ must-use പ്ലഗിനുകൾ ഫോൾഡറിലെ അതിൻ്റെ ലോഡർ പുരോഗതിയിലുള്ള ഏതൊരു ബാക്കപ്പും അല്ലെങ്കിൽ പുനഃസ്ഥാപിക്കലും അതിൻ്റെ WP-CLI കമാൻഡുകളും പ്രവർത്തിക്കുന്ന നിലയിൽ നിലനിർത്തുന്നു."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "പശ്ചാത്തലത്തിൽ പ്രവർത്തിക്കുന്നത് നിർത്തുക"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "പുനഃസ്ഥാപിക്കൽ ഈ സൈറ്റിന്റെ ഫയലുകളും ഡാറ്റാബേസും മാറ്റിസ്ഥാപിക്കുമെന്ന് സ്ഥിരീകരിക്കാൻ ബോക്സ് ടിക്ക് ചെയ്യുക."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "ആദ്യം ലക്ഷ്യസ്ഥാനം സംരക്ഷിക്കുക."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "ബന്ധിപ്പിച്ചു: ഒരു ടെസ്റ്റ് ഫയൽ എഴുതുകയും നീക്കം ചെയ്യുകയും ചെയ്തു."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ആദ്യം നിങ്ങളുടെ Dropbox ആപ്പിന്റെ ആപ്പ് കീ നൽകുക (ഫോമിന് അടുത്തുള്ള ഘട്ടങ്ങൾ കാണുക)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "ഈ തരത്തിലുള്ള സ്റ്റോറേജ് സൈൻ ഇൻ ചെയ്യുന്നില്ല."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "സൈൻ-ഇൻ കാലഹരണപ്പെട്ടു. വീണ്ടും ബന്ധിപ്പിക്കുക എന്നത് അമർത്തുക."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox കണക്റ്റുചെയ്‌തു."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "ക്രമീകരണങ്ങൾ സംരക്ഷിച്ചു. പശ്ചാത്തല ലോഡർ: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "ക്രമീകരണങ്ങൾ സംരക്ഷിച്ചു."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "മറ്റൊരു ബാക്കപ്പ്, പുനഃസ്ഥാപിക്കൽ അല്ലെങ്കിൽ ഇറക്കുമതി പ്രക്രിയ നടക്കുന്നു. അത് പൂർത്തിയാകുന്നതുവരെ കാത്തിരിക്കുക, അല്ലെങ്കിൽ അത് റദ്ദാക്കുക."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "അപ്‌ലോഡ് ശരിയായി ആരംഭിച്ചില്ല. ദയവായി വീണ്ടും ആരംഭിക്കുക."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "ഭാഗം എത്തിച്ചേർന്നില്ല. നിങ്ങളുടെ സെർവർ അപ്‌ലോഡ് വലുപ്പങ്ങൾ പരിമിതപ്പെടുത്തിയേക്കാം; വീണ്ടും ശ്രമിക്കുക."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "ഇറക്കുമതി ഈ സൈറ്റിന്റെ ഉള്ളടക്കവും ഡാറ്റാബേസും മാറ്റിസ്ഥാപിക്കുമെന്ന് സ്ഥിരീകരിക്കാൻ ബോക്സിൽ ടിക്ക് ചെയ്യുക."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "ഇമ്പോർട്ടുചെയ്യുന്നതിന് ഒരു ആർക്കൈവ് തിരഞ്ഞെടുക്കുക: അത് അപ്‌ലോഡ് ചെയ്യുക, ഒരു ലിങ്ക് ഒട്ടിക്കുക, അല്ലെങ്കിൽ ഇമ്പോർട്ട് ഫോൾഡറിൽ നിന്ന് ഒരെണ്ണം തിരഞ്ഞെടുക്കുക."
 
@@ -1236,6 +1238,99 @@ msgstr "റദ്ദാക്കി."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ബാക്കപ്പുകൾ ഒരൊറ്റ സംഭരണ ലക്ഷ്യസ്ഥാനത്തേക്ക് പോകുന്നു. മറ്റൊന്ന് ഉപയോഗിക്കുന്നതിന് നിലവിലുള്ളത് എഡിറ്റ് ചെയ്യുകയോ നീക്കം ചെയ്യുകയോ ചെയ്യുക."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "അതെ"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "ഇല്ല"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "പതിപ്പ്"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "പേരില്ലാത്തത്"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "ഓൺ ചെയ്തു"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "ഓഫാക്കി"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "തയ്യാറാണ്"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "തയ്യാറായിട്ടില്ല (ബന്ധിപ്പിക്കേണ്ടതുണ്ട്)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "ബാക്കപ്പ് ലക്ഷ്യസ്ഥാനങ്ങൾ"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "ഒന്നുമില്ല: ബാക്കപ്പുകൾ ഈ സെർവറിൽ മാത്രമേ നിലനിൽക്കൂ"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "അവസാന ബാക്കപ്പ്"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "ഇതുവരെ ഒന്നുമില്ല"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "അവസാനത്തെ വിജയകരമായ ബാക്കപ്പ്"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "ഒരു ബാക്കപ്പ് അല്ലെങ്കിൽ പുനഃസ്ഥാപിക്കൽ പ്രവർത്തിക്കുന്നു"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (ലോഡർ ഇൻസ്റ്റാൾ ചെയ്തു: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "വായിക്കാൻ മാത്രമുള്ള AI ഏജന്റ് (MCP) ശേഷികൾ"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "ഈ സൈറ്റിന്റെ ബാക്കപ്പുകൾ എവിടേക്ക് പോകുന്നുവെന്നും അവസാനത്തേത് എപ്പോൾ പ്രവർത്തിച്ചുവെന്നും. കീകൾ അല്ലെങ്കിൽ പാസ്‌വേഡുകൾ ഒരിക്കലും ഇവിടെ കാണിക്കില്ല."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "പൂർത്തിയായി"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "പരാജയപ്പെട്ടു"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "റദ്ദാക്കി"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "പ്രവർത്തിക്കുന്നു"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

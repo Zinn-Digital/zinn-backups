@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -640,7 +641,8 @@ msgid "Size of each part (MB)"
 msgstr "ขนาดของแต่ละส่วน (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "สำรองข้อมูลต่อไปแม้ปลั๊กอินจะปิดอยู่"
 
@@ -952,86 +954,86 @@ msgstr "คัดลอกโค้ดตัวโหลดลงในไฟล
 msgid "The loader could not be removed."
 msgstr "ไม่สามารถลบตัวโหลดได้"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups สามารถทำให้การสำรองข้อมูลหรือการกู้คืนที่กำลังดำเนินการอยู่ รวมถึงคำสั่ง WP-CLI ทำงานต่อไปได้ แม้ว่าปลั๊กอินจะถูกปิดใช้งานก็ตาม โดยจะทำสิ่งนี้ด้วยตัวโหลดขนาดเล็กที่คุณคัดลอกลงในโฟลเดอร์ปลั๊กอิน must-use ซึ่งหน้าการตั้งค่าจะแสดงโค้ดดังกล่าว"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "ไม่ ขอบคุณ"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "คุณไม่ได้รับอนุญาตให้จัดการการสำรองข้อมูล"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups ถูกปิดใช้งานอยู่ แต่ตัวโหลดในโฟลเดอร์ปลั๊กอิน must-use จะยังคงช่วยให้การสำรองข้อมูลหรือการกู้คืนที่กำลังดำเนินการอยู่ รวมถึงคำสั่ง WP-CLI ทำงานต่อไปได้"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "หยุดการทำงานในเบื้องหลัง"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "ทำเครื่องหมายในช่องเพื่อยืนยันว่าการกู้คืนจะแทนที่ไฟล์และฐานข้อมูลของไซต์นี้"
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "บันทึกปลายทางก่อน"
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "เชื่อมต่อแล้ว: มีการเขียนและลบไฟล์ทดสอบแล้ว"
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ป้อนคีย์แอปของแอป Dropbox ของคุณก่อน (ดูขั้นตอนข้างแบบฟอร์ม)"
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "ที่จัดเก็บข้อมูลประเภทนี้ไม่ได้ลงชื่อเข้าใช้"
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "การลงชื่อเข้าใช้หมดอายุแล้ว กดเชื่อมต่ออีกครั้ง"
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "เชื่อมต่อ Dropbox แล้ว"
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "บันทึกการตั้งค่าแล้ว ตัวโหลดพื้นหลัง: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "บันทึกการตั้งค่าแล้ว"
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "กำลังสำรองข้อมูล กู้คืน หรือนำเข้าข้อมูลอื่นอยู่ โปรดรอจนกว่าจะเสร็จสิ้น หรือยกเลิกการทำงาน"
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "การอัปโหลดไม่ได้เริ่มต้นอย่างถูกต้อง โปรดเริ่มต้นใหม่อีกครั้ง"
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "ข้อมูลส่วนนี้มาไม่ถึง เซิร์ฟเวอร์ของคุณอาจจำกัดขนาดการอัปโหลด โปรดลองอีกครั้ง"
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "ทำเครื่องหมายในช่องเพื่อยืนยันว่าการนำเข้าจะแทนที่เนื้อหาและฐานข้อมูลของไซต์นี้"
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "เลือกไฟล์เก็บถาวรที่จะนำเข้า: อัปโหลด วางลิงก์ หรือเลือกจากโฟลเดอร์นำเข้า"
 
@@ -1228,6 +1230,99 @@ msgstr "ยกเลิกแล้ว"
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ข้อมูลสำรองจะไปยังปลายทางจัดเก็บข้อมูลเดียว แก้ไขหรือลบปลายทางที่คุณมีเพื่อใช้อันอื่น"
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "ใช่"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "ไม่"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "เวอร์ชัน"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "ไม่มีชื่อ"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "เปิดอยู่"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "ปิดอยู่"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "พร้อม"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "ยังไม่พร้อม (จำเป็นต้องเชื่อมต่อ)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "ปลายทางการสำรองข้อมูล"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "ไม่มี: การสำรองข้อมูลจะอยู่บนเซิร์ฟเวอร์นี้เท่านั้น"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "การสำรองข้อมูลล่าสุด"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "ยังไม่มี"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "การสำรองข้อมูลที่สำเร็จล่าสุด"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "กำลังดำเนินการสำรองข้อมูลหรือกู้คืนข้อมูล"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (ติดตั้งตัวโหลดแล้ว: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "ความสามารถของตัวแทน AI (MCP) แบบอ่านอย่างเดียว"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "การสำรองข้อมูลของไซต์นี้จัดเก็บไว้ที่ไหนและครั้งล่าสุดทำงานเมื่อใด จะไม่มีการแสดงคีย์หรือรหัสผ่านที่นี่เลย"
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "เสร็จสิ้น"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "ล้มเหลว"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "ยกเลิกแล้ว"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "กำลังทำงาน"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

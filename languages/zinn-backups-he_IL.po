@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -646,7 +647,8 @@ msgid "Size of each part (MB)"
 msgstr "גודל כל חלק (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "המשך הפעלת הגיבויים כאשר התוסף כבוי"
 
@@ -966,86 +968,86 @@ msgstr "יש להעתיק את קוד הטוען לקובץ חדש בנתיב %s
 msgid "The loader could not be removed."
 msgstr "לא ניתן היה להסיר את הטוען."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "התוסף Zinn® Backups יכול להמשיך להפעיל גיבוי או שחזור שמתבצעים כעת, ואת פקודות ה-WP-CLI שלו, גם אם התוסף כבוי. הוא עושה זאת באמצעות טוען קטן שמעתיקים לתיקיית התוספים ההכרחיים (must-use); עמוד ההגדרות מציג את הקוד."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "לא, תודה"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "אין לך הרשאה לנהל גיבויים."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "התוסף Zinn® Backups כבוי, אך מנגנון הטעינה שלו בתיקיית תוספי החובה (must-use plugins) משאיר פעילים כל גיבוי או שחזור שמתבצעים כעת, וכך גם את פקודות ה-WP-CLI שלו."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "הפסקת הפעולה ברקע"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "סמן את התיבה כדי לאשר שהשחזור מחליף את הקבצים ומסד הנתונים של אתר זה."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "יש לשמור תחילה את היעד."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "מחובר: קובץ בדיקה נכתב והוסר."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "הזן תחילה את מפתח היישום של יישום ה-Dropbox שלך (ראה את השלבים לצד הטופס)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "סוג אחסון זה אינו מתחבר."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "תוקף הכניסה פג. לחץ שוב על התחבר."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox מחובר."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "ההגדרות נשמרו. טוען הרקע: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "ההגדרות נשמרו."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "גיבוי, שחזור או ייבוא אחר פועל כעת. המתן לסיומו, או בטל אותו."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "ההעלאה לא התחילה כראוי. יש להתחיל שוב."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "המקטע לא הגיע. ייתכן שהשרת שלך מגביל את נפח ההעלאות; כדאי לנסות שוב."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "סמן את התיבה כדי לאשר שהייבוא מחליף את התוכן ואת מסד הנתונים של אתר זה."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "יש לבחור ארכיון לייבוא: להעלות אותו, להדביק קישור, או לבחור קובץ מתיקיית הייבוא."
 
@@ -1244,6 +1246,99 @@ msgstr "בוטל."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "גיבויים נשמרים ביעד אחסון אחד. יש לערוך או להסיר את היעד הקיים כדי להשתמש ביעד אחר."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "כן"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "לא"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "גרסה"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "ללא שם"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "מופעל"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "כבוי"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "מוכן"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "לא מוכן (דורש חיבור)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "יעדי גיבוי"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "ללא: הגיבויים נשארים בשרת זה בלבד"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "גיבוי אחרון"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "אין עדיין"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "הגיבוי המוצלח האחרון"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "גיבוי או שחזור פועלים כעת"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (טוען מותקן: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "יכולות סוכן בינה מלאכותית (MCP) לקריאה בלבד"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "לאן הולכים הגיבויים של אתר זה ומתי רץ האחרון שבהם. מפתחות או סיסמאות אינם מוצגים כאן לעולם."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "הושלם"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "נכשל"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "בוטל"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "פועל"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

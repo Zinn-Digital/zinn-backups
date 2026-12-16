@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "එක් එක් කොටසේ ප්‍රමාණය (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ප්ලගිනය ක්‍රියාවිරහිත කර ඇති විටද උපස්ථ ධාවනය වෙමින් පවතින්න"
 
@@ -959,86 +961,86 @@ msgstr "ලෝඩර් කේතය %s හි නව ගොනුවකට ප�
 msgid "The loader could not be removed."
 msgstr "පූරකය ඉවත් කිරීමට නොහැකි විය."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "ප්ලගිනය අක්‍රිය කර තිබුණද, ක්‍රියාත්මක වෙමින් පවතින උපස්ථයක් හෝ ප්‍රතිසාධනයක් සහ එහි WP-CLI විධානයන් දිගටම ක්‍රියාත්මක කර තබා ගැනීමට Zinn® Backups හට හැකිය. මෙය සිදු කරන්නේ ඔබ must-use ප්ලගීන ෆෝල්ඩරය තුළට පිටපත් කරන කුඩා ලෝඩරයක් මඟිනි; සැකසුම් පිටුව එම කේතය පෙන්වයි."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "නැත, ස්තූතියි"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "උපස්ථ කළමනාකරණය කිරීමට ඔබට අවසර නැත."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups අක්‍රිය කර ඇත, නමුත් must-use ප්ලගීන ෆෝල්ඩරයේ ඇති එහි ලෝඩරය මඟින් ක්‍රියාත්මක වෙමින් පවතින ඕනෑම උපස්ථයක් හෝ ප්‍රතිසාධනයක් සහ එහි WP-CLI විධානයන් දිගටම ක්‍රියාත්මක කර තබයි."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "එය පසුබිමෙහි ධාවනය වීම නවත්වන්න"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "ප්‍රතිසාධනය මඟින් මෙම අඩවියේ ගොනු සහ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරන බව තහවුරු කිරීමට කොටුව සලකුණු කරන්න."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "පළමුව ගමනාන්තය සුරකින්න."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "සම්බන්ධ විය: පරීක්ෂණ ගොනුවක් ලියා ඉවත් කරන ලදී."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "පළමුව ඔබගේ Dropbox යෙදුමේ යෙදුම් යතුර ඇතුළත් කරන්න (පෝරමය අසල ඇති පියවර බලන්න)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "මෙම ආකාරයේ ගබඩාව පුරනය වන්නේ නැත."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "පුරනය වීමේ කාලය ඉකුත් විය. නැවත සම්බන්ධ කරන්න ඔබන්න."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox සම්බන්ධ කර ඇත."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "සැකසුම් සුරකින ලදි. පසුබිම් පූරකය: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "සැකසුම් සුරකින ලදි."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "තවත් උපස්ථයක්, ප්‍රතිසාධනයක් හෝ ආයාත කිරීමක් ක්‍රියාත්මක වෙමින් පවතී. එය අවසන් වන තෙක් රැඳී සිටින්න, නැතහොත් එය අවලංගු කරන්න."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "උඩුගත කිරීම නිසියාකාරව ආරම්භ නොවීය. නැවත ආරම්භ කරන්න."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "කොටස නොපැමිණියේය. ඔබගේ සේවාදායකය උඩුගත කිරීමේ ප්‍රමාණයන් සීමා කළ හැක; නැවත උත්සාහ කරන්න."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "ආයාත කිරීම මඟින් මෙම වෙබ් අඩවියේ අන්තර්ගතය සහ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරන බව තහවුරු කිරීමට කොටුව සලකුණු කරන්න."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "ආයාත කිරීමට සංරක්ෂිතයක් තෝරන්න: එය උඩුගත කරන්න, සබැඳියක් අලවන්න, නැතහොත් ආයාත ෆෝල්ඩරයෙන් එකක් තෝරන්න."
 
@@ -1236,6 +1238,99 @@ msgstr "අවලංගු කරන ලදි."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "උපස්ථ එක් ගබඩා ගමනාන්තයකට යයි. වෙනත් එකක් භාවිතා කිරීමට ඔබ සතුව ඇති එක සංස්කරණය කරන්න හෝ ඉවත් කරන්න."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "ඔව්"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "නැත"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "අනුවාදය"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "නමක් නැති"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "සක්‍රියයි"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "අක්‍රියයි"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "සූදානම්"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "සූදානම් නැත (සම්බන්ධ කිරීම අවශ්‍යයි)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "උපස්ථ ගමනාන්ත"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "කිසිවක් නැත: උපස්ථ මෙම සේවාදායකයේ පමණක් රැඳෙනු ඇත"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "අවසන් උපස්ථය"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "තවමත් නැත"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "අවසන් සාර්ථක උපස්ථය"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "උපස්ථයක් හෝ ප්‍රතිසාධනයක් ක්‍රියාත්මක වෙමින් පවතී"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (පූරකය ස්ථාපනය කර ඇත: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "කියවීමට පමණක් හැකි AI නියෝජිත (MCP) හැකියාවන්"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "මෙම අඩවියේ උපස්ථ යන්නේ කොතැනටද සහ අවසාන එක ධාවනය වූයේ කවදාද යන්න. කිසිදු යතුරක් හෝ මුරපදයක් මෙහි කිසි විටෙකත් නොපෙන්වයි."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "අවසන්"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "අසාර්ථක විය"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "අවලංගු කරන ලදි"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "ක්‍රියාත්මක වෙමින් පවතී"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

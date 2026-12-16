@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Μέγεθος κάθε μέρους (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Διατήρηση της εκτέλεσης αντιγράφων ασφαλείας όταν το πρόσθετο είναι απενεργοποιημένο"
 
@@ -959,86 +961,86 @@ msgstr "Αντιγράψτε τον κώδικα του προγράμματος
 msgid "The loader could not be removed."
 msgstr "Δεν ήταν δυνατή η αφαίρεση του φορτωτή."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Το Zinn® Backups μπορεί να διατηρήσει μια δημιουργία αντιγράφου ασφαλείας ή επαναφορά σε εξέλιξη, καθώς και τις εντολές του WP-CLI, σε λειτουργία ακόμη και αν το πρόσθετο είναι απενεργοποιημένο. Το κάνει αυτό με έναν μικρό φορτωτή που αντιγράφετε στον φάκελο των must-use προσθέτων· η σελίδα ρυθμίσεων εμφανίζει τον κώδικα."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Όχι, ευχαριστώ"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Δεν σας επιτρέπεται η διαχείριση αντιγράφων ασφαλείας."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Το Zinn® Backups είναι απενεργοποιημένο, αλλά το πρόγραμμα φόρτωσής του στον φάκελο των πρόσθετων αναγκαστικής χρήσης (must-use plugins) διατηρεί σε λειτουργία κάθε δημιουργία αντιγράφου ασφαλείας ή επαναφορά που βρίσκεται σε εξέλιξη, καθώς και τις εντολές του WP-CLI."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Διακόψτε την εκτέλεσή του στο παρασκήνιο"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Επιλέξτε το πλαίσιο για να επιβεβαιώσετε ότι η επαναφορά αντικαθιστά τα αρχεία και τη βάση δεδομένων αυτού του ιστότοπου."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Αποθηκεύστε πρώτα τον προορισμό."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Συνδέθηκε: ένα δοκιμαστικό αρχείο εγγράφηκε και αφαιρέθηκε."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Εισαγάγετε πρώτα το κλειδί εφαρμογής της εφαρμογής Dropbox σας (δείτε τα βήματα δίπλα στη φόρμα)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Αυτός ο τύπος αποθήκευσης δεν συνδέεται."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Η σύνδεση έληξε. Πατήστε ξανά Σύνδεση."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Το Dropbox είναι συνδεδεμένο."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν. Ο φορτωτής παρασκηνίου: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Μια άλλη διαδικασία αντιγράφου ασφαλείας, επαναφοράς ή εισαγωγής βρίσκεται σε εξέλιξη. Περιμένετε να ολοκληρωθεί ή ακυρώστε την."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Η μεταφόρτωση δεν ξεκίνησε σωστά. Ξεκινήστε ξανά."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Το τμήμα δεν έφτασε. Ο διακομιστής σας ενδέχεται να περιορίζει τα μεγέθη μεταφόρτωσης· δοκιμάστε ξανά."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Επιλέξτε το πλαίσιο για να επιβεβαιώσετε ότι η εισαγωγή αντικαθιστά το περιεχόμενο και τη βάση δεδομένων αυτού του ιστότοπου."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Επιλέξτε ένα αρχείο συμπίεσης για εισαγωγή: μεταφορτώστε το, επικολλήστε έναν σύνδεσμο ή επιλέξτε ένα από τον φάκελο εισαγωγής."
 
@@ -1236,6 +1238,99 @@ msgstr "Ακυρώθηκε."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Τα αντίγραφα ασφαλείας πηγαίνουν σε έναν προορισμό αποθήκευσης. Επεξεργαστείτε ή αφαιρέστε αυτόν που έχετε για να χρησιμοποιήσετε άλλον."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Ναι"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Όχι"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Έκδοση"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Χωρίς όνομα"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "ενεργοποιημένο"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "απενεργοποιημένο"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Έτοιμο"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "μη έτοιμο (απαιτείται σύνδεση)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Προορισμοί αντιγράφων ασφαλείας"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Κανένα: τα αντίγραφα ασφαλείας παραμένουν μόνο σε αυτόν τον διακομιστή"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Τελευταίο αντίγραφο ασφαλείας"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Κανένα ακόμα"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Τελευταίο επιτυχές αντίγραφο ασφαλείας"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Εκτελείται ένα αντίγραφο ασφαλείας ή επαναφορά"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (εγκατεστημένο πρόγραμμα φόρτωσης: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Δυνατότητες AI agent (MCP) μόνο για ανάγνωση"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Πού πηγαίνουν τα αντίγραφα ασφαλείας αυτού του ιστότοπου και πότε εκτελέστηκε το τελευταίο. Κανένα κλειδί ή κωδικός πρόσβασης δεν εμφανίζεται ποτέ εδώ."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Ολοκληρώθηκε"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Απέτυχε"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Ακυρώθηκε"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Σε εκτέλεση"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

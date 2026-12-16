@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -640,7 +641,8 @@ msgid "Size of each part (MB)"
 msgstr "每个分卷的大小 (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "在插件关闭时继续运行备份"
 
@@ -952,86 +954,86 @@ msgstr "将加载器代码复制到 %s 处的新文件中（设置页面会显�
 msgid "The loader could not be removed."
 msgstr "无法移除加载器。"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "即使插件已关闭，Zinn® Backups 也可以让正在进行的备份或恢复及其 WP-CLI 命令保持运行。它通过一个由您复制到 must-use 插件文件夹中的小型加载器来实现这一点；设置页面会显示该代码。"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "不，谢谢"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "您无权管理备份。"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups 已关闭，但其在必须使用的插件（must-use plugins）文件夹中的加载器仍会保持任何正在进行的备份或恢复操作以及其 WP-CLI 命令正常运行。"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "停止在后台运行"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "勾选该复选框以确认恢复操作将替换此站点的文件和数据库。"
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "请先保存目标地址。"
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "已连接：测试文件已写入并删除。"
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "请先输入您的 Dropbox 应用的应用密钥（请参阅表单旁边的步骤）。"
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "此类存储不进行登录。"
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "登录已过期。请再次点击连接。"
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox 已连接。"
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "设置已保存。后台加载程序：%s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "设置已保存。"
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "另一个备份、恢复或导入正在运行。请等待其完成，或将其取消。"
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "上传未正常开始。请重新开始。"
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "分块未送达。您的服务器可能会限制上传大小；请重试。"
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "勾选该框以确认导入将替换本站点的所有内容和数据库。"
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "选择要导入的归档：上传它、粘贴链接或从导入文件夹中选取。"
 
@@ -1228,6 +1230,99 @@ msgstr "已取消。"
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "备份会发送到一个存储目的地。请编辑或移除您现有的目的地以使用其他目的地。"
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "是"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "否"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "版本"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "未命名"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "已开启"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "已关闭"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "就绪"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "未就绪（需要连接）"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "备份目的地"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "无：备份仅保留在此服务器上"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "上次备份"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "暂无"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "上次成功的备份"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "正在运行备份或恢复"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s（加载器已安装：%2$s）"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "只读 AI 代理 (MCP) 功能"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "此站点的备份去向何处以及最后一次备份的运行时间。此处绝不会显示任何密钥或密码。"
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "已完成"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "失败"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "已取消"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "正在运行"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

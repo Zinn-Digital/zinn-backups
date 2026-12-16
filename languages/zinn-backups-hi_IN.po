@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "प्रत्येक भाग का आकार (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "प्लगइन बंद होने पर भी बैकअप चालू रखें"
 
@@ -959,86 +961,86 @@ msgstr "लोडर कोड को %s पर एक नई फ़ाइल �
 msgid "The loader could not be removed."
 msgstr "लोडर को हटाया नहीं जा सका।"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups प्लगइन के बंद होने पर भी प्रगति पर चल रहे बैकअप या पुनर्स्थापना और इसके WP-CLI आदेशों को चालू रख सकता है। यह एक छोटे लोडर के साथ ऐसा करता है जिसे आप must-use प्लगइन्स फ़ोल्डर में कॉपी करते हैं; सेटिंग्स पृष्ठ कोड दिखाता है।"
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "जी नहीं, धन्यवाद"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "आपको बैकअप प्रबंधित करने की अनुमति नहीं है।"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups बंद है, लेकिन must-use प्लगइन्स फ़ोल्डर में मौजूद इसका लोडर प्रगति पर चल रहे किसी भी बैकअप या पुनर्स्थापना (रिस्टोर) और इसके WP-CLI कमांड को कार्यशील रखता है।"
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "इसे बैकग्राउंड में चलने से रोकें"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "यह पुष्टि करने के लिए बॉक्स को चेक करें कि पुनर्स्थापना इस साइट की फ़ाइलों और डेटाबेस को बदल देगी।"
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "पहले गंतव्य सहेजें।"
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "कनेक्ट हो गया: एक परीक्षण फ़ाइल लिखी गई और हटा दी गई।"
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "पहले अपने Dropbox ऐप की ऐप कुंजी दर्ज करें (फ़ॉर्म के बगल में दिए गए चरण देखें)।"
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "इस प्रकार का स्टोरेज साइन इन नहीं करता है।"
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "साइन-इन की समय सीमा समाप्त हो गई है। कृपया पुनः कनेक्ट करें दबाएं।"
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox कनेक्ट है।"
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "सेटिंग्स सहेजी गईं। बैकग्राउंड लोडर: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "सेटिंग्स सहेजी गईं।"
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "एक अन्य बैकअप, पुनर्स्थापना या आयात चल रहा है। इसके समाप्त होने की प्रतीक्षा करें, या इसे रद्द करें।"
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "अपलोड ठीक से शुरू नहीं हुआ था। पुनः प्रारंभ करें।"
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "टुकड़ा नहीं पहुँचा। आपका सर्वर अपलोड आकार को सीमित कर सकता है; पुनः प्रयास करें।"
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "यह पुष्टि करने के लिए बॉक्स को चिह्नित करें कि आयात इस साइट की सामग्री और डेटाबेस को बदल देगा।"
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "आयात करने के लिए एक संग्रह चुनें: इसे अपलोड करें, एक लिंक पेस्ट करें, या आयात फ़ोल्डर से किसी एक को चुनें।"
 
@@ -1236,6 +1238,99 @@ msgstr "रद्द किया गया।"
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "बैकअप एक संग्रहण गंतव्य पर जाते हैं। किसी भिन्न का उपयोग करने के लिए आपके पास जो है उसे संपादित करें या हटाएं।"
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "हाँ"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "नहीं"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "संस्करण"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "बिना नाम का"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "चालू किया गया"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "बंद"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "तैयार"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "तैयार नहीं (कनेक्ट करने की आवश्यकता है)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "बैकअप गंतव्य"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "कोई नहीं: बैकअप केवल इसी सर्वर पर रहेंगे"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "अंतिम बैकअप"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "अभी तक कोई नहीं"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "अंतिम सफल बैकअप"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "एक बैकअप या पुनर्स्थापना चल रही है"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (लोडर स्थापित: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "केवल पढ़ने योग्य AI एजेंट (MCP) क्षमताएं"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "इस साइट के बैकअप कहाँ जाते हैं और अंतिम कब चला था। यहाँ कभी भी कोई कुंजी या पासवर्ड नहीं दिखाए जाते हैं।"
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "पूर्ण हुआ"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "विफल रहा"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "रद्द किया गया"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "चल रहा है"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

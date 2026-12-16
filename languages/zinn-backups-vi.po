@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Kích thước của mỗi phần (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Tiếp tục chạy sao lưu khi gói mở rộng bị tắt"
 
@@ -959,86 +961,86 @@ msgstr "Sao chép mã bộ tải vào tệp mới tại %s (trang cài đặt s�
 msgid "The loader could not be removed."
 msgstr "Không thể xóa trình tải."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups có thể duy trì quá trình sao lưu hoặc khôi phục đang diễn ra, cũng như các lệnh WP-CLI của nó, tiếp tục hoạt động ngay cả khi plugin bị tắt. Nó thực hiện điều này bằng một trình tải nhỏ mà bạn sao chép vào thư mục plugin must-use; trang cài đặt hiển thị mã."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Không, cảm ơn"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Bạn không được phép quản lý các bản sao lưu."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups đã tắt, nhưng trình tải của nó trong thư mục plugin phải dùng (must-use) vẫn duy trì hoạt động cho mọi tiến trình sao lưu hoặc khôi phục đang diễn ra, cũng như các lệnh WP-CLI của nó."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Dừng chạy trong nền"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Đánh dấu vào ô để xác nhận rằng quá trình khôi phục sẽ thay thế các tệp và cơ sở dữ liệu của trang web này."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Lưu đích đến trước."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Đã kết nối: tệp thử nghiệm đã được ghi và xóa."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Trước tiên, hãy nhập khóa ứng dụng của ứng dụng Dropbox của bạn (xem các bước bên cạnh biểu mẫu)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Loại bộ nhớ này không đăng nhập."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Đăng nhập đã hết hạn. Hãy nhấn Kết nối lại."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox đã được kết nối."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Đã lưu cài đặt. Trình tải nền: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Đã lưu cài đặt."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Một tiến trình sao lưu, khôi phục hoặc nhập khác đang chạy. Hãy đợi tiến trình hoàn tất hoặc hủy bỏ tiến trình đó."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Quá trình tải lên không được bắt đầu đúng cách. Hãy bắt đầu lại."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Phần dữ liệu đã không đến. Máy chủ của bạn có thể giới hạn dung lượng tải lên; hãy thử lại."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Đánh dấu vào ô để xác nhận rằng quá trình nhập sẽ thay thế nội dung và cơ sở dữ liệu của trang web này."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Chọn một tệp lưu trữ để nhập: tải lên, dán liên kết hoặc chọn một tệp từ thư mục nhập."
 
@@ -1236,6 +1238,99 @@ msgstr "Đã hủy."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Bản sao lưu chuyển đến một đích lưu trữ. Chỉnh sửa hoặc xóa đích bạn có để sử dụng một đích khác."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Có"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Không"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Phiên bản"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Chưa đặt tên"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "đã bật"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "đã tắt"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Sẵn sàng"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "chưa sẵn sàng (cần kết nối)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Đích sao lưu"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Không có: bản sao lưu chỉ lưu trên máy chủ này"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Bản sao lưu gần nhất"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Chưa có"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Lần sao lưu thành công gần nhất"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Đang chạy bản sao lưu hoặc khôi phục"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (trình tải đã cài đặt: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Khả năng chỉ đọc của tác nhân AI (MCP)"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Nơi lưu trữ các bản sao lưu của trang web này và thời điểm bản sao lưu cuối cùng được thực hiện. Không có khóa hoặc mật khẩu nào được hiển thị ở đây."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Đã hoàn thành"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Thất bại"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Đã hủy"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Đang chạy"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

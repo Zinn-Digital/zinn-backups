@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "ஒவ்வொரு பகுதியின் அளவு (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "செருகுநிரல் முடக்கப்பட்டிருக்கும்போதும் காப்புப்பிரதிகளைத் தொடர்ந்து இயக்கவும்"
 
@@ -959,86 +961,86 @@ msgstr "ஏற்றி குறியீட்டை %s இல் உள்ள
 msgid "The loader could not be removed."
 msgstr "ஏற்றி அகற்றப்பட முடியவில்லை."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "செருகுநிரல் முடக்கப்பட்டிருந்தாலும் கூட, Zinn® Backups செயல்பாட்டில் உள்ள காப்புப்பிரதி அல்லது மீட்டெடுப்பை, மற்றும் அதன் WP-CLI கட்டளைகளை தொடர்ந்து இயங்க வைக்க முடியும். must-use செருகுநிரல்கள் கோப்புறைக்குள் நீங்கள் நகலெடுக்கும் ஒரு சிறிய ஏற்றான் மூலம் இது இதைச் செய்கிறது; அமைப்புகள் பக்கம் குறியீட்டைக் காட்டுகிறது."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "இல்லை, நன்றி"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "காப்புப்பிரதிகளை நிர்வகிக்க உங்களுக்கு அனுமதியில்லை."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups முடக்கப்பட்டுள்ளது, ஆனால் must-use செருகுநிரல்கள் கோப்புறையில் உள்ள அதன் ஏற்றி, செயல்பாட்டில் உள்ள எந்தவொரு காப்புநகல் அல்லது மீட்டமைப்பையும், அதன் WP-CLI கட்டளைகளையும் தொடர்ந்து செயல்பட வைக்கிறது."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "இது பின்னணியில் இயங்குவதை நிறுத்துங்கள்"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "மீட்டமைப்பானது இந்தத் தளத்தின் கோப்புகளையும் தரவுத்தளத்தையும் மாற்றியமைக்கும் என்பதை உறுதிப்படுத்த பெட்டியைத் தேர்வுசெய்யவும்."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "முதலில் சேருமிடத்தைச் சேமிக்கவும்."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "இணைக்கப்பட்டது: ஒரு சோதனை கோப்பு எழுதப்பட்டு நீக்கப்பட்டது."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "முதலில் உங்கள் Dropbox செயலியின் செயலி சாவியை உள்ளிடவும் (படிவத்தின் அருகிலுள்ள படிகளைப் பார்க்கவும்)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "இந்த வகை சேமிப்பகம் உள்நுழையாது."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "உள்நுழைவு காலாவதியானது. மீண்டும் இணை என்பதை அழுத்தவும்."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox இணைக்கப்பட்டுள்ளது."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "அமைப்புகள் சேமிக்கப்பட்டன. பின்னணி ஏற்றி: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "அமைப்புகள் சேமிக்கப்பட்டன."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "மற்றொரு காப்புப்பிரதி, மீட்டமைத்தல் அல்லது இறக்குமதி செயல்பாட்டில் உள்ளது. அது முடியும் வரை காத்திருக்கவும், அல்லது அதை ரத்துசெய்யவும்."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "பதிவேற்றம் சரியாகத் தொடங்கவில்லை. மீண்டும் தொடங்கவும்."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "துண்டு வரவில்லை. உங்கள் சேவையகம் பதிவேற்ற அளவுகளைக் கட்டுப்படுத்தக்கூடும்; மீண்டும் முயற்சிக்கவும்."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "இறக்குமதியானது இந்தத் தளத்தின் உள்ளடக்கம் மற்றும் தரவுத்தளத்தை மாற்றியமைக்கும் என்பதை உறுதிப்படுத்த பெட்டியைத் தேர்வுசெய்யவும்."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "இறக்குமதி செய்ய காப்பகத்தைத் தேர்வுசெய்யவும்: அதைப் பதிவேற்றவும், இணைப்பை ஒட்டவும், அல்லது இறக்குமதி கோப்புறையிலிருந்து ஒன்றைத் தேர்ந்தெடுக்கவும்."
 
@@ -1236,6 +1238,99 @@ msgstr "ரத்துசெய்யப்பட்டது."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "காப்புப்பிரதிகள் ஒரு சேமிப்பக இலக்கிற்குச் செல்கின்றன. வேறு ஒன்றைப் பயன்படுத்த உங்களிடம் உள்ளதைத் திருத்தவும் அல்லது அகற்றவும்."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "ஆம்"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "இல்லை"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "பதிப்பு"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "பெயரிடப்படாதது"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "இயக்கப்பட்டது"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "முடக்கப்பட்டது"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "தயார்"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "தயாராக இல்லை (இணைக்கப்பட வேண்டும்)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "காப்புப்பிரதி இலக்குகள்"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "எதுவுமில்லை: காப்புப்பிரதிகள் இந்தச் சேவையகத்தில் மட்டுமே இருக்கும்"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "கடைசி காப்புப்பிரதி"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "இதுவரை எதுவுமில்லை"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "கடைசியாக வெற்றிகரமான காப்புப்பிரதி"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "காப்புப்பிரதி அல்லது மீட்டமைத்தல் இயங்குகிறது"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (ஏற்றி நிறுவப்பட்டது: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "படிப்பதற்கு மட்டுமேயான AI முகவர் (MCP) திறன்கள்"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "இந்தத் தளத்தின் காப்புப்பிரதிகள் எங்கு செல்கின்றன மற்றும் கடைசியாக எப்போது இயக்கப்பட்டது. எந்த விசைகளும் அல்லது கடவுச்சொற்களும் இங்கே காட்டப்படாது."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "முடிந்தது"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "தோல்வியடைந்தது"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "ரத்துசெய்யப்பட்டது"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "இயங்குகிறது"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

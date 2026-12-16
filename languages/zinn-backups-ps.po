@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "د هرې برخې کچه (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "کله چې پلګ ان بند وي، نو د شاتړونو لړۍ جاري وساتئ"
 
@@ -959,86 +961,86 @@ msgstr "د لوډر کوډ په %s کې نوې فایل ته کاپي کړئ (د
 msgid "The loader could not be removed."
 msgstr "لوډر لرې نه شو."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups کولی شي په جریان کې یو بیک اپ یا بیرته راګرځول، او د هغې د WP-CLI کمانډونه، حتی که پلگ ان بند هم وي، روان وساتي. دا دا کار د یو کوچني لوډر سره ترسره کوي چې تاسو یې د must-use پلګ انونو فولډر کې کاپي کوئ؛ د ترتیباتو پاڼه کوډ ښیې."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "نه، مننه"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "تاسو د شاتړونو د اداره کولو اجازه نه لرئ."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups بند دی، خو د must-use پلګ انونو په فولډر کې د دې لوډر د هر روان بیک اپ یا بیرته راګرځولو چارې، او د هغې د WP-CLI کمانډونه فعال ساتي."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "په شالید کې د هغې د چلونې مخه ونیسئ"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "د دې تصدیق لپاره بکس په نښه کړئ چې بیا رغونه د دې سایټ فایلونه او ډیټابیس بدلوي."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "لومړی منزل خوندي کړئ."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "وصل شو: یو ازمایښتي فایل ولیکل شو او لرې شو."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "لومړی د خپل Dropbox اپلیکیشن کلي داخل کړئ (د فورمې تر څنګ ګامونه وګورئ)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "د ذخیرې دا ډول ننوتل نه کوي."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "د ننوتلو وخت پای ته ورسېد. بیا نښلول فشار ورکړئ."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox وصل دی."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "تنظیمات خوندي شول. د شاليد لوډر: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "تنظیمات خوندي شول."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "بله شاته‌ګري، بیا رغونه یا واردول روان دي. د هغې پای ته رسیدو ته انتظار وکړئ، یا یې لغوه کړئ."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "پورته کول په سمه توګه پیل نه شول. بیا پیل کړئ."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "ټوټه ونه رسېده. ستاسو سرور ممکن د اپلوډ اندازه محدود کړي؛ بیا هڅه وکړئ."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "د دې تایید لپاره چې واردول د دې سایټ مینځپانګه او ډیټابیس بدلوي، بکس په نښه کړئ."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "د واردولو لپاره یو آرشیف وټاکئ: پورته یې کړئ، یو لینک ورټومبئ، یا د واردولو له پوښۍ څخه یو وټاکئ."
 
@@ -1236,6 +1238,99 @@ msgstr "لغوه شو."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "شاته‌نيسې یو زېرمتون ځای ته ځي. د بل کارولو لپاره هغه ایډیټ یا لرې کړئ چې تاسو یې لرئ."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "هو"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "نه"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "نسخه"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "بې نومه"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "روښانه شوی"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "بند شوی"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "چمتو"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "چمتو نه دی (نښلولو ته اړتیا لري)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "د بیک اپ منزلونه"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "هیڅ نه: بیک اپونه یوازې په دې سرور پاتې کیږي"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "وروستی بیک اپ"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "تر اوسه هیڅ نشته"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "وروستی بریالی بیک اپ"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "بیک اپ یا بېرته راګرځول روان دي"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (لوډر لګول شوی: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "یوازې د لوستلو وړ AI اجنټ (MCP) وړتیاوې"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "د دې سایټ بیک اپونه چیرته ځي او وروستی کله ترسره شوی و. دلته هیڅکله کیلې یا پټنومونه نه ښودل کیږي."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "بشپړ شو"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "ناکام شو"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "لغوه شوی"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "په فعال حالت کې"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Laki ng bawat bahagi (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Panatilihing tumatakbo ang mga backup kapag naka-off ang plugin"
 
@@ -959,86 +961,86 @@ msgstr "Kopyahin ang code ng loader sa isang bagong file sa %s (ipinapakita ito 
 msgid "The loader could not be removed."
 msgstr "Hindi maalis ang loader."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Mapananatili ng Zinn® Backups na gumagana ang isang kasalukuyang backup o pagpapanumbalik, at ang mga utos nito sa WP-CLI, kahit na naka-off ang plugin. Ginagawa nito ito sa pamamagitan ng maliit na loader na kokopyahin mo sa folder ng must-use plugins; ipinapakita ng pahina ng mga setting ang code."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Hindi na, salamat"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Wala kang pahintulot na mamahala ng mga backup."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Naka-off ang Zinn® Backups, ngunit pinapanatili ng loader nito sa folder ng must-use na mga plugin na gumagana ang anumang kasalukuyang backup o pag-restore, gayundin ang mga command nito sa WP-CLI."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Itigil ang pagpapatakbo nito sa background"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Lagyan ng tsek ang kahon upang kumpirmahing papalitan ng pag-restore ang mga file at database ng site na ito."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "I-save muna ang destinasyon."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Konektado: naisulat at naalis ang isang pansubok na file."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Ilagay muna ang app key ng iyong Dropbox app (tingnan ang mga hakbang sa tabi ng form)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Ang ganitong uri ng storage ay hindi nag-sa-sign in."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Nag-expire ang pag-sign in. Pindutin muli ang Ikonekta."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Konektado ang Dropbox."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Nai-save ang mga setting. Ang background loader: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Nai-save ang mga setting."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "May isa pang backup, restore, o import na kasalukuyang tumatakbo. Maghintay hanggang sa matapos ito, o kanselahin ito."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Hindi nagsimula nang maayos ang pag-upload. Magsimula muli."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Hindi nakarating ang piraso. Maaaring nililimitahan ng iyong server ang laki ng pag-upload; subukang muli."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Lagyan ng tsek ang kahon upang kumpirmahing papalitan ng pag-import ang nilalaman at database ng site na ito."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Pumili ng archive na ii-import: i-upload ito, mag-paste ng link, o pumili mula sa folder ng pag-import."
 
@@ -1236,6 +1238,99 @@ msgstr "Kinansela."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Pumupunta ang mga backup sa isang destinasyon ng imbakan. I-edit o alisin ang mayroon ka upang gumamit ng iba."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Oo"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Hindi"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Bersyon"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Walang pangalan"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "naka-on"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "naka-off"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Handa"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "hindi handa (kailangang ikonekta)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Mga destinasyon ng backup"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Wala: mananatili lamang ang mga Backup sa server na ito"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Huling backup"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Wala pa"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Huling matagumpay na backup"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "May tumatakbong backup o restore"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (naka-install ang loader: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Mga kakayahan ng read-only na AI agent (MCP)"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Kung saan napupunta ang mga Backup ng site na ito at kung kailan pinatakbo ang huli. Walang mga key o password na ipinapakita rito."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Tapos na"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Nabigo"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Kinansela"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Tumatakbo"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

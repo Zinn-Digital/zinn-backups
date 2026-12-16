@@ -76,6 +76,8 @@ final class Plugin {
 		if ( ! is_admin() ) {
 			return;
 		}
+		// Site Health > Info (and its copied report): where backups go, the last one, never a key.
+		Site_Health::register();
 		if ( Mu_Loader::loaded_by_mu() ) {
 			// Switched off, kept running by the loader: background work and WP-CLI only, plus one
 			// notice on the Plugins screen saying so, with the way to stop it.

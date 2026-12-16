@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "اندازه هر بخش (مگابایت)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ادامه اجرای پشتیبان‌گیری در هنگام غیرفعال بودن افزونه"
 
@@ -959,86 +961,86 @@ msgstr "کد لودر را در یک پرونده جدید در %s کپی کنی
 msgid "The loader could not be removed."
 msgstr "بارگذار حذف نشد."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "افزونه Zinn® Backups می‌تواند حتی در صورت غیرفعال بودن افزونه، عملیات پشتیبان‌گیری یا بازیابی در حال انجام و دستورات WP-CLI خود را در حال اجرا نگه دارد. این کار با یک بارگذار کوچک انجام می‌شود که شما آن را در پوشه افزونه‌های ضروری (must-use) کپی می‌کنید؛ صفحه تنظیمات، کد را نشان می‌دهد."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "نه، متشکرم"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "شما مجاز به مدیریت نسخه‌های پشتیبان نیستید."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "افزونه Zinn® Backups خاموش است، اما بارگذار آن در پوشه افزونه‌های ضروری (must-use plugins)، هرگونه پشتیبان‌گیری یا بازیابی در حال انجام و دستورات WP-CLI آن را فعال نگه می‌دارد."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "اجرای آن در پس‌زمینه را متوقف کنید"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "کادر را علامت بزنید تا تأیید کنید که بازیابی، پرونده‌ها و پایگاه داده این سایت را جایگزین می‌کند."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "ابتدا مقصد را ذخیره کنید."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "متصل شد: یک پرونده آزمایشی نوشته و حذف شد."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "ابتدا کلید برنامهٔ Dropbox خود را وارد کنید (مراحل کنار فرم را ببینید)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "این نوع فضای ذخیره‌سازی وارد سیستم نمی‌شود."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "ورود به سیستم منقضی شد. لطفاً دوباره روی اتصال فشار دهید."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "دراپ‌باکس متصل است."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "تنظیمات ذخیره شد. بارگذار پس‌زمینه: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "تنظیمات ذخیره شد."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "پشتیبان‌گیری، بازیابی یا درون‌ریزی دیگری در حال اجرا است. منتظر بمانید تا تمام شود یا آن را لغو کنید."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "بارگذاری به درستی شروع نشد. لطفاً دوباره شروع کنید."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "بخش مورد نظر دریافت نشد. ممکن است سرور شما اندازه بارگذاری را محدود کرده باشد؛ دوباره تلاش کنید."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "برای تأیید اینکه درون‌ریزی محتوا و پایگاه داده این سایت را جایگزین می‌کند، کادر را علامت بزنید."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "بایگانی مورد نظر را برای درون‌ریزی انتخاب کنید: آن را بارگذاری کنید، پیوندی جای‌گذاری کنید، یا یکی را از پوشه درون‌ریزی برگزینید."
 
@@ -1236,6 +1238,99 @@ msgstr "لغو شد."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "پشتیبان‌ها به یک مقصد ذخیره‌سازی می‌روند. برای استفاده از مقصدی دیگر، مقصد فعلی خود را ویرایش یا حذف کنید."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "بله"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "خیر"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "نسخه"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "بدون نام"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "روشن"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "خاموش"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "آماده"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "آماده نیست (نیاز به اتصال دارد)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "مقصدهای پشتیبان‌گیری"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "هیچ‌کدام: نسخه‌های پشتیبان فقط روی این سرور باقی می‌مانند"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "آخرین پشتیبان‌گیری"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "هنوز موردی نیست"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "آخرین پشتیبان‌گیری موفق"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "یک پشتیبان‌گیری یا بازیابی در حال اجرا است"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (بارگذار نصب شد: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "قابلیت‌های عامل هوش مصنوعی (MCP) فقط خواندنی"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "نسخه‌های پشتیبان این سایت به کجا می‌روند و آخرین مورد چه زمانی اجرا شده است. هیچ کلید یا رمز عبوری هرگز در اینجا نشان داده نمی‌شود."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "تکمیل شد"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "ناموفق"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "لغو شد"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "در حال اجرا"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

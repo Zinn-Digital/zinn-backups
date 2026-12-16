@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -646,7 +647,8 @@ msgid "Size of each part (MB)"
 msgstr "Veličina svakog dijela (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Nastavite s izradom sigurnosnih kopija kada je priključak isključen"
 
@@ -966,86 +968,86 @@ msgstr "Kopirajte kôd učitavača u novu datoteku na %s (stranica s postavkama 
 msgid "The loader could not be removed."
 msgstr "Učitavač se nije mogao ukloniti."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups može održati sigurnosno kopiranje ili vraćanje u tijeku, kao i svoje WP-CLI naredbe, funkcionalnima čak i ako je priključak isključen. To čini s malim učitavačem koji kopirate u mapu obaveznih priključaka (must-use); stranica s postavkama prikazuje kôd."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Ne, hvala"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Nemate dopuštenje za upravljanje sigurnosnim kopijama."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups je isključen, ali njegov učitavač u mapi obaveznih priključaka (must-use plugins) održava aktivnim svako stvaranje sigurnosne kopije ili vraćanje u tijeku, kao i njegove WP-CLI naredbe."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Zaustavite izvođenje u pozadini"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Označite okvir kako biste potvrdili da vraćanje zamjenjuje datoteke i bazu podataka ovog web-mjesta."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Prvo spremite odredište."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "Povezano: testna datoteka je zapisana i uklonjena."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Prvo unesite ključ svoje Dropbox aplikacije (pogledajte korake pored obrasca)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Ova vrsta pohrane se ne prijavljuje."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Prijava je istekla. Ponovno pritisnite Poveži."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox je povezan."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Postavke su spremljene. Učitavač u pozadini: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Postavke spremljene."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Drugo sigurnosno kopiranje, vraćanje ili uvoz je u tijeku. Pričekajte da završi ili ga otkažite."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Prijenos nije ispravno započeo. Započnite ponovno."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Dio nije stigao. Vaš poslužitelj možda ograničava veličinu prijenosa; pokušajte ponovo."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Označite okvir kako biste potvrdili da uvoz zamjenjuje sadržaj i bazu podataka ove web-stranice."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Odaberite arhivu za uvoz: prenesite je, zalijepite poveznicu ili odaberite arhivu iz mape za uvoz."
 
@@ -1245,6 +1247,99 @@ msgstr "Otkazano."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Sigurnosne kopije idu na jedno odredište za pohranu. Uredite ili uklonite postojeće kako biste koristili drugo."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Da"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Ne"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Verzija"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Neimenovano"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "uključeno"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "isključeno"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Spremno"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "nije spremno (potrebno je povezivanje)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Odredišta sigurnosnih kopija"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Nijedna: sigurnosne kopije ostaju samo na ovom poslužitelju"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Zadnja sigurnosna kopija"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Još nijedan"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Zadnja uspješna sigurnosna kopija"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Izvodi se sigurnosna kopija ili vraćanje"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (učitavač instaliran: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Mogućnosti AI agenta (MCP) samo za čitanje"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Kamo idu sigurnosne kopije ovog web-mjesta i kada je posljednja pokrenuta. Ovdje se nikada ne prikazuju ključevi ni lozinke."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Završeno"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Neuspjelo"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Otkazano"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Radi"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

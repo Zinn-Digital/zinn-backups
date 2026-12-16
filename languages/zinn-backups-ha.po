@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Girmar kowane sashi (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Ci gaba da yin ajiyar waje lokacin da aka kashe manhajar"
 
@@ -959,86 +961,86 @@ msgstr "Kwafi lambar loader ɗin zuwa sabon fayil a %s (shafin saituna yana nuna
 msgid "The loader could not be removed."
 msgstr "Ba a iya cire mai ɗorawa ba."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups na iya ci gaba da aikin ajiye bayanai ko mayar da su da ke gudana, da kuma umarnin WP-CLI ɗinsa, yana aiki ko da an kashe manhajar. Yana yin haka ne da wani ɗan ƙaramin loda da kuke kwafa zuwa babban fayil ɗin manhajojin da dole ne a yi amfani da su (must-use); shafin saituna yana nuna lambar sirrin."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "A'a, na gode"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Ba a ba ku izinin sarrafa ajiyar waje ba."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "An kashe Zinn® Backups, amma manhajar lodawa ta sa da ke cikin babban fayil na must-use plugins tana sa duk wani aikin adana bayanai ko dawo da su da ke kan gudana, da kuma umarnin WP-CLI na sa, su ci gaba da aiki."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Dakatar da shi daga aiki a bango"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Yi alama a akwatin don tabbatar da cewa mayar da bayanan zai maye gurbin fayiloli da rumbun adana bayanai na wannan rukunin yanar gizo."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Ajiye makomar da farko."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "An haɗa: an rubuta fayil ɗin gwaji kuma an cire shi."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Da farko shigar da maɓallin manhaja na manhajar Dropbox ɗinku (duba matakan da ke kusa da fom ɗin)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Irin wannan ma'ajiya ba ta shiga."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Lokacin shiga ya ƙare. Danna Haɗa kuma."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "An haɗa Dropbox."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "An ajiye saituna. Mai lodi a bango: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "An ajiye saitunan."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Wani aikin ajiye bayanan sirri, mayarwa ko shigo da shi na gudana. Jira ya kammala, ko kuma ka soke shi."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Ba a fara loda fayil ɗin yadda ya kamata ba. Sake farawa."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Guntun bai iso ba. Sabar ɗinka na iya iyakance girman lodi; sake gwadawa."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Yi alama a akwatin don tabbatar da cewa shigo da kaya yana maye gurbin abun ciki da bayanan wannan rukunin yanar gizon."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Zaɓi rumbun ajiya da za a shigo da shi: loda shi, liƙa hanyar haɗi, ko zaɓi ɗaya daga babban fayil ɗin shigo da kaya."
 
@@ -1236,6 +1238,99 @@ msgstr "An soke."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Ajiye bayanan baya yana tafiya zuwa makoma ɗaya ta ajiya. Gyara ko cire wanda kake da shi don amfani da wani daban."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Ee"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "A'a"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Iri"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "Ba a sa suna ba"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "kunna"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "a kashe"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "A shirye"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "ba a shirye ba (yana buƙatar haɗawa)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Wuraren ajiyar ajiya"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Babu: ajiye bayanai yana kasancewa a wannan saba kawai"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Ajiyar ajiya ta ƙarshe"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Babu tukuna"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Ajiyar ajiya ta ƙarshe da ta yi nasara"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Ana kan gudanar da aikin ajiyar ajiya ko mayarwa"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (an shigar da mai ɗora kaya: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Iyakokin wakilin AI (MCP) na karantawa kawai"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Inda ajiye bayanan wannan shafi ke tafiya da lokacin da aka yi na ƙarshe. Ba a taɓa nuna maɓallan sirri ko kalmomin sirri a nan ba."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Gama"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Ba a yi nasara ba"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "An soke"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Yana aiki"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."

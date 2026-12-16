@@ -12,6 +12,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: zinn-backups.php
 #: includes/class-admin.php:50
+#: includes/class-site-health.php:167
 msgid "Zinn® Backups"
 msgstr "Zinn® Backups"
 
@@ -643,7 +644,8 @@ msgid "Size of each part (MB)"
 msgstr "Madhësia e secilës pjesë (MB)"
 
 #: includes/class-admin.php:532
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
+#: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Vazhdoni kryerjen e kopjeve rezervë kur shtojca është e çaktivizuar"
 
@@ -959,86 +961,86 @@ msgstr "Kopjoni kodin e ngarkuesit në një skedar të ri te %s (faqja e cilësi
 msgid "The loader could not be removed."
 msgstr "Ngarkuesi nuk mund të hiqej."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code."
 msgstr "Zinn® Backups mund të mbajë në punë një kopje rezervë ose rikthim në proces, si dhe komandat e tij WP-CLI, edhe nëse shtojca është e çaktivizuar. Këtë e bën me një ngarkues të vogël që ju e kopjoni në dosjen e shtojcave must-use; faqja e cilësimeve shfaq kodin."
 
-#: includes/class-plugin.php:149
+#: includes/class-plugin.php:151
 msgid "No thanks"
 msgstr "Jo, faleminderit"
 
-#: includes/class-plugin.php:160
-#: includes/class-plugin.php:177
-#: includes/class-plugin.php:206
-#: includes/class-plugin.php:244
+#: includes/class-plugin.php:162
+#: includes/class-plugin.php:179
+#: includes/class-plugin.php:208
+#: includes/class-plugin.php:246
 msgid "You are not allowed to manage backups."
 msgstr "Nuk ju lejohet të administroni kopje rezervë."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Zinn® Backups is switched off, but its loader in the must-use plugins folder keeps any backup or restore in progress, and its WP-CLI commands, working."
 msgstr "Zinn® Backups është i çaktivizuar, por ngarkuesi i tij në dosjen e shtojcave must-use e mban në punë çdo kopje rezervë apo rikthim në proces, si dhe komandat e tij WP-CLI."
 
-#: includes/class-plugin.php:196
+#: includes/class-plugin.php:198
 msgid "Stop it running in the background"
 msgstr "Ndaleni ekzekutimin e tij në prapaskenë"
 
-#: includes/class-plugin.php:344
+#: includes/class-plugin.php:346
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Caktoni kutinë për të konfirmuar se rikthimi zëvendëson skedarët dhe bazën e të dhënave të këtij sajti."
 
-#: includes/class-plugin.php:419
-#: includes/class-plugin.php:438
+#: includes/class-plugin.php:421
+#: includes/class-plugin.php:440
 msgid "Save the destination first."
 msgstr "Ruani fillimisht destinacionin."
 
-#: includes/class-plugin.php:422
+#: includes/class-plugin.php:424
 msgid "Connected: a test file was written and removed."
 msgstr "U lidh: një skedar prove u shkrua dhe u hoq."
 
-#: includes/class-plugin.php:454
+#: includes/class-plugin.php:456
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Vendosni fillimisht çelësin e aplikacionit tuaj Dropbox (shihni hapat pranë formularit)."
 
-#: includes/class-plugin.php:467
+#: includes/class-plugin.php:469
 msgid "This kind of storage does not sign in."
 msgstr "Ky lloj ruajtjeje nuk identifikohet."
 
-#: includes/class-plugin.php:484
+#: includes/class-plugin.php:486
 msgid "The sign-in expired. Press Connect again."
 msgstr "Hyrja skadoi. Shtypni sërish Lidhu."
 
-#: includes/class-plugin.php:490
+#: includes/class-plugin.php:492
 msgid "Dropbox is connected."
 msgstr "Dropbox është i lidhur."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:564
+#: includes/class-plugin.php:566
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Cilësimet u ruajtën. Ngarkuesi në prapaskenë: %s"
 
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:568
 msgid "Settings saved."
 msgstr "Rregullimet u ruajtën."
 
-#: includes/class-plugin.php:582
+#: includes/class-plugin.php:584
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Një tjetër kopje rezervë, rikthim ose importim është duke u kryer. Prisni që të përfundojë, ose anulojeni."
 
-#: includes/class-plugin.php:608
+#: includes/class-plugin.php:610
 msgid "The upload was not started properly. Start again."
 msgstr "Ngarkimi nuk filloi siç duhet. Filloni përsëri."
 
-#: includes/class-plugin.php:612
+#: includes/class-plugin.php:614
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Pjesa nuk mbërriti. Serveri juaj mund të kufizojë madhësitë e ngarkimit; provoni përsëri."
 
-#: includes/class-plugin.php:636
+#: includes/class-plugin.php:638
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Shënoni kutinë për të konfirmuar se importimi zëvendëson përmbajtjen dhe bazën e të dhënave të kësaj faqeje."
 
-#: includes/class-plugin.php:702
+#: includes/class-plugin.php:704
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Zgjidhni një arkiv për të importuar: ngarkojeni atë, ngjitni një lidhje ose zgjidhni një nga dosja e importit."
 
@@ -1236,6 +1238,99 @@ msgstr "U anulua."
 #: includes/class-settings.php:171
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Kopjet rezervë shkojnë në një destinacion ruajtjeje. Redaktoni ose hiqni atë që keni për të përdorur një tjetër."
+
+#: includes/class-site-health.php:96
+msgid "Yes"
+msgstr "Po"
+
+#: includes/class-site-health.php:97
+msgid "No"
+msgstr "Jo"
+
+#: includes/class-site-health.php:100
+msgid "Version"
+msgstr "Versioni"
+
+#. translators: 1: destination name, 2: kind of storage, 3: "switched on" or "switched off", 4: "ready" or "not ready".
+#: includes/class-site-health.php:110
+#, php-format
+msgid "%1$s (%2$s): %3$s, %4$s"
+msgstr "%1$s (%2$s): %3$s, %4$s"
+
+#: includes/class-site-health.php:111
+msgid "Unnamed"
+msgstr "I paemërtuar"
+
+#: includes/class-site-health.php:113
+msgid "switched on"
+msgstr "aktivizuar"
+
+#: includes/class-site-health.php:113
+msgid "switched off"
+msgstr "fikur"
+
+#: includes/class-site-health.php:114
+msgid "ready"
+msgstr "Gati"
+
+#: includes/class-site-health.php:114
+msgid "not ready (needs connecting)"
+msgstr "jo gati (kërkon lidhje)"
+
+#: includes/class-site-health.php:118
+msgid "Backup destinations"
+msgstr "Destinacionet e kopjeve rezervë"
+
+#: includes/class-site-health.php:119
+msgid "None: backups stay on this server only"
+msgstr "Asnjë: kopjet rezervë mbeten vetëm në këtë server"
+
+#: includes/class-site-health.php:136
+msgid "Last backup"
+msgstr "Kopja e fundit rezervë"
+
+#: includes/class-site-health.php:137
+#: includes/class-site-health.php:142
+msgid "None yet"
+msgstr "Ende asnjë"
+
+#: includes/class-site-health.php:141
+msgid "Last successful backup"
+msgstr "Kopja e fundit rezervë e suksesshme"
+
+#: includes/class-site-health.php:146
+msgid "A backup or restore is running"
+msgstr "Një kopje rezervë ose rikthim po ekzekutohet"
+
+#. translators: 1: "Yes" or "No" (the setting), 2: "Yes" or "No" (the loader file is in place).
+#: includes/class-site-health.php:154
+#, php-format
+msgid "%1$s (loader installed: %2$s)"
+msgstr "%1$s (ngarkuesi i instaluar: %2$s)"
+
+#: includes/class-site-health.php:161
+msgid "Read-only AI agent (MCP) abilities"
+msgstr "Aftësitë vetëm-për-lexim të agjentit AI (MCP)"
+
+#: includes/class-site-health.php:168
+msgid "Where this site's backups go and when the last one ran. No keys or passwords are ever shown here."
+msgstr "Ku shkojnë kopjet rezervë të kësaj faqeje dhe kur u krye e fundit. Këtu nuk shfaqet kurrë asnjë çelës ose fjalëkalim."
+
+#: includes/class-site-health.php:183
+msgid "finished"
+msgstr "Përfunduar"
+
+#: includes/class-site-health.php:184
+msgid "failed"
+msgstr "Dështoi"
+
+#: includes/class-site-health.php:185
+msgid "cancelled"
+msgstr "Anuluar"
+
+#: includes/class-site-health.php:186
+msgid "running"
+msgstr "Në ekzekutim"
 
 #: includes/class-sql-importer.php:90
 msgid "The database file could not be opened."
