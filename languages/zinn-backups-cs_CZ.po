@@ -198,7 +198,7 @@ msgstr "%1$d souborů zapsáno do %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Zálohy"
 
@@ -803,7 +803,7 @@ msgstr "Later přírůstkové zálohy jsou vytvořeny na této. Nejprve odstraň
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Cíl s tímto ID neexistuje. Podívejte se na: wp zinn-backups destination list"
 
@@ -1251,7 +1251,7 @@ msgstr "%1$s — opakovaný pokus za %2$d sekund."
 msgid "Cancelled."
 msgstr "Zrušeno."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Zálohy směřují do jednoho cílového úložiště. Chcete-li použít jiné, upravte nebo odstraňte to stávající."
 
@@ -1696,59 +1696,151 @@ msgstr "Uživatelská příručka: AI agenti a MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumentace pro vývojáře: schopnosti, REST a MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Přečtěte si zálohy tohoto webu, probíhající zálohu a místo, kde jsou zálohy uloženy."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "Zálohy tohoto webu, pouze pro čtení: nic zde nespouští, neobnovuje ani nemaže zálohu."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "Zálohy tohoto webu: prohlédněte si je a novou spusťte pouze tehdy, pokud vlastník webu povoluje AI zálohy. Nic zde neobnovuje ani nemaže zálohu."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "Zobrazit seznam záloh"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Vypíše každou kompletní zálohu v úložišti, které tento web používá, od nejnovější: kdy byla vytvořena, co obsahuje, její velikost a zda je šifrována (fresh: true načte úložiště znovu namísto desetiminutového seznamu)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "Přečtěte stav zálohy"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Vrací právě běžící zálohu, obnovení nebo import (fázi a průběh) a poslední dokončené úlohy včetně způsobu jejich ukončení."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "Vypsat, kde jsou zálohy uloženy"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Vypisuje úložiště, do kterého tento web zálohuje: jeho název, jeho druh (Dropbox, Google Drive, kompatibilní s S3), zda je zapnuto a zda je přihlášeno. Jeho nastavení a klíče se nikdy nevrací."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "Přečtěte si přehled ochrany"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "Uvádí, zda je tento web nyní chráněn (přihlášené úložiště a úspěšná záloha za posledních 7 dní), a pokud ne, každý důvod proč: žádné úložiště, nepřihlášené úložiště, nikdy nezálohováno, poslední záloha je příliš stará, poslední záloha selhala. Také vrací poslední a poslední úspěšnou zálohu, kolik úložišť je připraveno a zda běží úloha."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "Přečtěte si nastavení zálohy"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "Vrací nastavení zálohy: zda jsou zahrnuty základní soubory WordPressu, vynechané složky, velikost části archivu v MB, zda je zapnut zavaděč trvalého běhu a zda jsou povoleni agenti AI. Klíče úložiště se nikdy nevracejí."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "Spustit zálohu"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "Spustí zálohu do úložiště, které tento web již používá (co: úplná, databáze nebo soubory; volitelná poznámka). Funguje pouze tehdy, pokud vlastník webu povolil AI zálohy na kartě nastavení Zinn® Backups, a to po omezenou dobu a na omezený počet spuštění. Informace o postupu naleznete v části get-status. Nikdy neobnovuje, nemaže ani nemění umístění, kam zálohy směřují."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Úložiště záloh se nepodařilo přečíst: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "Na tomto webu již běží záloha, obnovení nebo import. Přečtěte si get-status a zkuste to znovu po dokončení."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "Tento web nemá žádné přihlášené úložiště, do kterého by mohl vytvářet zálohy. Požádejte vlastníka webu, aby nějaké připojil na kartě Úložiště v Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "Záloha byla zahájena. Její průběh můžete sledovat pomocí get-status; po dokončení ji zobrazí list-backups."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "AI zálohy nejsou na tomto webu povoleny. Požádejte vlastníka webu o povolení AI záloh na kartě nastavení Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "Oprávnění vlastníka webu pro AI zálohy vypršelo. Požádejte jej, aby AI zálohy znovu povolil."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "Každé spuštění zálohy povolené vlastníkem webu bylo využito. Požádejte jej, aby zálohy pomocí AI znovu povolil."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "Heslo aplikace"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "Nemáte oprávnění k této akci."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "Zálohy AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "Povolte připojeným AI agentům spustit zálohu do vašeho vlastního úložiště na omezenou dobu a počet spuštění. Nikdy nemohou obnovovat, mazat ani měnit, kam se zálohy ukládají."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "Povoleno: využito %1$d z %2$d spuštění, končí %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "Zastavit AI zálohy nyní"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 hodina"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 hodin"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 dní"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "Pro"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "Povolená spuštění"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "Povolit zálohy AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "AI agenti záloh spuštěni"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: Agent AI zahájil v %s proces: záloha."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

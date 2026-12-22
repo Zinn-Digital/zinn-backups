@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.3.5
+Stable tag: 1.4.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,9 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.4.0 =
+* AI agents can start a backup, but only while you allow it: on the Settings tab give a time-limited permission (1 hour, 24 hours or 7 days, up to 10 starts), see every start an agent made, and end it at any time.
 
 = 1.3.5 =
 * The AI visibility link in the Zinn® panel now goes straight to its page.

@@ -198,7 +198,7 @@ msgstr "%1$d கோப்புகள் %2$s இல் எழுதப்பட
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "காப்புப்பிரதிகள்"
 
@@ -789,7 +789,7 @@ msgstr "Later அதிகரிக்கும் காப்புப்ப�
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "அந்த ஐடியுடன் இலக்கு எதுவும் இல்லை. பார்க்க: wp zinn-backups destination list"
 
@@ -1235,7 +1235,7 @@ msgstr "%1$s — %2$d வினாடிகளில் மீண்டும்
 msgid "Cancelled."
 msgstr "ரத்துசெய்யப்பட்டது."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "காப்புப்பிரதிகள் ஒரு சேமிப்பக இலக்கிற்குச் செல்கின்றன. வேறு ஒன்றைப் பயன்படுத்த உங்களிடம் உள்ளதைத் திருத்தவும் அல்லது அகற்றவும்."
 
@@ -1680,59 +1680,151 @@ msgstr "பயனர் வழிகாட்டி: AI முகவர்கள
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "டெவலப்பர் ஆவணங்கள்: திறன்கள், REST மற்றும் MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "இந்த தளத்தின் காப்புப்பிரதிகள், செயல்பாட்டில் உள்ள காப்புப்பிரதி மற்றும் காப்புப்பிரதிகள் எங்கு சேமிக்கப்பட்டுள்ளன என்பதைப் படிக்கவும்."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "இந்த தளத்தின் காப்புப்பிரதிகள், படிக்க மட்டும்: இங்கு எதுவும் ஒரு காப்புப்பிரதியைத் தொடங்கவோ, மீட்டமைக்கவோ அல்லது நீக்கவோ செய்யாது."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "இந்தத் தளத்தின் காப்புப்பிரதிகள்: அவற்றைப் படியுங்கள், மேலும் தளத்தின் உரிமையாளர் AI காப்புப்பிரதிகளை அனுமதிக்கும் போது மட்டுமே ஒன்றைத் தொடங்குங்கள். இங்குள்ள எதுவும் காப்புப்பிரதியை மீட்டமைக்கவோ நீக்கவோ செய்யாது."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "காப்புப்பிரதிகளைப் பட்டியலிடுங்கள்"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "இந்த தளம் பயன்படுத்தும் சேமிப்பகத்தில் உள்ள ஒவ்வொரு முழுமையான காப்புப்பிரதியையும் பட்டியலிடுகிறது, புதியது முதலில்: அது எப்போது உருவாக்கப்பட்டது, அதில் என்ன உள்ளது, அதன் அளவு மற்றும் அது என்க்ரிப்ட் செய்யப்பட்டுள்ளதா (fresh: true என்பது பத்து நிமிட பட்டியலுக்கு பதிலாக சேமிப்பகத்தை மீண்டும் படிக்கிறது)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "காப்புப்பிரதி நிலையைப் படிக்கவும்"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "தற்போது இயங்கும் காப்புப்பிரதி, மீட்டமைத்தல் அல்லது இறக்குமதி (நிலை மற்றும் முன்னேற்றம்), மற்றும் கடைசியாக முடிந்த பணிகள் ஒவ்வொன்றும் எவ்வாறு முடிந்தன என்பதையும் வழங்குகிறது."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "காப்புப்பிரதிகள் எங்கு சேமிக்கப்படுகின்றன என்பதைப் பட்டியலிடுங்கள்"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "இந்த தளம் காப்புப் பிரதி எடுக்கும் சேமிப்பகத்தைப் பட்டியலிடுகிறது: அதன் பெயர், அதன் வகை (Dropbox, Google Drive, S3-இணக்கமானது), அது இயக்கப்பட்டுள்ளதா மற்றும் உள்நுழைந்துள்ளதா என்பது. அதன் அமைப்புகள் மற்றும் விசைகள் எப்போதும் திருப்பித் தரப்படாது."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "பாதுகாப்பு மேலோட்டத்தைப் படிக்கவும்"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "இந்தத் தளம் இப்போது பாதுகாக்கப்பட்டுள்ளதா (உள்நுழைந்த சேமிப்பகம் மற்றும் கடந்த 7 நாட்களில் ஒரு வெற்றிகரமான காப்புப்பிரதி) என்பதையும், அவ்வாறு இல்லையெனில், அதற்கான ஒவ்வொரு காரணத்தையும் கூறுகிறது: சேமிப்பகம் இல்லை, சேமிப்பகம் உள்நுழையப்படவில்லை, ஒருபோதும் காப்புப்பிரதி எடுக்கப்படவில்லை, கடைசி காப்புப்பிரதி மிகவும் பழையது, கடைசி காப்புப்பிரதி தோல்வியடைந்தது. மேலும் கடைசி மற்றும் கடைசி வெற்றிகரமான காப்புப்பிரதி, எத்தனை சேமிப்பகங்கள் தயாராக உள்ளன மற்றும் பணி ஏதேனும் இயங்குகிறதா என்பதையும் திருப்பி அனுப்புகிறது."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "காப்புப்பிரதி அமைப்புகளைப் படிக்கவும்"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "காப்புப்பிரதி அமைப்புகளை வழங்குகிறது: WordPress அடிப்படை கோப்புகள் சேர்க்கப்பட்டுள்ளனவா, தவிர்க்கப்பட்ட கோப்புறைகள், MB இல் காப்பகப் பகுதியின் அளவு, தொடர்ந்து இயங்கும் ஏற்றி இயக்கத்தில் உள்ளதா மற்றும் AI முகவர்கள் அனுமதிக்கப்பட்டுள்ளார்களா என்பது இதில் அடங்கும். சேமிப்பக விசைகள் ஒருபோதும் வழங்கப்படாது."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "காப்புப்பிரதியைத் தொடங்கு"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "இந்த தளம் ஏற்கனவே பயன்படுத்தும் சேமிப்பகத்தில் ஒரு காப்புப்பிரதியைத் தொடங்குகிறது (எவை: முழுமையானது, தரவுத்தளம் அல்லது கோப்புகள்; ஒரு விருப்பக் குறிப்பு). தளத்தின் உரிமையாளர் Zinn® Backups அமைப்புகள் தாவலில் வரையறுக்கப்பட்ட நேரம் மற்றும் தொடக்கங்களின் எண்ணிக்கைக்கு AI காப்புப்பிரதிகளை அனுமதித்திருக்கும் போது மட்டுமே செயல்படும். முன்னேற்றத்தை அறிய get-status ஐப் படிக்கவும். இது காப்புப்பிரதிகள் சேமிக்கப்படும் இடத்தை ஒருபோதும் மீட்டமைக்கவோ, நீக்கவோ அல்லது மாற்றவோ செய்யாது."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "காப்புப்பிரதி சேமிப்பகத்தைப் படிக்க முடியவில்லை: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "இந்த தளத்தில் ஏற்கனவே ஒரு காப்புப்பிரதி, மீட்டமைப்பு அல்லது இறக்குமதி இயங்குகிறது. get-status என்பதைப் படித்து, அது முடிந்ததும் மீண்டும் முயற்சிக்கவும்."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "காப்புப்பிரதிகள் எடுக்க இந்த தளத்தில் உள்நுழைந்த சேமிப்பகம் எதுவும் இல்லை. Zinn® Backups சேமிப்பகத் தாவலில் ஒன்றை இணைக்குமாறு தளத்தின் உரிமையாளரைக் கேளுங்கள்."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "காப்புப்பிரதி தொடங்கப்பட்டது. அதன் முன்னேற்றத்தை அறிய get-status-ஐப் படிக்கவும்; அது முடிந்ததும் list-backups அதைக் காட்டும்."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "இந்த தளத்தில் AI காப்புப்பிரதிகள் அனுமதிக்கப்படவில்லை. Zinn® Backups அமைப்புகள் தாவலில் AI காப்புப்பிரதிகளை அனுமதிக்குமாறு தள உரிமையாளரிடம் கேளுங்கள்."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "AI காப்புப்பிரதிகளுக்கான தள உரிமையாளரின் அனுமதி காலாவதியாகிவிட்டது. AI காப்புப்பிரதிகளை மீண்டும் அனுமதிக்குமாறு அவர்களிடம் கேளுங்கள்."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "தளத்தின் உரிமையாளர் அனுமதித்த ஒவ்வொரு காப்புப்பிரதி தொடக்கமும் பயன்படுத்தப்பட்டுவிட்டது. மீண்டும் AI காப்புப்பிரதிகளை அனுமதிக்குமாறு அவர்களிடம் கேளுங்கள்."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "பயன்பாட்டுக் கடவுச்சொல்"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "இதைச் செய்ய உங்களுக்கு அனுமதி இல்லை."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "AI காப்புப்பிரதிகள்"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "இணைக்கப்பட்ட AI முகவர்கள் உங்கள் சொந்த சேமிப்பகத்தில் ஒரு காப்புப்பிரதியைத் தொடங்க அனுமதிக்கவும், இது குறிப்பிட்ட காலத்திற்கும் தொடக்கங்களின் எண்ணிக்கைக்கும் மட்டுமே. காப்புப்பிரதிகள் எங்கு செல்கின்றன என்பதை அவர்களால் மீட்டெடுக்கவோ, நீக்கவோ அல்லது மாற்றவோ முடியாது."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "அனுமதிக்கப்பட்டது: %2$d தொடக்கங்களில் %1$d பயன்படுத்தப்பட்டது, %3$s அன்று முடிவடைகிறது."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "AI காப்புப்பிரதிகளை இப்போது நிறுத்தவும்"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 மணிநேரம்"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 மணிநேரம்"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 நாட்கள்"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "இதற்காக"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "அனுமதிக்கப்பட்ட தொடக்கங்கள்"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "AI காப்புப்பிரதிகளை அனுமதி"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "காப்புப்பிரதிகள் AI முகவர்கள் தொடங்கப்பட்டன"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: %s இல் AI முகவர் ஒரு காப்புப்பிரதி-ஐத் தொடங்கினார்."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

@@ -198,7 +198,7 @@ msgstr "%1$d fișiere scrise în %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Copii de rezervă"
 
@@ -796,7 +796,7 @@ msgstr "Copiile de rezervă incrementale Later sunt construite pe aceasta. Șter
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Nicio destinație cu acel ID. Vezi: wp zinn-backups destination list"
 
@@ -1244,7 +1244,7 @@ msgstr "%1$s — se reîncearcă în %2$d secunde."
 msgid "Cancelled."
 msgstr "Anulat."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Copiile de rezervă merg la o singură destinație de stocare. Editează-o sau elimin-o pe cea pe care o ai pentru a folosi una diferită."
 
@@ -1689,59 +1689,151 @@ msgstr "Ghidul utilizatorului: Agenți AI și MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Documentație pentru dezvoltatori: capacități, REST și MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Citește copiile de rezervă ale acestui site, copia de rezervă în curs și locul unde sunt stocate copiile de rezervă."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "Copiile de rezervă ale acestui site, doar citire: nimic de aici nu pornește, nu restaurează și nu șterge o copie de rezervă."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "Copiile de rezervă ale acestui site: citește-le și pornește una numai dacă proprietarul site-ului permite copii de rezervă AI. Nimic de aici nu restaurează și nu șterge o copie de rezervă."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "Listează copiile de rezervă"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Listează fiecare copie de rezervă completă din spațiul de stocare pe care îl folosește acest site, începând cu cea mai recentă: când a fost creată, ce conține, dimensiunea sa și dacă este criptată (fresh: true citește din nou spațiul de stocare în loc de lista de zece minute)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "Citește starea copiei de rezervă"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Returnează operațiunea de copie de rezervă, restaurare sau import care rulează acum (etapa și progresul) și ultimele activități finalizate, împreună cu modul în care s-a încheiat fiecare."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "Listează unde sunt stocate copiile de rezervă"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Listează spațiul de stocare pe care acest site face backup: numele său, tipul său (Dropbox, Google Drive, compatibil cu S3), dacă este activat și dacă este conectat. Setările și cheile sale nu sunt returnate niciodată."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "Citește prezentarea generală a protecției"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "Indică dacă acest site este protejat acum (o stocare conectată și o copie de rezervă reușită în ultimele 7 zile) și, dacă nu, fiecare motiv: nicio stocare, stocare neconectată, nicio copie de rezervă efectuată vreodată, ultima copie de rezervă este prea veche, ultima copie de rezervă a eșuat. De asemenea, returnează ultima copie de rezervă și ultima copie de rezervă reușită, câte stocări sunt gata și dacă rulează o activitate."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "Citește setările copiei de rezervă"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "Returnează setările copiei de rezervă: dacă fișierele de bază WordPress sunt incluse, dosarele omise, dimensiunea părții de arhivă în MB, dacă modul de încărcare continuă este activat și dacă agenții AI sunt permiși. Cheile de stocare nu sunt returnate niciodată."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "Pornește o copie de rezervă"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "Pornește o copie de rezervă în spațiul de stocare pe care acest site îl folosește deja (ce anume: completă, bază de date sau fișiere; o notă opțională). Funcționează numai dacă proprietarul site-ului a permis copii de rezervă AI în fila setări din Zinn® Backups, pentru un timp și un număr limitat de porniri. Citește get-status pentru progres. Nu restaurează, nu șterge și nu modifică niciodată destinația copiilor de rezervă."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Stocarea copiei de rezervă nu a putut fi citită: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "O copie de rezervă, o restaurare sau un import rulează deja pe acest site. Citește get-status și încearcă din nou după ce se termină."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "Acest site nu are o stocare conectată pentru salvarea de copii de rezervă. Roagă proprietarul site-ului să conecteze una din fila Stocare din Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "Copia de rezervă a început. Citește get-status pentru progresul acesteia; list-backups o afișează după finalizare."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "Copiile de rezervă AI nu sunt permise pe acest site. Cere-i proprietarului site-ului să permită copii de rezervă AI în fila de setări Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "Permisiunea proprietarului de site pentru copii de rezervă prin AI a expirat. Roagă-l să permită din nou copii de rezervă prin AI."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "Fiecare pornire de copie de rezervă permisă de proprietarul site-ului a fost utilizată. Roagă-l să permită din nou copiile de rezervă AI."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "Parolă de aplicație"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "Nu ai permisiunea să faci acest lucru."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "Copii de rezervă AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "Permite agenților AI conectați să inițieze o copie de rezervă în propriul tău spațiu de stocare, pentru o perioadă de timp și un număr limitat de porniri. Aceștia nu pot restaura, șterge sau modifica niciodată destinația copiilor de rezervă."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "Permis: %1$d din %2$d porniri utilizate, se încheie la %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "Oprește copiile de rezervă AI acum"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 oră"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 de ore"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 zile"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "Pentru"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "Porniri permise"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "Permite copii de rezervă AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "Agenții AI pentru copii de rezervă au pornit"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: un agent AI a pornit o copie de rezervă la %s."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

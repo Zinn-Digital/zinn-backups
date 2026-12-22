@@ -79,6 +79,9 @@ final class Settings {
 		}
 		if ( array_key_exists( 'mcp', $input ) ) {
 			$all['mcp'] = ! empty( $input['mcp'] );
+			if ( ! $all['mcp'] ) {
+				delete_option( 'zinn_backups_ai_grant' ); // Switching AI agents off ends the AI backups permission too (docs/977 §12).
+			}
 		}
 		update_option( self::OPTION, $all, false );
 	}

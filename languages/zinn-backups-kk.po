@@ -198,7 +198,7 @@ msgstr "%1$d файл %2$s ішіне жазылды"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Резервтік көшірмелер"
 
@@ -789,7 +789,7 @@ msgstr "Later қадамдық резервтік көшірмелері осы�
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Мұндай идентификаторы бар тағайындау орны жоқ. Қараңыз: wp zinn-backups destination list"
 
@@ -1235,7 +1235,7 @@ msgstr "%1$s — %2$d секундтан кейін қайта әрекет жа
 msgid "Cancelled."
 msgstr "Бас тартылды."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Резервтік көшірмелер бір сақтау орнына жіберіледі. Басқасын пайдалану үшін барын өңдеңіз немесе жойыңыз."
 
@@ -1680,59 +1680,151 @@ msgstr "Пайдаланушы нұсқаулығы: AI агенттері жә�
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Әзірлеуші құжаттамасы: мүмкіндіктер, REST және MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Бұл сайттың резервтік көшірмелерін, орындалып жатқан резервтік көшірмені және резервтік көшірмелер қайда сақталатынын оқыңыз."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "Бұл сайттың резервтік көшірмелері, тек оқу үшін: мұнда ештеңе резервтік көшірмені бастамайды, қалпына келтірмейді немесе жоймайды."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "Осы сайттың резервтік көшірмелері: оларды оқыңыз және сайт иесі AI резервтік көшірмелеріне рұқсат бергенде ғана біреуін бастаңыз. Мұнда ештеңе резервтік көшірмені қалпына келтірмейді немесе жоймайды."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "Резервтік көшірмелер тізімін шығару"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Бұл сайт пайдаланатын жадтағы әрбір толық резервтік көшірмені ең жаңасынан бастап тізімдейді: қашан жасалғаны, не бар екені, оның өлшемі және шифрланған-шифрланбағаны (fresh: true он минуттық тізімнің орнына жадты қайта оқиды)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "Резервтік көшірме күйін оқыңыз"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Қазір орындалып жатқан резервтік көшірмені, қалпына келтіруді немесе импортты (кезеңі мен барысын), сондай-ақ соңғы аяқталған тапсырмаларды олардың әрқайсысы қалай аяқталғанымен бірге қайтарады."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "Резервтік көшірмелердің қайда сақталатынын тізімдеу"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Бұл сайттың сақтық көшірмесі сақталатын жадты тізімдейді: оның атауы, түрі (Dropbox, Google Drive, S3-үйлесімді), оның қосулы болуы және оған кіру мәртебесі. Оның параметрлері мен кілттері ешқашан қайтарылмайды."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "Қорғанысқа жалпы шолуды оқыңыз"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "Бұл сайттың қазір қорғалғанын (соңғы 7 күнде кірген жад және сәтті резервтік көшірме) және қорғалмаған болса, оның әрбір себебін көрсетеді: жад жоқ, жадқа кірмеген, резервтік көшірме ешқашан жасалмаған, соңғы резервтік көшірме тым ескі, соңғы резервтік көшірме сәтсіз аяқталды. Сондай-ақ соңғы және соңғы сәтті резервтік көшірмені, қанша жад дайын екенін және тапсырманың орындалып жатқанын қайтарады."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "Резервтік көшірме параметрлерін оқыңыз"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "Резервтік көшірме параметрлерін қайтарады: WordPress негізгі файлдары қамтылған ба, шығарылған қалталар, архив бөлігінің көлемі МБ-пен, жұмысты жалғастыру жүктеуіші қосулы ма және AI агенттеріне рұқсат етілген бе. Жад кілттері ешқашан қайтарылмайды."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "Резервтік көшірмені бастау"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "Бұл сайт бұрыннан пайдаланып келе жатқан жадқа резервтік көшірме жасауды бастайды (нені: толық, дерекқор немесе файлдар; қосымша жазба). Тек сайт иесі Zinn® Backups параметрлер қойындысында жасанды интеллект арқылы резервтік көшірме жасауға рұқсат бергенде ғана шектеулі уақыт пен бастау саны бойынша жұмыс істейді. Барысын көру үшін get-status оқыңыз. Ол резервтік көшірмелер баратын орынды ешқашан қалпына келтірмейді, жоймайды немесе өзгертпейді."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Резервтік көшірме жадын оқу мүмкін болмады: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "Бұл сайтта резервтік көшірме жасау, қалпына келтіру немесе импорттау әлдеқашан орындалуда. get-status оқып шығыңыз және ол аяқталғаннан кейін әрекетті қайталаңыз."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "Бұл сайтта резервтік көшірмелер сақталатын жүйеге кірген жад жоқ. Сайт иесінен Zinn® Backups Жад қойындысында біреуін қосуды сұраңыз."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "Резервтік көшірме басталды. Оның орындалу барысын білу үшін get-status оқыңыз; ол аяқталғанда list-backups оны көрсетеді."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "Бұл сайтта AI резервтік көшірмелеріне рұқсат етілмейді. Сайт иесінен Zinn® Backups параметрлер қойындысында AI резервтік көшірмелеріне рұқсат беруін сұраңыз."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "Сайт иесінің AI резервтік көшірмелеріне берген рұқсатының мерзімі аяқталды. Одан AI резервтік көшірмелеріне қайта рұқсат беруін сұраңыз."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "Сайт иесі рұқсат берген әрбір резервтік көшірме басталуы пайдаланылды. Олардан AI резервтік көшірмелеріне қайтадан рұқсат беруін сұраңыз."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "Қолданба құпиясөзі"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "Бұны істеуге сізге рұқсат берілмеген."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "ЖИ резервтік көшірмелері"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "Қосылған AI агенттеріне шектеулі уақыт пен бастау саны ішінде өзіңіздің жадыңызға резервтік көшірме жасауды бастауға рұқсат беріңіз. Олар ешқашан резервтік көшірмелерді қалпына келтіре, жоя немесе олардың сақталатын орнын өзгерте алмайды."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "Рұқсат етілген: %2$d бастаудың %1$d пайдаланылды, аяқталу уақыты %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "ЖИ резервтік көшірмелерін қазір тоқтату"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 сағат"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 сағат"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 күн"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "Үшін"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "Рұқсат етілген бастаулар"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "ЖИ резервтік көшірмелеріне рұқсат беру"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "Резервтік көшірмелердің AI агенттері іске қосылды"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: ЖИ агенті %s уақытында резервтік көшірме жасауды бастады."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

@@ -198,7 +198,7 @@ msgstr "បានសរសេរឯកសារចំនួន %1$d ទៅ %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "ការបម្រុងទុក"
 
@@ -782,7 +782,7 @@ msgstr "ការបម្រុងទុកបន្ថែមរបស់ Later
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "គ្មានគោលដៅដែលមានលេខសម្គាល់នោះទេ។ សូមមើល៖ wp zinn-backups destination list"
 
@@ -1227,7 +1227,7 @@ msgstr "%1$s — កំពុងព្យាយាមម្ដងទៀតក្
 msgid "Cancelled."
 msgstr "បានបោះបង់។"
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ការបម្រុងទុកទៅកាន់ទិសដៅផ្ទុកតែមួយ។ កែសម្រួល ឬលុបអ្វីដែលអ្នកមាន ដើម្បីប្រើប្រាស់មួយផ្សេងទៀត។"
 
@@ -1672,59 +1672,151 @@ msgstr "ការណែនាំអ្នកប្រើប្រាស់៖ �
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "ឯកសារអ្នកអភិវឌ្ឍន៍៖ សមត្ថភាព, REST និង MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "អានការបម្រុងទុកនៃគេហទំព័រនេះ ការបម្រុងទុកដែលកំពុងដំណើរការ និងកន្លែងដែលការបម្រុងទុកត្រូវបានរក្សាទុក។"
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "ការបម្រុងទុកនៃគេហទំព័រនេះ បានត្រឹមតែអានប៉ុណ្ណោះ៖ គ្មានអ្វីនៅទីនេះចាប់ផ្ដើម ស្តារឡើងវិញ ឬលុបការបម្រុងទុកនោះទេ។"
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "ការបម្រុងទុកនៃគេហទំព័រនេះ៖ សូមអានវា ហើយចាប់ផ្ដើមមួយ លុះត្រាតែម្ចាស់គេហទំព័រអនុញ្ញាតការបម្រុងទុក AI ប៉ុណ្ណោះ។ គ្មានអ្វីនៅទីនេះស្ដារឡើងវិញ ឬលុបការបម្រុងទុកនោះទេ។"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "រាយបញ្ជីការបម្រុងទុក"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "រាយរាល់ការបម្រុងទុកពេញលេញនៅក្នុងទំហំផ្ទុកដែលគេហទំព័រនេះប្រើ ដោយថ្មីបំផុតនៅមុនគេ៖ ពេលដែលវាត្រូវបានបង្កើត អ្វីដែលវាផ្ទុក ទំហំរបស់វា និងថាតើវាត្រូវបានអ៊ិនគ្រីបឬអត់ (fresh: true អានទំហំផ្ទុកឡើងវិញជំនួសឱ្យបញ្ជីដប់នាទី)។"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "អានស្ថានភាពនៃការបម្រុងទុក"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "ត្រឡប់ការបម្រុងទុក ការស្តារឡើងវិញ ឬការនាំចូលដែលកំពុងដំណើរការនៅពេលនេះ (ដំណាក់កាល និងវឌ្ឍនភាព) និងការងារដែលបានបញ្ចប់ចុងក្រោយជាមួយនឹងរបៀបដែលការងារនីមួយៗបានបញ្ចប់។"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "រាយបញ្ជីកន្លែងដែលការបម្រុងទុកត្រូវបានរក្សាទុក"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "រាយបញ្ជីទំហំផ្ទុកដែលគេហទំព័រនេះបម្រុងទុកទៅកាន់៖ ឈ្មោះរបស់វា ប្រភេទរបស់វា (Dropbox, Google Drive, ឆបគ្នាជាមួយ S3) ថាតើវាត្រូវបានបើក និងថាតើវាត្រូវបានចូលប្រើដែរឬទេ។ ការកំណត់ និងសោរបស់វាមិនដែលត្រូវបានបញ្ជូនត្រឡប់មកវិញឡើយ។"
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "អានទិដ្ឋភាពទូទៅនៃការការពារ"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "បង្ហាញថាតើគេហទំព័រនេះត្រូវបានការពារឥឡូវនេះដែរឬទេ (ទំហំផ្ទុកដែលបានចូល និងការបម្រុងទុកដោយជោគជ័យក្នុងរយៈពេល 7 ថ្ងៃចុងក្រោយ) ហើយប្រសិនបើមិនមែនទេ មូលហេតុទាំងអស់រួមមាន៖ គ្មានទំហំផ្ទុក មិនបានចូលទំហំផ្ទុក មិនដែលបានបម្រុងទុក ការបម្រុងទុកចុងក្រោយចាស់ពេក ការបម្រុងទុកចុងក្រោយបានបរាជ័យ។ វាក៏បង្ហាញផងដែរនូវការបម្រុងទុកចុងក្រោយ និងជោគជ័យចុងក្រោយ ចំនួនទំហំផ្ទុកដែលរួចរាល់ និងថាតើកិច្ចការកំពុងដំណើរការដែរឬទេ។"
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "អានការកំណត់ការបម្រុងទុក"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "ត្រឡប់ការកំណត់ការបម្រុងទុក៖ ថាតើឯកសារស្នូលរបស់ WordPress ត្រូវបានរួមបញ្ចូលដែរឬទេ, ថតដែលបានដកចេញ, ទំហំផ្នែកបណ្ណសារគិតជា MB, ថាតើកម្មវិធីផ្ទុកការដំណើរការបន្តត្រូវបានបើកដែរឬទេ និងថាតើភ្នាក់ងារ AI ត្រូវបានអនុញ្ញាតដែរឬទេ។ កូនសោទំហំផ្ទុកមិនដែលត្រូវបានត្រឡប់មកវិញទេ។"
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "ចាប់ផ្តើមការបម្រុងទុក"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "ចាប់ផ្តើមការបម្រុងទុកទៅកាន់ទំហំផ្ទុកដែលគេហទំព័រនេះកំពុងប្រើប្រាស់រួចហើយ (អ្វីខ្លះ៖ ពេញលេញ មូលដ្ឋានទិន្នន័យ ឬឯកសារ ព្រមទាំងចំណាំស្រេចចិត្ត)។ ដំណើរការបានលុះត្រាតែម្ចាស់គេហទំព័របានអនុញ្ញាតការបម្រុងទុក AI នៅលើផ្ទាំងការកំណត់ Zinn® Backups សម្រាប់រយៈពេល និងចំនួននៃការចាប់ផ្តើមដែលមានកំណត់។ សូមអាន get-status ដើម្បីដឹងពីដំណើរការ។ វាមិនដែលស្តារ លុប ឬផ្លាស់ប្តូរកន្លែងដែលការបម្រុងទុកទៅនោះទេ។"
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "មិនអាចអានទំហំផ្ទុកការបម្រុងទុកបានទេ៖ %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "ការបម្រុងទុក ការស្តារឡើងវិញ ឬការនាំចូលកំពុងដំណើរការនៅលើគេហទំព័រនេះរួចហើយ។ សូមអាន get-status ហើយព្យាយាមម្តងទៀតនៅពេលវាបានបញ្ចប់។"
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "គេហទំព័រនេះមិនមានទំហំផ្ទុកដែលបានចូលគណនីដើម្បីធ្វើការបម្រុងទុកនោះទេ។ សូមស្នើឱ្យម្ចាស់គេហទំព័រភ្ជាប់មួយនៅក្នុងផ្ទាំងទំហំផ្ទុកនៃ Zinn® Backups។"
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "ការបម្រុងទុកបានចាប់ផ្ដើមហើយ។ សូមអាន get-status សម្រាប់វឌ្ឍនភាពរបស់វា; list-backups បង្ហាញវា នៅពេលវាបានបញ្ចប់។"
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "ការបម្រុងទុក AI មិនត្រូវបានអនុញ្ញាតនៅលើគេហទំព័រនេះទេ។ សូមស្នើសុំម្ចាស់គេហទំព័រឱ្យអនុញ្ញាតការបម្រុងទុក AI នៅលើផ្ទាំងការកំណត់ Zinn® Backups។"
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "ការអនុញ្ញាតរបស់ម្ចាស់គេហទំព័រសម្រាប់ការបម្រុងទុក AI បានផុតកំណត់ហើយ។ សូមស្នើឱ្យពួកគេអនុញ្ញាតការបម្រុងទុក AI ម្តងទៀត។"
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "រាល់ការចាប់ផ្តើមការបម្រុងទុកដែលម្ចាស់គេហទំព័របានអនុញ្ញាតត្រូវបានប្រើប្រាស់អស់ហើយ។ សូមស្នើសុំឱ្យពួកគេអនុញ្ញាតការបម្រុងទុក AI ម្តងទៀត។"
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "ពាក្យសម្ងាត់កម្មវិធី"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យធ្វើបែបនេះទេ។"
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "ការបម្រុងទុក AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "អនុញ្ញាតឱ្យភ្នាក់ងារ AI ដែលបានភ្ជាប់ចាប់ផ្ដើមការបម្រុងទុកទៅកាន់ទំហំផ្ទុកផ្ទាល់ខ្លួនរបស់អ្នក សម្រាប់រយៈពេល និងចំនួននៃការចាប់ផ្ដើមដែលមានកំណត់។ ពួកគេមិនអាចស្តារ លុប ឬផ្លាស់ប្តូរកន្លែងដែលការបម្រុងទុកត្រូវទៅនោះឡើយ។"
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "បានអនុញ្ញាត៖ បានប្រើ %1$d នៃ %2$d ការចាប់ផ្ដើម បញ្ចប់នៅ %3$s។"
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "បញ្ឈប់ការបម្រុងទុក AI ឥឡូវនេះ"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 ម៉ោង"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 ម៉ោង"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 ថ្ងៃ"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "សម្រាប់"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "ការចាប់ផ្ដើមដែលបានអនុញ្ញាត"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "អនុញ្ញាតការបម្រុងទុក AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "ភ្នាក់ងារ AI នៃការបម្រុងទុកបានចាប់ផ្តើម"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: ភ្នាក់ងារ AI បានចាប់ផ្ដើមការបម្រុងទុកនៅ %s។"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

@@ -198,7 +198,7 @@ msgstr "已将 %1$d 个文件写入 %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "备份"
 
@@ -782,7 +782,7 @@ msgstr "Later 增量备份是基于此备份构建的。请先删除这些备份
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "没有具有该 ID 的目标。请参阅：wp zinn-backups destination list"
 
@@ -1227,7 +1227,7 @@ msgstr "%1$s — 将在 %2$d 秒后重试。"
 msgid "Cancelled."
 msgstr "已取消。"
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "备份会发送到一个存储目的地。请编辑或移除您现有的目的地以使用其他目的地。"
 
@@ -1672,59 +1672,151 @@ msgstr "用户指南：AI 智能体与 MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "开发者文档：能力、REST 和 MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "读取此站点的备份、正在进行的备份以及备份存储的位置。"
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "此站点的备份，只读：此处的任何操作都不会启动、恢复或删除备份。"
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "此站点的备份：读取它们，并且仅在站点所有者允许 AI 备份时才启动一个。此处的任何操作都不会恢复或删除备份。"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "列出备份"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "列出此站点所用存储中的每一个完整备份，最新的排在最前：创建时间、包含内容、大小以及是否已加密（fresh: true 会重新读取存储，而不是使用十分钟的列表）。"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "读取备份状态"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "返回当前正在运行的备份、恢复或导入（阶段和进度），以及最后完成的任务及各自的结束状态。"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "列出备份存储的位置"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "列出此站点备份到的存储：其名称、其种类（Dropbox、Google Drive、兼容 S3）、是否已开启以及是否已登录。绝不会返回其设置和密钥。"
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "阅读保护概述"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "说明此站点当前是否受到保护（已登录的存储以及过去 7 天内成功的备份），如果未受保护，则说明具体原因：无存储、存储未登录、从未备份、上次备份太旧、上次备份失败。还会返回上次备份和上次成功的备份、就绪的存储数量以及是否有任务正在运行。"
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "读取备份设置"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "返回备份设置：是否包含 WordPress 核心文件、排除的文件夹、存档分块大小（以 MB 为单位）、保持运行加载程序是否处于开启状态以及是否允许 AI 代理。绝不会返回存储密钥。"
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "开始备份"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "启动到此站点已在使用之存储的备份（内容：完整、数据库或文件；可选备注）。仅在站点所有者于 Zinn® Backups 设置标签页上允许 AI 备份时有效，且有时间和启动次数限制。读取 get-status 以了解进度。它绝不会恢复、删除或更改备份的存放位置。"
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "无法读取备份存储：%s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "该站点上已在运行备份、恢复或导入。请阅读 get-status，并在完成后重试。"
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "此站点没有可用于备份的已登录存储。请让站点所有者在 Zinn® Backups 的存储选项卡中连接一个。"
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "备份已开始。请阅读 get-status 以了解其进度；完成后 list-backups 会显示它。"
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "此站点不允许使用 AI 备份。请要求站点所有者在 Zinn® Backups 设置标签页中允许 AI 备份。"
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "站点所有者对 AI 备份的权限已过期。请请求其再次允许 AI 备份。"
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "站点所有者允许的每次备份启动均已用完。请请求他们再次允许 AI 备份。"
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "应用程序密码"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "您没有权限执行此操作。"
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "AI 备份"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "允许已连接的 AI 代理在有限的时间和启动次数内，开始备份到您自己的存储。它们绝不能恢复、删除或更改备份的目标位置。"
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "允许配额：%2$d 次启动中已使用 %1$d 次，结束于 %3$s。"
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "立即停止 AI 备份"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 小时"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 小时"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7天"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "用于"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "允许的启动次数"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "允许 AI 备份"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "备份 AI 代理已启动"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups：AI 代理已于 %s 启动备份。"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

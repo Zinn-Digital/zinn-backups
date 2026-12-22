@@ -198,7 +198,7 @@ msgstr "ຂຽນ %1$d ໄຟລ໌ລົງໃນ %2$s ແລ້ວ"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "ການສຳຮອງຂໍ້ມູນ"
 
@@ -782,7 +782,7 @@ msgstr "ການສຳຮອງຂໍ້ມູນສ່ວນເພີ່ມຂ
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "ບໍ່ມີປາຍທາງທີ່ມີ ID ນັ້ນ. ເບິ່ງ: wp zinn-backups destination list"
 
@@ -1227,7 +1227,7 @@ msgstr "%1$s — ກຳລັງລອງໃໝ່ອີກຄັ້ງໃນ %2
 msgid "Cancelled."
 msgstr "ຍົກເລີກແລ້ວ."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ການສຳຮອງຂໍ້ມູນຈະໄປຍັງບ່ອນເກັບຂໍ້ມູນດຽວ. ແກ້ໄຂ ຫຼື ລຶບອັນທີ່ທ່ານມີເພື່ອໃຊ້ອັນອື່ນ."
 
@@ -1672,59 +1672,151 @@ msgstr "ຄູ່ມືຜູ້ໃຊ້: ຕົວແທນ AI ແລະ MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "ເອກະສານສຳລັບນັກພັດທະນາ: ຄວາມສາມາດ, REST ແລະ MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "ອ່ານການສຳຮອງຂໍ້ມູນຂອງເວັບໄຊນີ້, ການສຳຮອງຂໍ້ມູນທີ່ກຳລັງດຳເນີນຢູ່ ແລະ ບ່ອນທີ່ຈັດເກັບການສຳຮອງຂໍ້ມູນ."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "ການສຳຮອງຂໍ້ມູນຂອງເວັບໄຊນີ້, ອ່ານເທົ່ານັ້ນ: ບໍ່ມີຫຍັງຢູ່ນີ້ເລີ່ມຕົ້ນ, ກູ້ຄືນ ຫຼື ລຶບການສຳຮອງຂໍ້ມູນ."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "ການສຳຮອງຂໍ້ມູນຂອງເວັບໄຊນີ້: ອ່ານພວກມັນ, ແລະ ເລີ່ມຕົ້ນອັນໜຶ່ງສະເພາະເມື່ອເຈົ້າຂອງເວັບໄຊອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ເທົ່ານັ້ນ. ບໍ່ມີຫຍັງຢູ່ນີ້ທີ່ຈະກູ້ຄືນ ຫຼື ລຶບການສຳຮອງຂໍ້ມູນ."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "ສະແດງລາຍການການສຳຮອງຂໍ້ມູນ"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "ສະແດງລາຍການການສຳຮອງຂໍ້ມູນທີ່ສົມບູນທຸກອັນໃນພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເວັບໄຊນີ້ໃຊ້, ໂດຍລຽງຈາກໃໝ່ສຸດກ່ອນ: ເວລາທີ່ສ້າງ, ສິ່ງທີ່ບັນຈຸຢູ່, ຂະໜາດຂອງມັນ ແລະ ຖືກເຂົ້າລະຫັດໄວ້ຫຼືບໍ່ (fresh: true ຈະອ່ານພື້ນທີ່ຈັດເກັບຂໍ້ມູນອີກຄັ້ງແທນລາຍການສິບນາທີ)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "ອ່ານສະຖານະການສຳຮອງຂໍ້ມູນ"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "ສົ່ງຄືນການສຳຮອງຂໍ້ມູນ, ການກູ້ຄືນ ຫຼື ການນຳເຂົ້າທີ່ກຳລັງເຮັດວຽກຢູ່ຕອນນີ້ (ຂັ້ນຕອນ ແລະ ຄວາມຄືບໜ້າ), ແລະ ວຽກສຸດທ້າຍທີ່ສຳເລັດແລ້ວພ້ອມກັບວິທີທີ່ແຕ່ລະວຽກສິ້ນສຸດລົງ."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "ສະແດງລາຍການບ່ອນທີ່ການສຳຮອງຂໍ້ມູນຖືກເກັບໄວ້"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "ລາຍຊື່ພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເວັບໄຊນີ້ສຳຮອງຂໍ້ມູນໄປໃສ່: ຊື່ຂອງມັນ, ປະເພດຂອງມັນ (Dropbox, Google Drive, ຮອງຮັບກັບ S3), ບໍ່ວ່າມັນຈະຖືກເປີດຢູ່ ແລະ ບໍ່ວ່າມັນຈະຖືກເຂົ້າສູ່ລະບົບໄວ້ຫຼືບໍ່. ການຕັ້ງຄ່າ ແລະ ຄີຂອງມັນຈະບໍ່ຖືກສົ່ງຄືນຢ່າງເດັດຂາດ."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "ອ່ານພາບລວມການປົກປ້ອງ"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "ບອກວ່າເວັບໄຊນີ້ຖືກປົກປ້ອງແລ້ວຫຼືບໍ່ໃນຕອນນີ້ (ພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເຂົ້າສູ່ລະບົບແລ້ວ ແລະ ການສຳຮອງຂໍ້ມູນທີ່ສຳເລັດໃນ 7 ມື້ຜ່ານມາ) ແລະ ຖ້າບໍ່ແມ່ນ ບອກທຸກເຫດຜົນ: ບໍ່ມີພື້ນທີ່ຈັດເກັບຂໍ້ມູນ, ຍັງບໍ່ໄດ້ເຂົ້າສູ່ລະບົບພື້ນທີ່ຈັດເກັບຂໍ້ມູນ, ບໍ່ເຄີຍສຳຮອງຂໍ້ມູນ, ການສຳຮອງຂໍ້ມູນຫຼ້າສຸດເກົ່າເກີນໄປ, ການສຳຮອງຂໍ້ມູນຫຼ້າສຸດລົ້ມເຫຼວ. ນອກຈາກນີ້ຍັງສົ່ງຄືນການສຳຮອງຂໍ້ມູນຫຼ້າສຸດ ແລະ ການສຳຮອງຂໍ້ມູນທີ່ສຳເລັດຫຼ້າສຸດ, ຈຳນວນພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ພ້ອມໃຊ້ງານ ແລະ ມີໜ້າວຽກກຳລັງເຮັດວຽກຢູ່ຫຼືບໍ່."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "ອ່ານການຕັ້ງຄ່າການສຳຮອງຂໍ້ມູນ"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "ສົ່ງຄືນການຕັ້ງຄ່າການສຳຮອງຂໍ້ມູນ: ໄຟລ໌ຫຼັກຂອງ WordPress ຖືກຮວມຢູ່ນຳຫຼືບໍ່, ໂຟນເດີທີ່ຖືກຍົກເວັ້ນ, ຂະໜາດສ່ວນຂອງບ່ອນເກັບມ້ຽນເປັນ MB, ຕົວໂຫຼດການເຮັດວຽກຕໍ່ເນື່ອງເປີດຢູ່ຫຼືບໍ່ ແລະ ອະນຸຍາດໃຫ້ຕົວແທນ AI ຫຼືບໍ່. ລະຫັດພື້ນທີ່ຈັດເກັບຂໍ້ມູນຈະບໍ່ຖືກສົ່ງຄືນຢ່າງເດັດຂາດ."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "ເລີ່ມການສຳຮອງຂໍ້ມູນ"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "ເລີ່ມການສຳຮອງຂໍ້ມູນໄປຍັງພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເວັບໄຊນີ້ໃຊຢູແລ້ວ (ສິ່ງໃດ: ທັງໝົດ, ຖານຂໍ້ມູນ ຫຼື ໄຟລ໌; ໝາຍເຫດທາງເລືອກ). ເຮັດວຽກໄດ້ສະເພາະຕອນທີ່ເຈົ້າຂອງເວັບໄຊໄດ້ອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ໃນແຖບການຕັ້ງຄ່າ Zinn® Backups, ສຳລັບເວລາ ແລະ ຈຳນວນຄັ້ງການເລີ່ມທີ່ຈຳກັດ. ອ່ານ get-status ເພື່ອເບິ່ງຄວາມຄືບໜ້າ. ມັນຈະບໍ່ກູ້ຄືນ, ລຶບ ຫຼື ປ່ຽນແປງບ່ອນທີ່ການສຳຮອງຂໍ້ມູນໄປເດັດຂາດ."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "ບໍ່ສາມາດອ່ານພື້ນທີ່ຈັດເກັບຂໍ້ມູນການສຳຮອງຂໍ້ມູນໄດ້: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "ການສຳຮອງຂໍ້ມູນ, ການກູ້ຄືນ ຫຼື ການນຳເຂົ້າກຳລັງເຮັດວຽກຢູ່ໃນເວັບໄຊນີ້ແລ້ວ. ອ່ານ get-status ແລະ ລອງໃໝ່ອີກຄັ້ງເມື່ອມັນສຳເລັດແລ້ວ."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "ເວັບໄຊນີ້ບໍ່ມີພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເຂົ້າສູ່ລະບົບໄວ້ເພື່ອສຳຮອງຂໍ້ມູນ. ກະລຸນາບອກເຈົ້າຂອງເວັບໄຊໃຫ້ເຊື່ອມຕໍ່ອັນໃດອັນໜຶ່ງໃນແຖບ ພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ຂອງ Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "ການສຳຮອງຂໍ້ມູນໄດ້ເລີ່ມຕົ້ນແລ້ວ. ອ່ານ get-status ສຳລັບຄວາມຄືບໜ້າຂອງມັນ; list-backups ຈະສະແດງມັນເມື່ອສຳເລັດ."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "ບໍ່ອະນຸຍາດໃຫ້ນຳໃຊ້ການສຳຮອງຂໍ້ມູນ AI ໃນເວັບໄຊນີ້. ກະລຸນາຕິດຕໍ່ເຈົ້າຂອງເວັບໄຊເພື່ອອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ໃນແຖບການຕັ້ງຄ່າ Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "ການອະນຸຍາດຂອງເຈົ້າຂອງເວັບໄຊສຳລັບການສຳຮອງຂໍ້ມູນ AI ໝົດອາຍຸແລ້ວ. ຂໍໃຫ້ພວກເຂົາອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ອີກຄັ້ງ."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "ທຸກໆການເລີ່ມຕົ້ນການສຳຮອງຂໍ້ມູນທີ່ເຈົ້າຂອງເວັບໄຊອະນຸຍາດໄດ້ຖືກນຳໃຊ້ແລ້ວ. ກະລຸນາຂໍໃຫ້ພວກເຂົາອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ອີກຄັ້ງ."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "ລະຫັດຜ່ານແອັບພລິເຄຊັນ"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຮັດສິ່ງນີ້."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "ການສຳຮອງຂໍ້ມູນ AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "ອະນຸຍາດໃຫ້ຕົວແທນ AI ທີ່ເຊື່ອມຕໍ່ເລີ່ມຕົ້ນການສຳຮອງຂໍ້ມູນໄປຍັງພື້ນທີ່ຈັດເກັບຂໍ້ມູນຂອງທ່ານເອງ, ສຳລັບເວລາ ແລະ ຈຳນວນຄັ້ງເລີ່ມຕົ້ນທີ່ຈຳກັດ. ພວກເຂົາບໍ່ສາມາດກູ້ຄືນ, ລຶບ ຫຼື ປ່ຽນບ່ອນທີ່ການສຳຮອງຂໍ້ມູນໄປໄດ້ເລີຍ."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "ອະນຸຍາດ: ໃຊ້ໄປແລ້ວ %1$d ຈາກ %2$d ການເລີ່ມຕົ້ນ, ສິ້ນສຸດ %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "ຢຸດການສຳຮອງຂໍ້ມູນ AI ດຽວນີ້"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 ຊົ່ວໂມງ"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 ຊົ່ວໂມງ"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 ມື້"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "ສຳລັບ"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "ການເລີ່ມຕົ້ນທີ່ອະນຸຍາດ"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "ອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "ຕົວແທນ AI ການສຳຮອງຂໍ້ມູນເລີ່ມແລ້ວ"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: ຕົວແທນ AI ໄດ້ເລີ່ມການສຳຮອງຂໍ້ມູນເມື່ອ %s."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

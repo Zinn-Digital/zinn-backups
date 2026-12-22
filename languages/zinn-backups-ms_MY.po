@@ -198,7 +198,7 @@ msgstr "%1$d fail ditulis ke %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Sandaran"
 
@@ -782,7 +782,7 @@ msgstr "Sandaran bertambah Later dibina berdasarkan sandaran ini. Padamkannya te
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Tiada destinasi dengan ID tersebut. Sila lihat: wp zinn-backups destination list"
 
@@ -1227,7 +1227,7 @@ msgstr "%1$s — mencuba semula dalam %2$d saat."
 msgid "Cancelled."
 msgstr "Dibatalkan."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Sandaran pergi ke satu destinasi storan. Edit atau alih keluar yang anda miliki untuk menggunakan yang lain."
 
@@ -1672,59 +1672,151 @@ msgstr "Panduan pengguna: Ejen AI dan MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumen pembangun: keupayaan, REST dan MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Baca sandaran tapak ini, sandaran yang sedang berjalan dan tempat sandaran disimpan."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "Sandaran tapak ini, baca sahaja: tiada apa-apa di sini yang memulakan, memulihkan atau memadam sandaran."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "Sandaran tapak ini: bacanya, dan mulakan satu hanya apabila pemilik tapak membenarkan sandaran AI. Tiada apa-apa di sini yang memulihkan atau memadamkan sandaran."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "Senaraikan sandaran"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Menyenaraikan setiap sandaran lengkap dalam storan yang digunakan oleh tapak ini, yang terbaharu dahulu: masa ia dibuat, kandungannya, saiznya dan sama ada ia disulitkan (fresh: true membaca storan sekali lagi dan bukannya senarai sepuluh minit)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "Baca status sandaran"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Mengembalikan sandaran, pemulihan atau import yang sedang berjalan sekarang (peringkat dan kemajuan), dan tugas selesai yang terakhir berserta cara setiap satunya berakhir."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "Senaraikan tempat sandaran disimpan"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Menyenaraikan storan yang disandarkan oleh tapak ini: namanya, jenisnya (Dropbox, Google Drive, serasi S3), sama ada ia dihidupkan dan sama ada ia dilog masuk. Tetapan dan kuncinya tidak pernah dikembalikan."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "Baca gambaran keseluruhan perlindungan"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "Menyatakan sama ada tapak ini dilindungi sekarang (storan yang dilog masuk dan sandaran yang berjaya dalam 7 hari yang lalu) dan, jika tidak, setiap sebabnya: tiada storan, storan tidak dilog masuk, tidak pernah disandarkan, sandaran terakhir terlalu lama, sandaran terakhir gagal. Juga mengembalikan sandaran terakhir dan sandaran terakhir yang berjaya, bilangan storan yang sedia dan sama ada tugasan sedang berjalan."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "Baca tetapan sandaran"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "Mengembalikan tetapan sandaran: sama ada fail teras WordPress disertakan, folder yang ditinggalkan, saiz bahagian arkib dalam MB, sama ada pemuat kekal berjalan diaktifkan dan sama ada ejen AI dibenarkan. Kunci storan tidak pernah dikembalikan."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "Mulakan sandaran"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "Memulakan sandaran ke storan yang telah digunakan oleh tapak ini (apa: penuh, pangkalan Data atau fail; nota pilihan). Berfungsi hanya apabila pemilik tapak telah membenarkan sandaran AI pada tab tetapan Zinn® Backups, untuk masa dan bilangan permulaan yang terhad. Baca get-status untuk kemajuan. Ia tidak sekali-kali memulihkan, memadam atau menukar tempat sandaran pergi."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Storan sandaran tidak dapat dibaca: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "Satu sandaran, pemulihan atau import sedang dijalankan di tapak ini. Baca get-status dan cuba lagi apabila ia telah selesai."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "Tapak ini tidak mempunyai storan yang telah dilog masuk untuk membuat sandaran. Minta pemilik tapak menyambungkan satu pada tab Storan Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "Sandaran telah dimulakan. Baca get-status untuk kemajuannya; list-backups memaparkannya apabila ia selesai."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "Sandaran AI tidak dibenarkan di tapak ini. Minta pemilik tapak untuk membenarkan sandaran AI pada tab tetapan Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "Kebenaran pemilik tapak untuk sandaran AI telah tamat tempoh. Minta mereka untuk membenarkan sandaran AI semula."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "Setiap permulaan sandaran yang dibenarkan oleh pemilik tapak telah digunakan. Minta mereka untuk membenarkan sandaran AI sekali lagi."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "Kata laluan aplikasi"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "Anda tidak dibenarkan melakukan ini."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "Sandaran AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "Benarkan ejen AI yang disambungkan memulakan sandaran ke storan anda sendiri, untuk masa dan bilangan permulaan yang terhad. Mereka tidak boleh memulihkan, memadam atau menukar tempat sandaran disimpan."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "Dibenarkan: %1$d daripada %2$d permulaan digunakan, berakhir %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "Hentikan sandaran AI sekarang"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 jam"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 jam"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 hari"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "Untuk"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "Permulaan dibenarkan"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "Benarkan sandaran AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "Ejen AI sandaran dimulakan"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: ejen AI memulakan sandaran pada %s."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

@@ -198,7 +198,7 @@ msgstr "An rubuta fayiloli %1$d zuwa %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Ajiye bayanan sirri"
 
@@ -789,7 +789,7 @@ msgstr "Kariyar ajiye bayanai na Later an gina su ne akan wannan. Fara goge wada
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Babu makoma mai wannan ID. Duba: wp zinn-backups destination list"
 
@@ -1235,7 +1235,7 @@ msgstr "%1$s — za a sake gwadawa nan da daƙiƙa %2$d."
 msgid "Cancelled."
 msgstr "An soke."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Ajiye bayanan baya yana tafiya zuwa makoma ɗaya ta ajiya. Gyara ko cire wanda kake da shi don amfani da wani daban."
 
@@ -1680,59 +1680,151 @@ msgstr "Jagorar mai amfani: Wakilan AI da MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Takardun mai haɓakawa: iyawa, REST da MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Karanta ajiye bayanai na wannan shafi, ajiyar ajiya da ake yi a yanzu da kuma inda ake adana ajiye bayanai."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "Ajiye bayanai na wannan shafi, don karantawa kawai: babu wani abu a nan da ke fara, mayarwa ko goge ajiyar ajiya."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "Ajiye bayanan wannan shafi: karanta su, kuma fara guda ɗaya kawai idan mai shafin ya ba da izinin ajiyar ajiya ta AI. Babu wani abu a nan da ke dawo da ko share ajiyar ajiya."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "Jera ajiye bayanan"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Yana lissafa kowane cikakken ajiyar ajiya a cikin wurin Ajiya da wannan shafi ke amfani da shi, na baya-bayan nan a farko: lokacin da aka yi shi, abin da ya ƙunsa, girmansa da kuma ko an ɓoye shi (fresh: true yana sake karanta wurin Ajiya maimakon jerin na mintuna goma)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "Karanta halin ajiyar ajiya"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Yana mayar da ajiyar ajiya, dawo da aiki ko shigo da kaya da ke gudana a yanzu (mataki da ci gaba), da kuma ayyukan karshe da aka kammala tare da yadda kowannensu ya ƙare."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "Lissafa inda ake ajiye ajiye bayanai"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Yana lissafa wurin ajiya da wannan shafi yake adana kwafi zuwa ciki: sunansa, ire-irensa (Dropbox, Google Drive, mai jituwa da S3), ko an kunna shi da kuma ko an shiga ciki. Ba a taɓa dawo da saitunansa da makullansa ba."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "Karanta bayanin kariya"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "Yana nuna ko wannan shafi yana da kariya a yanzu (wurin Ajiya da aka shiga da kuma ajiyar ajiya mai nasara a cikin kwanaki 7 da suka gabata) kuma, idan babu, kowane dalili na rashin hakan: babu wurin Ajiya, ba a shiga wurin Ajiya ba, ba a taɓa yin ajiyar ajiya ba, ajiyar ajiya ta ƙarshe ta tsufa sosai, ajiyar ajiya ta ƙarshe ta gaza. Hakanan yana dawo da ajiyar ajiya ta ƙarshe da kuma ta ƙarshe da ta yi nasara, adadin wuraren Ajiya da ke a shirye da kuma ko aiki yana gudana."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "Karanta saitunan ajiyar ajiya"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "Yana mayar da saitunan ajiyar ajiya: ko fayilolin WordPress na asali suna ciki, manyan fayilolin da aka bari, girman ɓangaren ma'ajiyar a MB, ko mai loda ci gaba da aiki yana kunne da kuma ko an ba wa wakilan AI izini. Ba a taɓa mayar da maɓallan wurin ajiya ba."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "Fara ajiyar ajiya"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "Yana fara ajiyar ajiya zuwa wurin Ajiya da wannan shafi ke amfani da shi a halin yanzu (abin da za a ajiye: cikakke, tushen Bayanai ko fayiloli; bayanin zaɓi). Yana aiki ne kawai yayin da mai shafin ya ba da izinin ajiye bayanai na AI a shafin saituna na Zinn® Backups, na ƙayyadadden lokaci da adadin farawa. Karanta get-status domin ci gaba. Ba ya taɓa mayarwa, gogewa ko canza inda ajiye bayanai ke tafiya."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Ba a iya karanta wurin Ajiya na ajiyar ajiya ba: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "Wani ajiyar ajiya, mayarwa ko shigo da shi ya riga yana gudana a wannan shafi. Karanta get-status kuma sake gwadawa idan ya kammala."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "Wannan shafi ba shi da wurin ajiya da aka shiga don yin ajiye bayanai a ciki. Tambayi mai shafin ya haɗa ɗaya a shafin Wurin Ajiya na Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "Ajiyar ajiya ta fara. Karanta get-status don ci gabanta; list-backups yana nuna ta idan ta kammala."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "Ba a ba da izinin ajiye bayanai na AI a wannan shafi ba. Tambayi mai shafi ya ba da izinin ajiye bayanai na AI a shafin saituna na Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "Izinin mai shafi na ajiye bayanai na AI ya ƙare. Nemi ya sake ba da izinin ajiye bayanai na AI."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "Kowane farkon ajiyar ajiya da mai shafi ya ba da izini an yi amfani da shi. Nemi su sake ba da izinin ajiye bayanai na AI."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "Kalmar sirri ta manhaja"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "Ba a ba ku izinin yin wannan ba."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "Ajiye bayanai na AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "Bada izinin wakilan AI da aka haɗa su fara ajiyar ajiya zuwa wurin Ajiya naka, na iyakataccen lokaci da adadin farawa. Ba za su taɓa iya dawo da su ba, share su, ko canza inda ajiye bayanai za su tafi."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "Halatta: an yi amfani da %1$d daga cikin mafari %2$d, yana ƙarewa a %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "Dakatar da ajiye bayanai na AI yanzu"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "Awa 1"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "Awanni 24"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "Kwanaki 7"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "Don"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "Fara da aka ba da izini"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "Bada izinin ajiye bayanan AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "An fara wakilan AI na ajiye bayanai"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: wani wakilin AI ya fara ajiyar ajiya a %s."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

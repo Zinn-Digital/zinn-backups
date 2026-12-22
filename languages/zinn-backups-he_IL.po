@@ -198,7 +198,7 @@ msgstr "%1$d קבצים נכתבו אל %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "גיבויים"
 
@@ -796,7 +796,7 @@ msgstr "גיבויים מצטברים של Later מבוססים על גיבוי 
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "אין יעד עם מזהה זה. ראה: wp zinn-backups destination list"
 
@@ -1243,7 +1243,7 @@ msgstr "%1$s — מנסה שוב בעוד %2$d שניות."
 msgid "Cancelled."
 msgstr "בוטל."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "גיבויים נשמרים ביעד אחסון אחד. יש לערוך או להסיר את היעד הקיים כדי להשתמש ביעד אחר."
 
@@ -1688,59 +1688,151 @@ msgstr "מדריך למשתמש: סוכני בינה מלאכותית ו-MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "תיעוד למפתח: יכולות, REST ו-MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "קרא את הגיבויים של אתר זה, את הגיבוי המתבצע והיכן מאוחסנים גיבויים."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "הגיבויים של אתר זה, לקריאה בלבד: שום דבר כאן לא מפעיל, משחזר או מוחק גיבוי."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "הגיבויים של אתר זה: קרא אותם, והפעל אחד רק כאשר בעל האתר מאפשר גיבויי AI. שום דבר כאן אינו משחזר או מוחק גיבוי."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "הצגת רשימת הגיבויים"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "מציג רשימה של כל גיבוי מלא באחסון שבו אתר זה משתמש, החדש ביותר תחילה: מתי הוא נוצר, מה הוא מכיל, גודלו והאם הוא מוצפן (fresh: true קורא שוב את האחסון במקום את רשימת עשר הדקות)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "קרא את מצב הגיבוי"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "מחזיר את הגיבוי, השחזור או הייבוא הפועלים כעת (שלב והתקדמות), ואת המשימות האחרונות שהסתיימו יחד עם האופן שבו הסתיימה כל אחת."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "הצגת רשימה של המקומות שבהם גיבויים מאוחסנים"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "מציג את האחסון שאליו אתר זה מגבה: שמו, סוגו (Dropbox, Google Drive, תואם S3), האם הוא מופעל והאם הוא מחובר. ההגדרות והמפתחות שלו לעולם אינם מוחזרים."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "קרא את סקירת ההגנה"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "מציין אם אתר זה מוגן כעת (אחסון מחובר וגיבוי מוצלח ב-7 הימים האחרונים) ואם לא, מפרט כל סיבה לכך: אין אחסון, האחסון אינו מחובר, מעולם לא בוצע גיבוי, הגיבוי האחרון ישן מדי, הגיבוי האחרון נכשל. כמו כן מחזיר את הגיבוי האחרון ואת הגיבוי המוצלח האחרון, כמה אחסונים מוכנים והאם משימה פועלת כעת."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "קרא את הגדרות הגיבוי"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "מחזיר את הגדרות הגיבוי: האם קובצי הליבה של WordPress כלולים, התיקיות שהושמטו, גודל חלק הארכיון ב-MB, האם מנהל הטעינה להפעלה רציפה פועל והאם סוכני AI מורשים. מפתחות אחסון אינם מוחזרים לעולם."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "התחל גיבוי"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "מתחיל גיבוי באחסון שבו אתר זה כבר משתמש (מה: מלא, מסד נתונים או קבצים; הערה אופציונלית). פועל רק כאשר בעל האתר אישר גיבויי AI בלשונית הגדרות של Zinn® Backups, לזמן מוגבל ולמספר הפעלות מוגבל. קרא את get-status לקבלת פרטי ההתקדמות. פעולה זו לעולם אינה משחזרת, מוחקת או משנה את היעד שאליו גיבויים מועברים."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "לא ניתן היה לקרוא את אחסון הגיבוי: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "פעולת גיבוי, שחזור או ייבוא כבר פועלת באתר זה. יש לקרוא את get-status ולנסות שוב לאחר שהיא תסתיים."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "לאתר זה אין אחסון מחובר שניתן לגבות אליו. יש לבקש מבעלי האתר לחבר אחסון בלשונית אחסון של Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "הגיבוי התחיל. קרא את get-status כדי לעקוב אחר ההתקדמות; הפקודה list-backups מציגה אותו לאחר סיומו."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "גיבויי AI אינם מורשים באתר זה. יש לבקש מבעלי האתר לאפשר גיבויי AI בלשונית הגדרות של Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "תוקף ההרשאה של בעלי האתר עבור גיבויים של AI פג. בקש מהם לאפשר שוב גיבויים של AI."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "כל הפעלת גיבוי שבעלי האתר אישרו כבר נוצלה. בקש מהם לאשר שוב גיבויים של AI."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "סיסמת יישום"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "אין לך הרשאה לבצע זאת."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "גיבויי בינה מלאכותית"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "אפשר לסוכני בינה מלאכותית מחוברים להתחיל גיבוי לאחסון שלך, לזמן מוגבל ולמספר התחלות מוגבל. הם לעולם אינם יכולים לשחזר, למחוק או לשנות את המיקום שאליו הגיבויים מגיעים."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "מורשה: %1$d מתוך %2$d הפעלות נוצלו, מסתיים ב-%3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "עצור גיבויי AI כעת"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "שעה אחת"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 שעות"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 ימים"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "עבור"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "הפעלות מורשות"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "אפשר גיבויים של AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "סוכני AI של גיבויים הופעלו"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: סוכן בינה מלאכותית הפעיל גיבוי ב-%s."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

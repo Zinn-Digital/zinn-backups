@@ -198,7 +198,7 @@ msgstr "%1$d فایلونه په %2$s کې ولیکل شول"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "بیک اپونه"
 
@@ -789,7 +789,7 @@ msgstr "د Later زیاتیدونکي بیک اپونه په دې جوړ شوي 
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "په دغه پېژند پاڼه هیڅ ځای نشته. وګورئ: wp zinn-backups destination list"
 
@@ -1235,7 +1235,7 @@ msgstr "%1$s — په %2$d ثانیو کې بیا هڅه کیږي."
 msgid "Cancelled."
 msgstr "لغوه شو."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "شاته‌نيسې یو زېرمتون ځای ته ځي. د بل کارولو لپاره هغه ایډیټ یا لرې کړئ چې تاسو یې لرئ."
 
@@ -1680,59 +1680,151 @@ msgstr "د کاروونکي لارښود: د AI استازي او MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "د پرمخ بېوونکي اسناد: وړتیاوې، REST او MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "د دې سایټ بیک اپونه، روان بیک اپ او چیرې چې بیک اپونه ساتل کیږي ولولئ."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "د دې سایټ بیک اپونه، یوازې لوستل: دلته هیڅ شی بیک اپ نه پیلوي، نه یې بیرته راولي او نه یې ړنګوي."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "د دې سایټ بیک اپونه: دوی ولولئ، او یوازې هغه وخت یو پیل کړئ چې د سایټ مالک د AI بیک اپونو اجازه ورکړي. دلته هیڅ شی بیک اپ نه بیرته راولي او نه یې حذف کوي."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "بیک اپونه لړلیک کړئ"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "هر بشپړ بیک اپ په هغه زېرمتون کې چې دا سایټ یې کاروي، تر ټولو نوی لومړی لیست کوي: دا کله جوړ شوی، څه پکې دي، د دې کچه او ایا دا کوډ شوی دی (fresh: true د لسو دقیقو لیست پرځای زېرمتون بیا لولي)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "د بیک اپ حالت ولولئ"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "اوس مهال روان بیک اپ، بیرته راګرځول یا واردول (پړاو او پرمختګ)، او وروستي بشپړ شوي کارونه له دې سره چې هر یو څنګه پای ته ورسېد، بېرته راګرځوي."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "د هغه ځایونو لیست وښایاست چیرې چې بیک اپونه ساتل کیږي"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "هغه زېرمتون لست کوي چې دا سایټ پکې بیک اپ اخلي: د هغې نوم، د هغې ډول (Dropbox، Google Drive، د S3-سره مطابقت لرونکی)، ایا دا فعال دی او ایا ننوتل شوی دی. د هغې تنظیمات او کلي ګانې هېڅکله نه راګرځول کیږي."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "د ساتنې عمومي کتنه ولولئ"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "ښیي چې ایا دا سایټ اوس خوندي دی (یو ننوتل شوی زېرمتون او په تیرو ۷ ورځو کې یو بریالی بیک اپ) او که نه وي، هر یو لامل: هیڅ زېرمتون نشته، زېرمتون ته نه یاست ننوتلي، هیڅکله یې بیک اپ نه دی اخیستل شوی، وروستی بیک اپ ډیر زوړ دی، وروستی بیک اپ ناکام شو. همدارنګه وروستی او وروستی بریالی بیک اپ، څومره زېرمتونونه چمتو دي او ایا کومه دنده روانه ده بیرته راګرځوي."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "د بیک اپ تنظیمات ولولئ"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "د بیک اپ تنظیمات بېرته راګرځوي: ایا د WordPress اصلي فایلونه شامل دي، پاتې شوي فولډرونه، په MB کې د آرشیف برخې اندازه، ایا دوامداره چلېدونکی لوډر فعال دی او ایا د AI استازو ته اجازه شته. د زېرمتون کليګانې هېڅکله نه راګرځول کېږي."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "بیک اپ پیل کړئ"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "هغه زېرمتون ته بیک اپ پیل کوي چې دا سایټ یې دمخه کاروي (څه: بشپړ، ډیټابیس یا فایلونه؛ یو اختیاري یادښت). یوازې په هغه صورت کې کار کوي کله چې د سایټ مالک په Zinn® Backups د تنظیمات په ټب کې د محدود وخت او پیل کولو شمیر لپاره د AI بیک اپونو اجازه ورکړې وي. د پرمختګ لپاره get-status ولولئ. دا هیڅکله بیک اپونه بیرته نه راولي، نه یې حذف کوي او نه دا بدلوي چې بیک اپونه چیرته ځي."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "د بیک اپ زېرمتون ونه لوستل شو: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "په دې سایټ کې دمخه یو بیک اپ، بیا رغونه یا واردول روان دي. get-status ولولئ او کله چې پای ته ورسیږي بیا هڅه وکړئ."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "دا سایټ د بیک اپونو جوړولو لپاره کوم ننوتلی زېرمتون نلري. د سایټ له مالک څخه وغواړئ چې د Zinn® Backups د زېرمتون په ټب کې یو وصل کړي."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "بیک اپ پیل شوی دی. د دې پرمختګ لپاره get-status ولولئ؛ کله چې دا بشپړ شي نو list-backups یې ښیې."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "په دې سایټ کې د AI بیک اپونو اجازه نشته. د سایټ له مالک څخه وغواړئ چې د Zinn® Backups تنظیماتو په ټب کې د AI بیک اپونو اجازه ورکړي."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "د AI بیک اپونو لپاره د سایټ د مالک اجازه پای ته رسېدلې ده. له هغوی څخه وغواړئ چې بیا د AI بیک اپونو اجازه ورکړي."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "د سایټ د مالک لخوا اجازه ورکړل شوی د بیک اپ هر پیل کارول شوی. له هغوی څخه وغواړئ چې بیا د AI بیک اپونو اجازه ورکړي."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "د اپلیکیشن پټنوم"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "تاسو د دې کار کولو اجازه نه لرئ."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "د AI بیک اپونه"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "تړل شویو AI استازو ته اجازه ورکړئ چې د محدود وخت او پیل کولو شمیر لپاره ستاسو خپل زېرمتون ته یو بیک اپ پیل کړي. دوی هیڅکله نشي کولی بیرته راولي، حذف کړي یا دا بدل کړي چې بیک اپونه چیرته ځي."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "اجازه ورکړل شوې: له %2$d پیلونو څخه %1$d کارول شوي، په %3$s پای ته رسیږي."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "اوس د AI بیک اپونه ودروئ"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "۱ ساعت"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "۲۴ ساعته"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 ورځې"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "لپاره"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "اجازه ورکړل شوي پیلونه"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "د AI بیک اپونو ته اجازه ورکړئ"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "د بیک اپونو AI اجنټان پیل شول"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: یو AI ایجنټ په %s کې بیک اپ پیل کړ."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

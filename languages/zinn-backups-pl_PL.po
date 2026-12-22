@@ -198,7 +198,7 @@ msgstr "Zapisano %1$d plików w %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Kopie zapasowe"
 
@@ -796,7 +796,7 @@ msgstr "Przyrostowe kopie zapasowe Later są oparte na tej. Najpierw usuń tamte
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Brak miejsca docelowego o tym ID. Zobacz: wp zinn-backups destination list"
 
@@ -1243,7 +1243,7 @@ msgstr "%1$s — ponowna próba za %2$d s."
 msgid "Cancelled."
 msgstr "Anulowano."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Kopie zapasowe trafiają do jednego miejsca docelowego. Edytuj lub usuń istniejące, aby użyć innego."
 
@@ -1688,59 +1688,151 @@ msgstr "Podręcznik użytkownika: Agenci AI i MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dokumentacja dla programistów: możliwości, REST i MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Odczytuj kopie zapasowe tej witryny, kopię zapasową w toku oraz miejsce przechowywania kopii zapasowych."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "Kopie zapasowe tej witryny, tylko do odczytu: nic tutaj nie uruchamia, nie przywraca ani nie usuwa kopii zapasowej."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "Kopie zapasowe tej witryny: przejrzyj je i uruchom jedną tylko wtedy, gdy właściciel witryny zezwala na kopie zapasowe AI. Nic tutaj nie przywraca ani nie usuwa kopii zapasowej."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "Wyświetl listę kopii zapasowych"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Wyświetla listę każdej pełnej kopii zapasowej w pamięci masowej używanej przez tę witrynę, od najnowszej: kiedy została utworzona, co zawiera, jej rozmiar oraz czy jest zaszyfrowana (fresh: true odczytuje pamięć masową ponownie zamiast listy dziesięciominutowej)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "Odczytaj stan kopii zapasowej"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Zwraca aktualnie uruchomioną kopię zapasową, przywracanie lub import (etap i postęp) oraz ostatnio ukończone zadania wraz ze statusem zakończenia każdego z nich."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "Pokaż listę miejsc, w których przechowywane są kopie zapasowe"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Wyświetla pamięć masową, na której ta witryna tworzy kopie zapasowe: jej nazwę, rodzaj (Dropbox, Google Drive, zgodna z S3), informacje o tym, czy jest włączona oraz czy zalogowano się do niej. Jej ustawienia i klucze nigdy nie są zwracane."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "Przeczytaj omówienie ochrony"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "Informuje, czy ta witryna jest teraz chroniona (zalogowana pamięć masowa i udana kopia zapasowa w ciągu ostatnich 7 dni), a jeśli nie, podaje każdy powód: brak pamięci masowej, pamięć masowa niezalogowana, nigdy nie utworzono kopii zapasowej, ostatnia kopia zapasowa jest zbyt stara, ostatnia kopia zapasowa nie powiodła się. Zwraca również ostatnią i ostatnią udaną kopię zapasową, liczbę gotowych pamięci masowych oraz informację, czy zadanie jest uruchomione."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "Odczytaj ustawienia kopii zapasowej"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "Zwraca ustawienia kopii zapasowej: czy pliki rdzenia WordPressa są dołączone, pominięte foldery, rozmiar części archiwum w MB, czy program ładujący działający w tle jest włączony oraz czy agenci AI są dozwoleni. Klucze pamięci masowej nigdy nie są zwracane."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "Rozpocznij kopię zapasową"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "Uruchamia kopię zapasową w pamięci masowej, z której ta witryna już korzysta (co: pełna, baza danych lub pliki; opcjonalna notatka). Działa tylko wtedy, gdy właściciel witryny zezwolił na kopie zapasowe AI w zakładce ustawienia Zinn® Backups, przez ograniczony czas i ograniczoną liczbę uruchomień. Odczytaj get-status, aby sprawdzić postęp. Nigdy nie przywraca, nie usuwa ani nie zmienia miejsca docelowego kopii zapasowych."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Nie udało się odczytać pamięci masowej kopii zapasowych: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "Na tej witrynie trwa już tworzenie kopii zapasowej, przywracanie lub importowanie. Odczytaj get-status i spróbuj ponownie po zakończeniu."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "Ta witryna nie ma zalogowanej pamięci masowej, w której można tworzyć kopie zapasowe. Poproś właściciela witryny o połączenie pamięci w zakładce Pamięć masowa wtyczki Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "Kopia zapasowa została rozpoczęta. Odczytaj get-status, aby sprawdzić postęp; list-backups wyświetli ją po ukończeniu."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "Kopie zapasowe AI nie są dozwolone w tej witrynie. Poproś właściciela witryny o zezwolenie na kopie zapasowe AI w zakładce ustawień Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "Uprawnienie właściciela witryny do tworzenia kopii zapasowych AI wygasło. Poproś go o ponowne zezwolenie na kopie zapasowe AI."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "Każde uruchomienie kopii zapasowej dozwolone przez właściciela witryny zostało wykorzystane. Poproś go o ponowne zezwolenie na kopie zapasowe AI."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "Hasło aplikacji"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "Nie masz uprawnień, aby to zrobić."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "Kopie zapasowe AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "Zezwól połączonym agentom AI na rozpoczęcie tworzenia kopii zapasowej w twojej własnej pamięci masowej przez ograniczony czas i ograniczoną liczbę uruchomień. Nigdy nie mogą oni przywracać, usuwać ani zmieniać miejsca, do którego trafiają kopie zapasowe."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "Dozwolone: wykorzystano %1$d z %2$d uruchomień, koniec: %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "Zatrzymaj kopie zapasowe AI teraz"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 godzina"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 godziny"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 dni"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "Dla"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "Dozwolone uruchomienia"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "Zezwalaj na kopie zapasowe AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "Agenci AI kopii zapasowych uruchomieni"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: agent AI rozpoczął proces: kopia zapasowa o %s."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

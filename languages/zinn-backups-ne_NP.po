@@ -198,7 +198,7 @@ msgstr "%1$d फाइलहरू %2$s मा लेखिए"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "ब्याकअपहरू"
 
@@ -789,7 +789,7 @@ msgstr "Later वृद्धिशील ब्याकअपहरू यस�
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "त्यो ID भएको कुनै गन्तव्य छैन। हेर्नुहोस्: wp zinn-backups destination list"
 
@@ -1235,7 +1235,7 @@ msgstr "%1$s — %2$d सेकेन्डमा पुन: प्रयास 
 msgid "Cancelled."
 msgstr "रद्द गरियो।"
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ब्याकअपहरू एउटा भण्डारण गन्तव्यमा जान्छन्। फरक प्रयोग गर्नका लागि तपाईंसँग भएकोलाई सम्पादन गर्नुहोस् वा हटाउनुहोस्।"
 
@@ -1680,59 +1680,151 @@ msgstr "प्रयोगकर्ता गाइड: AI एजेन्टह
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "विकासकर्ता कागजातहरू: क्षमताहरू, REST र MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "यो साइटका ब्याकअपहरू, प्रगतिमा रहेको ब्याकअप र ब्याकअपहरू कहाँ भण्डारण गरिएका छन् पढ्नुहोस्।"
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "यस साइटका ब्याकअपहरू, पढ्नका लागि मात्र: यहाँ केहीले पनि ब्याकअप सुरु, पुनर्स्थापना वा मेटाउँदैन।"
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "यस साइटका ब्याकअपहरू: तिनीहरूलाई पढ्नुहोस्, र साइट मालिकले AI ब्याकअपहरूलाई अनुमति दिएको बेला मात्र एउटा सुरु गर्नुहोस्। यहाँ कुनै पनि कुराले ब्याकअप पुनर्स्थापना वा मेटाउँदैन।"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "ब्याकअपहरूको सूची बनाउनुहोस्"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "यो साइटले प्रयोग गर्ने भण्डारणमा रहेका प्रत्येक पूरा ब्याकअपलाई सबैभन्दा नयाँ पहिला हुने गरी सूचीकृत गर्दछ: यो कहिले बनाइएको थियो, यसमा के छ, यसको साइज र यो इन्क्रिप्ट गरिएको छ कि छैन (fresh: true ले दश मिनेटको सूचीको सट्टा भण्डारणलाई फेरि पढ्छ)।"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "ब्याकअप स्थिति पढ्नुहोस्"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "हाल चलिरहेको ब्याकअप, पुनर्स्थापना वा आयात (चरण र प्रगति), र अन्तिम पूरा भएका कार्यहरू प्रत्येक कसरी समाप्त भए भन्ने विवरण फिर्ता गर्दछ।"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "ब्याकअपहरू कहाँ भण्डारण गरिएका छन् सूची गर्नुहोस्"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "यो साइटले ब्याकअप गर्ने भण्डारण सूची गर्दछ: यसको नाम, यसको प्रकार (Dropbox, Google Drive, S3-मिल्दो), यो सक्रिय छ कि छैन र यो साइन इन गरिएको छ कि छैन। यसका सेटिङहरू र कुञ्जीहरू कहिल्यै फिर्ता गरिँदैन।"
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "सुरक्षा अवलोकन पढ्नुहोस्"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "यो साइट अहिले सुरक्षित छ कि छैन (साइन-इन गरिएको भण्डारण र पछिल्लो ७ दिनमा सफल ब्याकअप) र, यदि छैन भने, प्रत्येक कारण बताउँछ: कुनै भण्डारण छैन, भण्डारणमा साइन इन गरिएको छैन, कहिल्यै ब्याकअप नगरिएको, अन्तिम ब्याकअप धेरै पुरानो, अन्तिम ब्याकअप असफल भयो। साथै अन्तिम र अन्तिम सफल ब्याकअप, कति भण्डारणहरू तयार छन् र कुनै कार्य चलिरहेको छ कि छैन भनेर पनि फर्काउँछ।"
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "ब्याकअप सेटिङहरू पढ्नुहोस्"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "ब्याकअप सेटिङहरू फर्काउँछ: WordPress कोर फाइलहरू समावेश गरिएका छन् कि छैनन्, छोडिएका फोल्डरहरू, MB मा सङ्ग्रह भागको आकार, निरन्तर चल्ने लोडर सक्रिय छ कि छैन र AI एजेन्टहरूलाई अनुमति दिइएको छ कि छैन। भण्डारण कुञ्जीहरू कहिल्यै फर्काइँदैन।"
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "ब्याकअप सुरु गर्नुहोस्"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "यो साइटले पहिले नै प्रयोग गरिरहेको भण्डारणमा ब्याकअप सुरु गर्दछ (के: पूर्ण, डेटाबेस वा फाइलहरू; एक वैकल्पिक नोट)। साइटको मालिकले सीमित समय र सुरु हुने संख्याको लागि Zinn® Backups सेटिङहरू ट्याबमा AI ब्याकअपहरूलाई अनुमति दिएको बेला मात्र काम गर्दछ। प्रगतिको लागि get-status पढ्नुहोस्। यसले कहिल्यै पुनर्स्थापना गर्दैन, मेटाउँदैन वा ब्याकअपहरू कहाँ जान्छन् भनी परिवर्तन गर्दैन।"
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "ब्याकअप भण्डारण पढ्न सकिएन: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "यस साइटमा पहिले नै ब्याकअप, पुनर्स्थापना वा आयात चलिरहेको छ। get-status पढ्नुहोस् र यो समाप्त भएपछि पुन: प्रयास गर्नुहोस्।"
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "यो साइटसँग ब्याकअपहरू लिनका लागि कुनै साइन-इन गरिएको भण्डारण छैन। साइट मालिकलाई Zinn® Backups भण्डारण ट्याबमा एउटा जडान गर्न सोध्नुहोस्।"
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "ब्याकअप सुरु भएको छ। यसको प्रगतिका लागि get-status पढ्नुहोस्; पूरा भएपछि list-backups ले यसलाई देखाउँछ।"
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "यस साइटमा AI ब्याकअपहरूलाई अनुमति छैन। साइट मालिकलाई Zinn® Backups सेटिङहरू ट्याबमा AI ब्याकअपहरूलाई अनुमति दिन भन्नुहोस्।"
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "AI ब्याकअपहरूको लागि साइट मालिकको अनुमति समाप्त भएको छ। उहाँहरूलाई फेरि AI ब्याकअपहरूलाई अनुमति दिन अनुरोध गर्नुहोस्।"
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "साइट मालिकले अनुमति दिएको प्रत्येक ब्याकअप सुरु प्रयोग गरिएको छ। उहाँहरूलाई फेरि AI ब्याकअपहरूलाई अनुमति दिन अनुरोध गर्नुहोस्।"
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "अनुप्रयोग पासवर्ड"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "तपाईँलाई यो गर्ने अनुमति छैन।"
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "AI ब्याकअपहरू"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "जडान गरिएका AI एजेन्टहरूलाई सीमित समय र सुरुको सङ्ख्याका लागि तपाईंको आफ्नै भण्डारणमा ब्याकअप सुरु गर्न दिनुहोस्। तिनीहरूले कहिल्यै पनि पुनर्स्थापना गर्न, मेटाउन वा ब्याकअपहरू कहाँ जान्छन् भनी परिवर्तन गर्न सक्दैनन्।"
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "अनुमति दिइएको: %2$d सुरुहरू मध्ये %1$d प्रयोग गरियो, समाप्त हुने मिति %3$s।"
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "AI ब्याकअपहरू अहिले रोक्नुहोस्"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "१ घण्टा"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "२४ घण्टा"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "७ दिन"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "का लागि"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "अनुमति दिइएका सुरुवातहरू"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "AI ब्याकअपहरूलाई अनुमति दिनुहोस्"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "ब्याकअपहरू AI एजेन्टहरू सुरु भए"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: एक AI एजेन्टले %s मा ब्याकअप सुरु गर्‍यो।"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

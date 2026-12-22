@@ -198,7 +198,7 @@ msgstr "Faili %1$d zimeandikwa kwa %2$s"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Nakala rudufu"
 
@@ -789,7 +789,7 @@ msgstr "Nakala rudufu zinazoongezeka za Later zimejengwa juu ya hii. Futa hizo k
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Hakuna lengwa lenye kitambulisho hicho. Tazama: wp zinn-backups destination list"
 
@@ -1235,7 +1235,7 @@ msgstr "%1$s — inajaribu tena baada ya sekunde %2$d."
 msgid "Cancelled."
 msgstr "Imeghairiwa."
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "Nakala rudufu huenda kwenye lengwa moja la hifadhi. Hariri au ondoa uliyo nayo ili kutumia tofauti."
 
@@ -1680,59 +1680,151 @@ msgstr "Mwongozo wa mtumiaji: Mawakala wa AI na MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Nyaraka za msanidi programu: uwezo, REST na MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "Soma nakala rudufu za tovuti hii, nakala rudufu inayoendelea na mahali ambapo nakala rudufu zimehifadhiwa."
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "Nakala rudufu za tovuti hii, za kusoma tu: hakuna chochote hapa kinachoanzisha, kurejesha au kufuta nakala rudufu."
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "Nakala rudufu za tovuti hii: zisome, na uanzishe moja tu wakati mmiliki wa tovuti anaporuhusu nakala rudufu za AI. Hakuna chochote hapa kinachorejesha au kufuta nakala rudufu."
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "Orodhesha nakala rudufu"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "Huorodhesha kila nakala rudufu kamili katika hifadhi inayotumiwa na tovuti hii, mpya zaidi kwanza: ilipotengenezwa, inachoshikilia, ukubwa wake na ikiwa imesimbwa (fresh: true husoma hifadhi tena badala ya orodha ya dakika kumi)."
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "Soma hali ya nakala rudufu"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "Hurejesha nakala rudufu, urejeshaji au uingizaji unaoendelea sasa (hatua na maendeleo), na kazi zilizokamilika mwisho pamoja na jinsi kila moja ilivyokamilika."
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "Orodhesha mahali nakala rudufu zinapohifadhiwa"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "Huorodhesha hifadhi ambayo tovuti hii huweka nakala rudufu: jina lake, aina yake (Dropbox, Google Drive, inayooana na S3), ikiwa imewashwa na ikiwa imeingia. Mipangilio na funguo zake hazirejeshwi kamwe."
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "Soma muhtasari wa ulinzi"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "Inasema ikiwa tovuti hii imelindwa sasa (hifadhi iliyoingia na nakala rudufu iliyofanikiwa katika siku 7 zilizopita) na, ikiwa sivyo, kila sababu inayofanya isiwe hivyo: hakuna hifadhi, hifadhi haijaingia, haijawahi kufanyiwa nakala rudufu, nakala rudufu ya mwisho ni ya zamani sana, nakala rudufu ya mwisho imeshindwa. Pia inarudisha nakala rudufu ya mwisho na ya mwisho iliyofanikiwa, idadi ya hifadhi zilizo tayari na iwapo kazi inaendeshwa."
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "Soma mipangilio ya nakala rudufu"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "Hurejesha mipangilio ya nakala rudufu: iwapo faili za msingi za WordPress zimejumuishwa, folda zilizoachwa nje, saizi ya sehemu ya kumbukumbu katika MB, iwapo kipakiaji cha kuendelea kufanya kazi kimewashwa na iwapo mawakala wa AI wanaruhusiwa. Funguo za hifadhi hazirejeshwi kamwe."
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "Anzisha nakala rudufu"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "Huanzisha nakala rudufu kwenye hifadhi ambayo tovuti hii tayari inatumia (kipi: kamili, hifadhidata au faili; dokezo la hiari). Hufanya kazi tu wakati mmiliki wa tovuti ameruhusu nakala rudufu za AI kwenye kichupo cha mipangilio cha Zinn® Backups, kwa muda na idadi maalum ya kuanza. Soma get-status ili kuona maendeleo. Hairejeshi, haifuti wala haibadilishi kamwe mahali nakala rudufu zinapokwenda."
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Hifadhi ya nakala rudufu haikuweza kusomwa: %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "Nakala rudufu, urejeshaji au uingizaji tayari unaendeshwa kwenye tovuti hii. Soma get-status na ujaribu tena ukimaliza."
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "Tovuti hii haina hifadhi iliyoingia ili kuhifadhi nakala rudufu. Mwombe mmiliki wa tovuti kuunganisha kwenye kichupo cha Hifadhi cha Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "Nakala rudufu imeanza. Soma get-status ili kuona maendeleo yake; list-backups huionyesha ikikamilika."
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "Nakala rudufu za AI haziruhusiwi kwenye tovuti hii. Mwombe mmiliki wa tovuti kuruhusu nakala rudufu za AI kwenye kichupo cha mipangilio cha Zinn® Backups."
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "Ruhusa ya mmiliki wa tovuti kwa nakala rudufu za AI imeisha muda wake. Waombe waruhusu nakala rudufu za AI tena."
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "Kila mwanzo wa nakala rudufu ulioruhusiwa na mmiliki wa tovuti umetumika. Waombe waruhusu tena nakala rudufu za AI."
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "Nenosiri la programu"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "Huruhusiwi kufanya hivi."
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "Nakala rudufu za AI"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "Ruhusu mawakala wa AI waliounganishwa waanzishe nakala rudufu kwenye hifadhi yako mwenyewe, kwa muda na idadi maalum ya kuanza. Hawawezi kamwe kurejesha, kufuta au kubadilisha mahali ambapo nakala rudufu huenda."
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "Imeruhusiwa: michakato %1$d kati ya %2$d ya kuanza imetumika, inaisha %3$s."
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "Simamisha nakala rudufu za AI sasa"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "Saa 1"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "Saa 24"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "Siku 7"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "Kwa ajili ya"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "Mianzo inayoruhusiwa"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "Ruhusu nakala rudufu za AI"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "Mawakala wa AI wa nakala rudufu wameanza"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: wakala wa AI alianzisha nakala rudufu saa %s."
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

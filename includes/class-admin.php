@@ -548,5 +548,9 @@ final class Admin {
 		}
 		echo '<p class="zb-actions"><button type="submit" class="button button-primary">' . esc_html__( 'Save settings', 'zinn-backups' ) . '</button> <span class="zb-form-result" role="status"></span></p>';
 		echo '</form></section>';
+		// AI backups permission (docs/977 §12): its own form, posted by a person, never by an agent.
+		if ( ! Mu_Loader::loaded_by_mu() && $all['mcp'] ) {
+			Mcp\Abilities::render_grant_panel();
+		}
 	}
 }

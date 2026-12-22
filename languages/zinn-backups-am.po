@@ -198,7 +198,7 @@ msgstr "%1$d ፋይሎች ወደ %2$s ተጽፈዋል"
 
 #: includes/class-admin.php:69
 #: includes/class-admin.php:174
-#: includes/mcp/class-abilities.php:58
+#: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "ምትኬዎች"
 
@@ -789,7 +789,7 @@ msgstr "Later ጭማሪ ምትኬዎች በዚህ ላይ የተገነቡ ናቸ�
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:247
+#: includes/class-settings.php:250
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "በዚያ መታወቂያ የተገኘ መድረሻ የለም። ይመልከቱ፦ wp zinn-backups destination list"
 
@@ -1235,7 +1235,7 @@ msgstr "%1$s — በ%2$d ሰከንዶች ውስጥ እንደገና በመሞከ�
 msgid "Cancelled."
 msgstr "ተሰርዟል።"
 
-#: includes/class-settings.php:171
+#: includes/class-settings.php:174
 msgid "Backups go to one storage destination. Edit or remove the one you have to use a different one."
 msgstr "ምትኬዎች ወደ አንድ የማከማቻ መድረሻ ይሄዳሉ። የተለየ ለመጠቀም ያለዎትን ያርትዑ ወይም ያስወግዱ።"
 
@@ -1680,59 +1680,151 @@ msgstr "የተጠቃሚ መመሪያ፡ የ-AI ወኪሎች እና MCP"
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "የአበልጻጊ ሰነዶች፡ ችሎታዎች፣ REST እና MCP"
 
-#: includes/mcp/class-abilities.php:53
+#: includes/mcp/class-abilities.php:56
 msgid "Read this site’s backups, the backup in progress and where backups are stored."
 msgstr "የዚህን ድህረ ገጽ ምትኬዎች፣ በሂደት ላይ ያለውን ምትኬ እና ምትኬዎች የት እንደሚቀመጡ ያንብቡ።"
 
-#: includes/mcp/class-abilities.php:59
-msgid "This site’s backups, read only: nothing here starts, restores or deletes a backup."
-msgstr "የዚህ ድህረ ገጽ ምትኬዎች፣ ተነባቢ ብቻ፡ እዚህ ምንም ነገር ምትኬን አይጀምርም፣ ወደነበረበት አይመልስም ወይም አይሰርዝም።"
+#: includes/mcp/class-abilities.php:62
+msgid "This site’s backups: read them, and start one only while the site owner allows AI backups. Nothing here restores or deletes a backup."
+msgstr "የዚህ ድህረ ገጽ ምትኬዎች፡ ያንብቧቸው፣ እና የድህረ ገጹ ባለቤት የAI ምትኬዎችን ሲፈቅድ ብቻ አንዱን ያስጀምሩ። እዚህ ምንም ነገር ምትኬን ወደነበረበት አይመልስም ወይም አይሰርዝም።"
 
-#: includes/mcp/class-abilities.php:89
+#: includes/mcp/class-abilities.php:92
 msgid "List the backups"
 msgstr "ምትኬዎቹን ዘርዝሩ"
 
-#: includes/mcp/class-abilities.php:90
+#: includes/mcp/class-abilities.php:93
 msgid "Lists every complete backup in the storage this site uses, newest first: when it was made, what it holds, its size and whether it is encrypted (fresh: true reads the storage again instead of the ten-minute list)."
 msgstr "ይህ ድህረ ገጽ የሚጠቀመው ማከማቻ ውስጥ ያለውን እያንዳንዱን ሙሉ ምትኬ ከቅርቡ ጀምሮ ይዘረዝራል፦ መቼ እንደተፈጠረ፣ ምን እንደያዘ፣ መጠኑን እና የተመሰጠረ መሆኑን (fresh: true ከአስር ደቂቃው ዝርዝር ይልቅ ማከማቻውን እንደገና ያነባል)።"
 
-#: includes/mcp/class-abilities.php:99
+#: includes/mcp/class-abilities.php:102
 msgid "Read the backup status"
 msgstr "የምትኬውን ሁኔታ ያንብቡ"
 
-#: includes/mcp/class-abilities.php:100
+#: includes/mcp/class-abilities.php:103
 msgid "Returns the backup, restore or import running now (stage and progress), and the last finished jobs with how each ended."
 msgstr "አሁን እየሄደ ያለውን ምትኬ፣ ወደነበረበት መመለስ ወይም ማስመጣት (ደረጃ እና ሂደት)፣ እንዲሁም እያንዳንዳቸው እንዴት እንደተጠናቀቁ የሚያሳዩትን የመጨረሻ የተጠናቀቁ ተግባራት ይመልሳል።"
 
-#: includes/mcp/class-abilities.php:105
+#: includes/mcp/class-abilities.php:108
 msgid "List where backups are stored"
 msgstr "ምትኬዎች የሚቀመጡበትን ይዘርዝሩ"
 
-#: includes/mcp/class-abilities.php:106
+#: includes/mcp/class-abilities.php:109
 msgid "Lists the storage this site backs up to: its name, its kind (Dropbox, Google Drive, S3-compatible), whether it is switched on and whether it is signed in. Its settings and keys are never returned."
 msgstr "ይህ ድህረ ገጽ ቅጂዎችን የሚያስቀምጥበትን ማከማቻ ይዘረዝራል፦ ስሙን፣ ዓይነቱን (Dropbox፣ Google Drive፣ ከS3 ጋር ተኳዃኝ)፣ የበራ መሆኑን እና የገባ መሆኑን። ቅንብሮቹ እና ቁልፎቹ በፍጹም አይመለሱም።"
 
-#: includes/mcp/class-abilities.php:111
+#: includes/mcp/class-abilities.php:114
 msgid "Read the protection overview"
 msgstr "የጥበቃ አጠቃላይ እይታን ያንብቡ"
 
-#: includes/mcp/class-abilities.php:112
+#: includes/mcp/class-abilities.php:115
 msgid "Says whether this site is protected now (a signed-in storage and a successful backup in the last 7 days) and, if not, every reason why: no storage, storage not signed in, never backed up, last backup too old, last backup failed. Also returns the last and last successful backup, how many storages are ready and whether a job is running."
 msgstr "ይህ ድህረ ገጽ አሁን የተጠበቀ መሆኑን (የገባ ማከማቻ እና ባለፉት 7 ቀናት ውስጥ የተሳካ ምትኬ) እና ካልሆነ እያንዳንዱን ምክንያት ያሳውቃል፡ ማከማቻ የለም፣ ማከማቻ አልገባም፣ በጭራሽ ምትኬ አልተሰራም፣ የመጨረሻው ምትኬ በጣም ያረጀ ነው፣ የመጨረሻው ምትኬ አልተሳካም። እንዲሁም የመጨረሻውን እና የመጨረሻውን የተሳካ ምትኬ፣ ስንት ማከማቻዎች ዝግጁ እንደሆኑ እና ሥራ እየሄደ መሆኑን ይመልሳል።"
 
-#: includes/mcp/class-abilities.php:117
+#: includes/mcp/class-abilities.php:120
 msgid "Read the backup settings"
 msgstr "የምትኬ ቅንብሮችን ያንብቡ"
 
-#: includes/mcp/class-abilities.php:118
+#: includes/mcp/class-abilities.php:121
 msgid "Returns the backup settings: whether WordPress core files are included, the folders left out, the archive part size in MB, whether the keep-running loader is on and whether AI agents are allowed. Storage keys are never returned."
 msgstr "የምትኬ ቅንብሮችን ይመልሳል፦ የWordPress ዋና ፋይሎች መካተታቸውን፣ የተተዉ አቃፊዎችን፣ የማህደር ክፍል መጠን በሜባ፣ የቀጣይነት መጫኛ (keep-running loader) መብራቱን እና የAI ወኪሎች መፈቀዳቸውን። የማከማቻ ቁልፎች በፍጹም አይመለሱም።"
 
+#: includes/mcp/class-abilities.php:155
+msgid "Start a backup"
+msgstr "ምትኬ ይጀምሩ"
+
+#: includes/mcp/class-abilities.php:156
+msgid "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go."
+msgstr "ይህ ድህረ ገጽ ቀድሞውኑ ወደሚጠቀመው ማከማቻ ምትኬ ይጀምራል (ምን፦ ሙሉ፣ ዳታቤዝ ወይም ፋይሎች፤ አማራጭ ማስታወሻ)። የሚሠራው የድህረ ገጹ ባለቤት በ Zinn® Backups ቅንብሮች ትር ላይ የ AI ምትኬዎችን ለተወሰነ ጊዜ እና ለተወሰነ የጅምሮች ቁጥር ሲፈቅድ ብቻ ነው። ለሂደቱ get-status ያንብቡ። ምትኬዎች የሚሄዱበትን ቦታ በፍጹም ወደነበረበት አይመልስም፣ አይሰርዝም ወይም አይለውጥም።"
+
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:167
+#: includes/mcp/class-abilities.php:204
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "የምትኬ ማከማቻውን ማንበብ አልተቻለም፦ %s"
+
+#: includes/mcp/class-abilities.php:313
+msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
+msgstr "ምትኬ፣ ወደነበረበት መመለስ ወይም ማስመጣት በዚህ ድህረ ገጽ ላይ እየተካሄደ ነው። get-status ን ያንብቡ እና ሲጠናቀቅ እንደገና ይሞክሩ።"
+
+#: includes/mcp/class-abilities.php:316
+msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
+msgstr "ይህ ድህረ ገጽ ምትኬዎችን የሚያስቀምጥበት የገባ ማከማቻ የለውም። የድህረ ገጹ ባለቤት በ Zinn® Backups ማከማቻ ትር ላይ አንዱን እንዲያገናኝ ይጠይቁ።"
+
+#: includes/mcp/class-abilities.php:350
+msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
+msgstr "ምትኬው ተጀምሯል። ለሂደቱ get-status ያንብቡ፤ ሲጠናቀቅ list-backups ያሳየዋል።"
+
+#: includes/mcp/class-abilities.php:362
+msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
+msgstr "የAI ምትኬዎች በዚህ ድህረ ገጽ ላይ አልተፈቀዱም። በZinn® Backups የቅንብሮች ትር ላይ የAI ምትኬዎችን እንዲፈቅድ የድህረ ገጹን ባለቤት ይጠይቁ።"
+
+#: includes/mcp/class-abilities.php:363
+msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
+msgstr "የድህረ ገጹ ባለቤት ለAI ምትኬዎች የሰጡት ፈቃድ ጊዜው አልፎበታል። እባክዎ የAI ምትኬዎችን እንደገና እንዲፈቅዱ ይጠይቋቸው።"
+
+#: includes/mcp/class-abilities.php:364
+msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
+msgstr "የድህረ ገጽ ባለቤቱ የፈቀዱት እያንዳንዱ የምትኬ ማስጀመሪያ ጥቅም ላይ ውሏል። እንደገና የAI ምትኬዎችን እንዲፈቅዱ ይጠይቋቸው።"
+
+#: includes/mcp/class-abilities.php:382
+msgid "Application password"
+msgstr "የመተግበሪያ የይለፍ ቃል"
+
+#: includes/mcp/class-abilities.php:392
+msgid "You are not allowed to do this."
+msgstr "ይህን ለማድረግ አልተፈቀደልዎም።"
+
+#: includes/mcp/class-abilities.php:418
+msgid "AI backups"
+msgstr "የ AI ምትኬዎች"
+
+#: includes/mcp/class-abilities.php:419
+msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
+msgstr "የተገናኙ የAI ወኪሎች ለተወሰነ ጊዜ እና የጅማሮ ብዛት ወደ እርስዎ የራስዎ ማከማቻ ምትኬ እንዲጀምሩ ይፍቀዱላቸው። እነሱ ምትኬዎች የሚሄዱበትን ቦታ በፍጹም መመለስ፣ መሰረዝ ወይም መለወጥ አይችሉም።"
+
+#. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
+#: includes/mcp/class-abilities.php:425
+#, php-format
+msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
+msgstr "የተፈቀደ፡ ከ%2$d ጅምሮች ውስጥ %1$d ጥቅም ላይ ውሏል፣ በ%3$s ያበቃል።"
+
+#: includes/mcp/class-abilities.php:426
+msgid "Stop AI backups now"
+msgstr "የAI ምትኬዎችን አሁን ያቁሙ"
+
+#: includes/mcp/class-abilities.php:429
+msgid "1 hour"
+msgstr "1 ሰዓት"
+
+#: includes/mcp/class-abilities.php:430
+msgid "24 hours"
+msgstr "24 ሰዓታት"
+
+#: includes/mcp/class-abilities.php:431
+msgid "7 days"
+msgstr "7 ቀናት"
+
+#: includes/mcp/class-abilities.php:433
+msgid "For"
+msgstr "ለ"
+
+#: includes/mcp/class-abilities.php:437
+msgid "Starts allowed"
+msgstr "የተፈቀዱ ጅማሬዎች"
+
+#: includes/mcp/class-abilities.php:438
+msgid "Allow AI backups"
+msgstr "የAI ምትኬዎችን ፍቀድ"
+
+#: includes/mcp/class-abilities.php:443
+msgid "Backups AI agents started"
+msgstr "የምትኬዎች AI ወኪሎች ተጀምረዋል"
+
+#. translators: %s: date and time.
+#: includes/mcp/class-abilities.php:464
+#, php-format
+msgid "Zinn® Backups: an AI agent started a backup at %s."
+msgstr "Zinn® Backups: የAI ወኪል ምትኬን በ%s ላይ ጀምሯል።"
 
 #: includes/storage/class-destinations.php:62
 msgid "Other S3-compatible storage"

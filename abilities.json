@@ -150,6 +150,45 @@
                 "path": "/wp-json/wp-abilities/v1/abilities/zinn-backups/list-destinations/run"
             },
             "mcp_tool": "zinn-backups-list-destinations"
+        },
+        {
+            "name": "zinn-backups/start-backup",
+            "label": "Start a backup",
+            "description": "Starts a backup to the storage this site already uses (what: full, database or files; an optional note). Works only while the site owner has allowed AI backups on the Zinn® Backups Settings tab, for a limited time and number of starts. Read get-status for progress. It never restores, deletes or changes where backups go.",
+            "edition": "free",
+            "capability": "manage_options",
+            "annotations": {
+                "readonly": false,
+                "destructive": false,
+                "idempotent": false
+            },
+            "input_schema": {
+                "type": "object",
+                "properties": {
+                    "what": {
+                        "type": "string",
+                        "enum": [
+                            "full",
+                            "database",
+                            "files"
+                        ]
+                    },
+                    "note": {
+                        "type": "string",
+                        "maxLength": 200
+                    }
+                },
+                "additionalProperties": false,
+                "default": {}
+            },
+            "output_schema": {
+                "type": "object"
+            },
+            "rest": {
+                "method": "POST",
+                "path": "/wp-json/wp-abilities/v1/abilities/zinn-backups/start-backup/run"
+            },
+            "mcp_tool": "zinn-backups-start-backup"
         }
     ]
 }
