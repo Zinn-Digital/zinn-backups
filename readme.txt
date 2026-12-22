@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.3.3
+Stable tag: 1.3.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,12 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.3.5 =
+* The AI visibility link in the Zinn® panel now goes straight to its page.
+
+= 1.3.4 =
+* The Zinn® panel lists our other products (SEO Autopilot, AI visibility, RankLume, Zinn® Campaigns, Zinn® Social, Zinn® Deploy, cloud servers, domains, Best Launch Directories) and the Zinn Hub® offer is named for the page it opens: buy and sell websites.
 
 = 1.3.3 =
 * The marketplace offer in the Zinn® panel now opens Zinn Hub®, where the marketplace lives.
