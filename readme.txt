@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.4.1
+Stable tag: 1.4.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,9 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.4.2 =
+* Translation template (POT) regenerated.
 
 = 1.4.1 =
 * The translation template is regenerated to match the current strings.
