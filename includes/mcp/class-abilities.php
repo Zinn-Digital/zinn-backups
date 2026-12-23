@@ -180,6 +180,9 @@ final class Abilities {
 			)
 		);
 
+		/**
+		 * Fires after the free abilities are registered, so Zinn® Backups Pro adds its own (the schedule ones) to the same category, MCP server and switch.
+		 */
 		do_action( 'zinn_backups_abilities_init' );
 
 		// Any REST route of the plugin, as an ability of its own (none today; a new route must be
