@@ -105,17 +105,19 @@ final class S3 implements Destination {
 			$session['done']   = true;
 			return $session;
 		}
-		$offset             = (int) $session['offset'];
-		$chunk              = self::read_file( $local, $offset, self::CHUNK );
-		$part               = count( $session['etags'] ) + 1;
-		$res                = $this->signed(
+		$offset = (int) $session['offset'];
+		$chunk  = self::read_file( $local, $offset, self::CHUNK );
+		$part   = count( $session['etags'] ) + 1;
+		$res    = $this->signed(
 			'PUT',
 			$this->key( (string) $session['remote'] ),
 			array(
 				'partNumber' => (string) $part,
 				'uploadId'   => (string) $session['upload_id'],
 			),
-			$chunk
+			$chunk,
+			// Without this WordPress calls the part a web form, and some S3 servers then drop it.
+			array( 'content-type' => 'application/octet-stream' )
 		);
 		$session['etags'][] = trim( (string) ( $res['headers']['etag'] ?? '' ), '"' );
 		$session['offset']  = $offset + strlen( $chunk );

@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Αυτός δεν είναι κωδικός ανάπτυξης. Ένας κωδικός ανάπτυξης ξεκινά με zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Αυτός ο κώδικας δημοσίευσης είναι κατεστραμμένος. Αντιγράψτε τον ξανά από τον άλλο ιστότοπο."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Ο κωδικός δημοσίευσης έχει λήξει ή το αντίγραφο ασφαλείας του διαγράφηκε. Δημιουργήστε έναν νέο κωδικό στον άλλο ιστότοπο."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Αυτός ο κωδικός δημοσίευσης δεν οδηγεί σε αντίγραφο ασφαλείας του Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Ο κωδικός δημοσίευσης έχει λήξει. Δημιουργήστε έναν νέο κωδικό στον άλλο ιστότοπο."
 
@@ -933,13 +933,37 @@ msgstr "Δεν ήταν δυνατό το άνοιγμα ενός συμπιεσ
 msgid "The storage service could not be reached: %s"
 msgstr "Δεν ήταν δυνατή η επικοινωνία με την υπηρεσία αποθήκευσης: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "Το SSL πιστοποιητικό του %s δεν είναι έγκυρο σήμερα, επομένως δεν πραγματοποιήθηκε σύνδεση. Είτε το πιστοποιητικό έχει λήξει είτε το ρολόι αυτού του διακομιστή είναι λάθος. Εάν ο αποθηκευτικός χώρος είναι δικός σας, ανανεώστε το πιστοποιητικό του. Εάν δεν είναι, ζητήστε από τον πάροχο φιλοξενίας σας να ελέγξει την ημερομηνία και την ώρα που έχει ο διακομιστής."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "Το πιστοποιητικό SSL που εμφανίζεται από το %s ανήκει σε άλλη διεύθυνση, επομένως δεν πραγματοποιήθηκε σύνδεση. Ελέγξτε τη διεύθυνση του αποθηκευτικού χώρου για τυχόν τυπογραφικό λάθος. Εάν ο αποθηκευτικός χώρος είναι δικός σας, το πιστοποιητικό του πρέπει να αναφέρει αυτήν τη διεύθυνση."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Αυτός ο διακομιστής δεν μπορεί να επαληθεύσει το πιστοποιητικό SSL του %s, επομένως δεν πραγματοποιήθηκε σύνδεση. Ζητήστε από τον πάροχο φιλοξενίας ιστοσελίδων σας να ενημερώσει τις αρχές έκδοσης πιστοποιητικών (πιστοποιητικά CA) που εμπιστεύονται το PHP και το cURL σε αυτόν τον διακομιστή. Εάν ο αποθηκευτικός χώρος είναι δικός σας, το πιστοποιητικό του πρέπει να προέρχεται από δημόσια αρχή έκδοσης πιστοποιητικών και να εγκατασταθεί με ολόκληρη την αλυσίδα του."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Τεχνική λεπτομέρεια για τον πάροχο φιλοξενίας σας: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "Το %1$s απάντησε με HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Δεν δόθηκαν λεπτομέρειες"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Εκκινεί ένα αντίγραφο ασφαλείας στον αποθηκευτικό χώρο που χρησιμοποιεί ήδη αυτός ο ιστότοπος (τι: πλήρες, βάση δεδομένων ή αρχεία, μια προαιρετική σημείωση). Λειτουργεί μόνο όσο ο κάτοχος του ιστοτόπου έχει επιτρέψει αντίγραφα ασφαλείας AI στην καρτέλα ρυθμίσεων του Zinn® Backups, για περιορισμένο χρονικό διάστημα και αριθμό εκκινήσεων. Διαβάστε το get-status για την πρόοδο. Δεν επαναφέρει ποτέ, δεν διαγράφει ούτε αλλάζει το πού πηγαίνουν τα αντίγραφα ασφαλείας."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Δεν ήταν δυνατή η ανάγνωση του αποθηκευτικού χώρου αντιγράφων ασφαλείας: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Ένα αντίγραφο ασφαλείας, μια επαναφορά ή μια εισαγωγή εκτελείται ήδη σε αυτόν τον ιστότοπο. Διαβάστε το get-status και δοκιμάστε ξανά όταν ολοκληρωθεί."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Αυτός ο ιστότοπος δεν διαθέτει συνδεδεμένο αποθηκευτικό χώρο για τη δημιουργία αντιγράφων ασφαλείας. Ζητήστε από τον κάτοχο του ιστοτόπου να συνδέσει έναν στην καρτέλα Αποθηκευτικός χώρος του Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Το αντίγραφο ασφαλείας ξεκίνησε. Διαβάστε το get-status για την πρόοδό του· το list-backups το εμφανίζει όταν ολοκληρωθεί."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Τα αντίγραφα ασφαλείας AI δεν επιτρέπονται σε αυτόν τον ιστότοπο. Ζητήστε από τον κάτοχο του ιστοτόπου να επιτρέψει τα αντίγραφα ασφαλείας AI στην καρτέλα ρυθμίσεων του Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Η άδεια του κατόχου του ιστοτόπου για AI αντίγραφα ασφαλείας έχει λήξει. Ζητήστε του να επιτρέψει ξανά τα AI αντίγραφα ασφαλείας."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Κάθε εκκίνηση για αντίγραφο ασφαλείας που επέτρεψε ο κάτοχος του ιστοτόπου έχει χρησιμοποιηθεί. Ζητήστε του να επιτρέψει ξανά τα αντίγραφα ασφαλείας AI."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Κωδικός πρόσβασης εφαρμογής"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Δεν σας επιτρέπεται να το κάνετε αυτό."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Αντίγραφα ασφαλείας AI"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Επιτρέψτε στους συνδεδεμένους πράκτορες τεχνητής νοημοσύνης να ξεκινήσουν ένα αντίγραφο ασφαλείας στον δικό σας αποθηκευτικό χώρο, για περιορισμένο χρονικό διάστημα και αριθμό εκκινήσεων. Δεν μπορούν ποτέ να επαναφέρουν, να διαγράψουν ή να αλλάξουν το πού πηγαίνουν τα αντίγραφα ασφαλείας."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Επιτρέπεται: χρησιμοποιήθηκαν %1$d από τις %2$d εκκινήσεις, λήγει %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Διακοπή των αντιγράφων ασφαλείας AI τώρα"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 ώρα"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 ώρες"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 ημέρες"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Για"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Επιτρεπόμενες εκκινήσεις"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Να επιτρέπονται αντίγραφα ασφαλείας AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "Εκκινήθηκαν οι πράκτορες AI αντιγράφων ασφαλείας"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: Ένας πράκτορας τεχνητής νοημοσύνης ξεκίνησε αντίγραφο ασφαλείας στις %s."

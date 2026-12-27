@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Hiyo siyo msimbo wa kupeleka. Msimbo wa kupeleka huanza na zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Nambari hiyo ya utumaji imeharibika. Inakili tena kutoka kwa tovuti nyingine."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Nambari ya kuthibitisha kupeleka muda wake umekwisha au nakala yake imefutwa. Tengeneza nambari mpya kwenye tovuti nyingine."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Msimbo huo wa upelekaji hauelekezi kwenye nakala rudufu ya Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Nambari ya utumaji imeisha muda wake. Tengeneza nambari mpya kwenye tovuti nyingine."
 
@@ -933,13 +933,37 @@ msgstr "Faili iliyobanwa ya nakala rudufu haikuweza kufunguliwa. Hakikisha kuwa 
 msgid "The storage service could not be reached: %s"
 msgstr "Huduma ya hifadhi haikuweza kufikiwa: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "Cheti cha SSL cha %s si halali leo, kwa hivyo hakuna muunganisho uliofanywa. Aidha cheti kimekwisha muda wake, au saa ya seva hii si sahihi. Ikiwa hifadhi ni yako mwenyewe, sasisha cheti chake. Ikiwa sivyo, mwombe mtoa huduma wako wa wavuti aangalie tarehe na saa ya seva."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "Cheti cha SSL kilichoonyeshwa na %s ni cha anwani nyingine, kwa hivyo hakuna muunganisho uliofanywa. Angalia anwani ya hifadhi kwa makosa ya tahajia. Ikiwa hifadhi ni yako mwenyewe, ni lazima cheti chake kitaje anwani hii."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Seva hii haiwezi kuthibitisha cheti cha SSL cha %s, kwa hivyo hakuna muunganisho uliofanywa. Omba mwenyeji wako wa wavuti kusasisha mamlaka za vyeti (vyeti vya CA) ambavyo PHP na cURL huamini kwenye seva hii. Ikiwa hifadhi ni yako mwenyewe, cheti chake lazima kitoke kwa mamlaka ya umma ya kutoa vyeti na kisakinishwe na mnyororo wake wote."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Maelezo ya kiufundi kwa mwenyeji wako wa wavuti: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s ilijibu kwa HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Hakuna maelezo yaliyotolewa"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Huanzisha nakala rudufu kwenye hifadhi ambayo tovuti hii tayari inatumia (kipi: kamili, hifadhidata au faili; dokezo la hiari). Hufanya kazi tu wakati mmiliki wa tovuti ameruhusu nakala rudufu za AI kwenye kichupo cha mipangilio cha Zinn® Backups, kwa muda na idadi maalum ya kuanza. Soma get-status ili kuona maendeleo. Hairejeshi, haifuti wala haibadilishi kamwe mahali nakala rudufu zinapokwenda."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Hifadhi ya nakala rudufu haikuweza kusomwa: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Nakala rudufu, urejeshaji au uingizaji tayari unaendeshwa kwenye tovuti hii. Soma get-status na ujaribu tena ukimaliza."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Tovuti hii haina hifadhi iliyoingia ili kuhifadhi nakala rudufu. Mwombe mmiliki wa tovuti kuunganisha kwenye kichupo cha Hifadhi cha Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Nakala rudufu imeanza. Soma get-status ili kuona maendeleo yake; list-backups huionyesha ikikamilika."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Nakala rudufu za AI haziruhusiwi kwenye tovuti hii. Mwombe mmiliki wa tovuti kuruhusu nakala rudufu za AI kwenye kichupo cha mipangilio cha Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Ruhusa ya mmiliki wa tovuti kwa nakala rudufu za AI imeisha muda wake. Waombe waruhusu nakala rudufu za AI tena."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Kila mwanzo wa nakala rudufu ulioruhusiwa na mmiliki wa tovuti umetumika. Waombe waruhusu tena nakala rudufu za AI."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Nenosiri la programu"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Huruhusiwi kufanya hivi."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Nakala rudufu za AI"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Ruhusu mawakala wa AI waliounganishwa waanzishe nakala rudufu kwenye hifadhi yako mwenyewe, kwa muda na idadi maalum ya kuanza. Hawawezi kamwe kurejesha, kufuta au kubadilisha mahali ambapo nakala rudufu huenda."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Imeruhusiwa: michakato %1$d kati ya %2$d ya kuanza imetumika, inaisha %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Simamisha nakala rudufu za AI sasa"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "Saa 1"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "Saa 24"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "Siku 7"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Kwa ajili ya"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Mianzo inayoruhusiwa"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Ruhusu nakala rudufu za AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "Mawakala wa AI wa nakala rudufu wameanza"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: wakala wa AI alianzisha nakala rudufu saa %s."

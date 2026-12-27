@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "அது ஒரு பயன்பாட்டு வரிசைப்படுத்தல் குறியீடு அல்ல. ஒரு வரிசைப்படுத்தல் குறியீடு zbdeploy1 உடன் தொடங்குகிறது."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "அந்த வரிசைப்படுத்தல் குறியீடு சேதமடைந்துள்ளது. மற்ற தளத்திலிருந்து அதை மீண்டும் நகலெடுக்கவும்."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "வரிசைப்படுத்தல் குறியீட்டின் காலாவதியானது அல்லது அதன் காப்புப்பிரதி நீக்கப்பட்டது. மற்றொரு தளத்தில் புதிய குறியீட்டை உருவாக்கவும்."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "அந்த வரிசைப்படுத்தல் குறியீடு Zinn® Backups காப்புப்பிரதியைக் குறிக்கவில்லை."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "வரிசைப்படுத்தல் குறியீட்டின் காலாவதி முடிந்தது. மற்றொரு தளத்தில் புதிய குறியீட்டை உருவாக்கவும்."
 
@@ -933,13 +933,37 @@ msgstr "சுருக்கப்பட்ட காப்புப் பி�
 msgid "The storage service could not be reached: %s"
 msgstr "சேமிப்பக சேவையை அணுக முடியவில்லை: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "%s இன் SSL சான்றிதழ் இன்று செல்லுபடியாகாது, எனவே இணைப்பு எதுவும் ஏற்படுத்தப்படவில்லை. சான்றிதழ் காலாவதியாகியிருக்கலாம், அல்லது இந்த சேவையகத்தின் கடிகாரம் தவறாக உள்ளது. சேமிப்பகம் உங்களுடையது என்றால், அதன் சான்றிதழைப் புதுப்பிக்கவும். இல்லையெனில், சேவையகத்தின் தேதி மற்றும் நேரத்தைச் சரிபார்க்க உங்கள் வலை ஹோஸ்ட்டிடம் கேட்கவும்."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "%s காட்டிய SSL சான்றிதழ் வேறொரு முகவரிக்கு உரியது, எனவே இணைப்பு ஏற்படுத்தப்படவில்லை. தட்டச்சுப் பிழை ஏதேனும் உள்ளதா என சேமிப்பக முகவரியைச் சரிபார்க்கவும். சேமிப்பகம் உங்களுடையது என்றால், அதன் சான்றிதழில் இந்த முகவரி குறிப்பிடப்பட்டிருக்க வேண்டும்."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "இந்த சேவையகம் %s இன் SSL சான்றிதழ் ஐச் சரிபார்க்க முடியவில்லை, எனவே எந்த இணைப்பும் ஏற்படுத்தப்படவில்லை. இந்த சேவையகம் இல் PHP மற்றும் cURL நம்பும் சான்றிதழ் அதிகாரிகளை (CA சான்றிதழ்கள்) புதுப்பிக்குமாறு உங்கள் வலை ஹோஸ்ட்டிடம் கேளுங்கள். சேமிப்பகம் உங்களுடைய சொந்தமாக இருந்தால், அதன் சான்றிதழ் ஒரு பொதுச் சான்றிதழ் அதிகாரியிடமிருந்து பெறப்பட்டதாகவும், அதன் முழு சங்கிலியுடனும் நிறுவப்பட்டதாகவும் இருக்க வேண்டும்."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "உங்கள் வலை ஹோஸ்ட்டுக்கான தொழில்நுட்ப விவரம்: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s HTTP %2$d உடன் பதிலளித்தது: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "விவரங்கள் எதுவும் வழங்கப்படவில்லை"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "இந்த தளம் ஏற்கனவே பயன்படுத்தும் சேமிப்பகத்தில் ஒரு காப்புப்பிரதியைத் தொடங்குகிறது (எவை: முழுமையானது, தரவுத்தளம் அல்லது கோப்புகள்; ஒரு விருப்பக் குறிப்பு). தளத்தின் உரிமையாளர் Zinn® Backups அமைப்புகள் தாவலில் வரையறுக்கப்பட்ட நேரம் மற்றும் தொடக்கங்களின் எண்ணிக்கைக்கு AI காப்புப்பிரதிகளை அனுமதித்திருக்கும் போது மட்டுமே செயல்படும். முன்னேற்றத்தை அறிய get-status ஐப் படிக்கவும். இது காப்புப்பிரதிகள் சேமிக்கப்படும் இடத்தை ஒருபோதும் மீட்டமைக்கவோ, நீக்கவோ அல்லது மாற்றவோ செய்யாது."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "காப்புப்பிரதி சேமிப்பகத்தைப் படிக்க முடியவில்லை: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "இந்த தளத்தில் ஏற்கனவே ஒரு காப்புப்பிரதி, மீட்டமைப்பு அல்லது இறக்குமதி இயங்குகிறது. get-status என்பதைப் படித்து, அது முடிந்ததும் மீண்டும் முயற்சிக்கவும்."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "காப்புப்பிரதிகள் எடுக்க இந்த தளத்தில் உள்நுழைந்த சேமிப்பகம் எதுவும் இல்லை. Zinn® Backups சேமிப்பகத் தாவலில் ஒன்றை இணைக்குமாறு தளத்தின் உரிமையாளரைக் கேளுங்கள்."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "காப்புப்பிரதி தொடங்கப்பட்டது. அதன் முன்னேற்றத்தை அறிய get-status-ஐப் படிக்கவும்; அது முடிந்ததும் list-backups அதைக் காட்டும்."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "இந்த தளத்தில் AI காப்புப்பிரதிகள் அனுமதிக்கப்படவில்லை. Zinn® Backups அமைப்புகள் தாவலில் AI காப்புப்பிரதிகளை அனுமதிக்குமாறு தள உரிமையாளரிடம் கேளுங்கள்."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "AI காப்புப்பிரதிகளுக்கான தள உரிமையாளரின் அனுமதி காலாவதியாகிவிட்டது. AI காப்புப்பிரதிகளை மீண்டும் அனுமதிக்குமாறு அவர்களிடம் கேளுங்கள்."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "தளத்தின் உரிமையாளர் அனுமதித்த ஒவ்வொரு காப்புப்பிரதி தொடக்கமும் பயன்படுத்தப்பட்டுவிட்டது. மீண்டும் AI காப்புப்பிரதிகளை அனுமதிக்குமாறு அவர்களிடம் கேளுங்கள்."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "பயன்பாட்டுக் கடவுச்சொல்"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "இதைச் செய்ய உங்களுக்கு அனுமதி இல்லை."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "AI காப்புப்பிரதிகள்"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "இணைக்கப்பட்ட AI முகவர்கள் உங்கள் சொந்த சேமிப்பகத்தில் ஒரு காப்புப்பிரதியைத் தொடங்க அனுமதிக்கவும், இது குறிப்பிட்ட காலத்திற்கும் தொடக்கங்களின் எண்ணிக்கைக்கும் மட்டுமே. காப்புப்பிரதிகள் எங்கு செல்கின்றன என்பதை அவர்களால் மீட்டெடுக்கவோ, நீக்கவோ அல்லது மாற்றவோ முடியாது."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "அனுமதிக்கப்பட்டது: %2$d தொடக்கங்களில் %1$d பயன்படுத்தப்பட்டது, %3$s அன்று முடிவடைகிறது."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "AI காப்புப்பிரதிகளை இப்போது நிறுத்தவும்"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 மணிநேரம்"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 மணிநேரம்"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 நாட்கள்"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "இதற்காக"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "அனுமதிக்கப்பட்ட தொடக்கங்கள்"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "AI காப்புப்பிரதிகளை அனுமதி"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "காப்புப்பிரதிகள் AI முகவர்கள் தொடங்கப்பட்டன"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: %s இல் AI முகவர் ஒரு காப்புப்பிரதி-ஐத் தொடங்கினார்."

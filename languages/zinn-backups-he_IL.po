@@ -891,20 +891,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "זה אינו קוד פריסה. קוד פריסה מתחיל ב-zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "קוד הפריסה הזה פגום. יש להעתיק אותו שוב מהאתר השני."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "תוקף קוד הפריסה פג או שהגיבוי שלו נמחק. צור קוד חדש באתר השני."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "קוד הפריסה הזה אינו מצביע על גיבוי של Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "תוקף קוד הפריסה פג. צור קוד חדש באתר השני."
 
@@ -940,13 +940,38 @@ msgstr "לא ניתן היה לפתוח קובץ גיבוי דחוס. יש לב�
 msgid "The storage service could not be reached: %s"
 msgstr "לא הייתה אפשרות לגשת לשירות האחסון: %s"
 
+#. translators: %s: the storage's host name.
+#. zinn-i18n: human translation — the machine translator refused this string
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "תעודת ה-SSL של %s אינה תקפה היום, ולכן לא נוצר חיבור. או שתוקף התעודה פג, או שהשעון של שרת זה אינו מכוון. אם שטח האחסון בבעלותכם, חדשו את התעודה שלו. אם לא, בקשו מספק האחסון שלכם לבדוק את התאריך והשעה של השרת."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "תעודת ה-SSL שמוצגת על ידי %s שייכת לכתובת אחרת, ולכן לא נוצר חיבור. יש לבדוק אם יש שגיאת הקלדה בכתובת האחסון. אם האחסון שייך לך, התעודה שלו חייבת לכלול כתובת זו."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "שרת זה אינו יכול לאמת את תעודת ה-SSL של %s, ולכן לא נוצר חיבור. יש לבקש מספק האחסון לעדכן את רשויות האישורים (תעודות CA) שבהן PHP ו-cURL בוטחים בשרת זה. אם האחסון הוא שלך, על התעודה שלו להגיע מרשות אישורים ציבורית ולהיות מותקנת עם כל השרשרת שלה."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "פרט טכני עבור ספק האחסון שלך: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s השיב עם HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "לא סופקו פרטים"
 
@@ -1745,91 +1770,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "מתחיל גיבוי באחסון שבו אתר זה כבר משתמש (מה: מלא, מסד נתונים או קבצים; הערה אופציונלית). פועל רק כאשר בעל האתר אישר גיבויי AI בלשונית הגדרות של Zinn® Backups, לזמן מוגבל ולמספר הפעלות מוגבל. קרא את get-status לקבלת פרטי ההתקדמות. פעולה זו לעולם אינה משחזרת, מוחקת או משנה את היעד שאליו גיבויים מועברים."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "לא ניתן היה לקרוא את אחסון הגיבוי: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "פעולת גיבוי, שחזור או ייבוא כבר פועלת באתר זה. יש לקרוא את get-status ולנסות שוב לאחר שהיא תסתיים."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "לאתר זה אין אחסון מחובר שניתן לגבות אליו. יש לבקש מבעלי האתר לחבר אחסון בלשונית אחסון של Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "הגיבוי התחיל. קרא את get-status כדי לעקוב אחר ההתקדמות; הפקודה list-backups מציגה אותו לאחר סיומו."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "גיבויי AI אינם מורשים באתר זה. יש לבקש מבעלי האתר לאפשר גיבויי AI בלשונית הגדרות של Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "תוקף ההרשאה של בעלי האתר עבור גיבויים של AI פג. בקש מהם לאפשר שוב גיבויים של AI."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "כל הפעלת גיבוי שבעלי האתר אישרו כבר נוצלה. בקש מהם לאשר שוב גיבויים של AI."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "סיסמת יישום"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "אין לך הרשאה לבצע זאת."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "גיבויי בינה מלאכותית"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "אפשר לסוכני בינה מלאכותית מחוברים להתחיל גיבוי לאחסון שלך, לזמן מוגבל ולמספר התחלות מוגבל. הם לעולם אינם יכולים לשחזר, למחוק או לשנות את המיקום שאליו הגיבויים מגיעים."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "מורשה: %1$d מתוך %2$d הפעלות נוצלו, מסתיים ב-%3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "עצור גיבויי AI כעת"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "שעה אחת"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 שעות"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 ימים"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "עבור"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "הפעלות מורשות"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "אפשר גיבויים של AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "סוכני AI של גיבויים הופעלו"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: סוכן בינה מלאכותית הפעיל גיבוי ב-%s."

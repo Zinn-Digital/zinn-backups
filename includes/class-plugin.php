@@ -148,7 +148,7 @@ final class Plugin {
 		}
 		$on   = wp_nonce_url( admin_url( 'admin-post.php?action=zinn_backups_loader_on' ), 'zinn_backups_loader_on' );
 		$skip = wp_nonce_url( admin_url( 'admin-post.php?action=zinn_backups_loader_dismiss' ), 'zinn_backups_loader_dismiss' );
-		echo '<div class="notice notice-info"><p>' . esc_html__( 'Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code.', 'zinn-backups' ) . '</p><p><a class="button button-primary" href="' . esc_url( $on ) . '">' . esc_html__( 'Keep backups running when the plugin is switched off', 'zinn-backups' ) . '</a> <a class="button" href="' . esc_url( $skip ) . '">' . esc_html__( 'No thanks', 'zinn-backups' ) . '</a></p></div>';
+		echo '<div class="notice notice-info"><p>' . esc_html__( 'Zinn® Backups can keep a backup or restore in progress, and its WP-CLI commands, working even if the plugin is switched off. It does this with a small loader that you copy into the must-use plugins folder; the settings page shows the code.', 'zinn-backups' ) . '</p><p><a class="button button-primary" style="white-space:normal;height:auto;max-width:100%" href="' . esc_url( $on ) . '">' . esc_html__( 'Keep backups running when the plugin is switched off', 'zinn-backups' ) . '</a> <a class="button" href="' . esc_url( $skip ) . '">' . esc_html__( 'No thanks', 'zinn-backups' ) . '</a></p></div>';
 	}
 
 	/**

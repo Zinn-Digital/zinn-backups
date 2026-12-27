@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "دا د پلي کولو کوډ نه دی. د پلي کولو کوډ په zbdeploy1 سره پیل کیږي."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "دغه د ځای پر ځای کولو کوډ زیانمن شوی دی. دا بیا له بل سایټ څخه کاپي کړئ."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "د ځای پرځای کولو کوډ پای ته رسیدلی یا د هغې بیک اپ حذف شوی دی. په بل سایټ کې نوی کوډ جوړ کړئ."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "د ګمارنې دا کوډ د Zinn® Backups شاتړ ته اشاره نه کوي."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "د پلي کولو کوډ پای ته رسیدلی دی. په بل سایټ کې نوی کوډ جوړ کړئ."
 
@@ -933,13 +933,37 @@ msgstr "د شاتړ یو فشار شوی فایل ونه توانېد خلاص �
 msgid "The storage service could not be reached: %s"
 msgstr "د زېرمتون له خدمت سره اړیکه ونه نیول شوه: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "د %s د SSL سند نن اعتبار نه لري، نو ځکه هیڅ اړیکه جوړه نه شوه. یا خو سند پای ته رسېدلی، یا د دې سرور ساعت غلط دی. که زېرمتون ستاسو خپل وي، نو د هغې سند نوی کړئ. که داسې نه وي، له خپل ویب کوربه څخه وغواړئ چې د سرور نېټه او وخت وګوري."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "د %s لخوا ښودل شوی SSL سند بلې پتې پورې اړه لري، نو هیڅ اړیکه ټینګه نه شوه. د لیکلو د تېروتنې لپاره د زېرمتون پته وڅارئ. که زېرمتون ستاسو خپل وي، نو د هغې سند باید دا پته ولري."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "دا سرور د %s د SSL سند نه شي تاییدولی، نو هېڅ اړیکه ټینګه نه شوه. له خپل ویب کوربه څخه وغواړئ چې د تصدیق ادارې (CA سندونه) تازه کړي چې PHP او cURL په دې سرور باور لري. که زېرمتون ستاسو خپل وي، نو د هغې سند باید د عامه تصدیق ادارې څخه راغلی وي او د خپل ټول ځنځیر سره لګول شوی وي."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "ستاسو د ویب کوربه لپاره تخنیکي تفصیل: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s د HTTP %2$d سره ځواب ورکړ: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "هیڅ تفصیلات ندي ورکړل شوي"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "هغه زېرمتون ته بیک اپ پیل کوي چې دا سایټ یې دمخه کاروي (څه: بشپړ، ډیټابیس یا فایلونه؛ یو اختیاري یادښت). یوازې په هغه صورت کې کار کوي کله چې د سایټ مالک په Zinn® Backups د تنظیمات په ټب کې د محدود وخت او پیل کولو شمیر لپاره د AI بیک اپونو اجازه ورکړې وي. د پرمختګ لپاره get-status ولولئ. دا هیڅکله بیک اپونه بیرته نه راولي، نه یې حذف کوي او نه دا بدلوي چې بیک اپونه چیرته ځي."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "د بیک اپ زېرمتون ونه لوستل شو: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "په دې سایټ کې دمخه یو بیک اپ، بیا رغونه یا واردول روان دي. get-status ولولئ او کله چې پای ته ورسیږي بیا هڅه وکړئ."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "دا سایټ د بیک اپونو جوړولو لپاره کوم ننوتلی زېرمتون نلري. د سایټ له مالک څخه وغواړئ چې د Zinn® Backups د زېرمتون په ټب کې یو وصل کړي."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "بیک اپ پیل شوی دی. د دې پرمختګ لپاره get-status ولولئ؛ کله چې دا بشپړ شي نو list-backups یې ښیې."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "په دې سایټ کې د AI بیک اپونو اجازه نشته. د سایټ له مالک څخه وغواړئ چې د Zinn® Backups تنظیماتو په ټب کې د AI بیک اپونو اجازه ورکړي."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "د AI بیک اپونو لپاره د سایټ د مالک اجازه پای ته رسېدلې ده. له هغوی څخه وغواړئ چې بیا د AI بیک اپونو اجازه ورکړي."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "د سایټ د مالک لخوا اجازه ورکړل شوی د بیک اپ هر پیل کارول شوی. له هغوی څخه وغواړئ چې بیا د AI بیک اپونو اجازه ورکړي."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "د اپلیکیشن پټنوم"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "تاسو د دې کار کولو اجازه نه لرئ."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "د AI بیک اپونه"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "تړل شویو AI استازو ته اجازه ورکړئ چې د محدود وخت او پیل کولو شمیر لپاره ستاسو خپل زېرمتون ته یو بیک اپ پیل کړي. دوی هیڅکله نشي کولی بیرته راولي، حذف کړي یا دا بدل کړي چې بیک اپونه چیرته ځي."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "اجازه ورکړل شوې: له %2$d پیلونو څخه %1$d کارول شوي، په %3$s پای ته رسیږي."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "اوس د AI بیک اپونه ودروئ"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "۱ ساعت"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "۲۴ ساعته"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 ورځې"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "لپاره"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "اجازه ورکړل شوي پیلونه"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "د AI بیک اپونو ته اجازه ورکړئ"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "د بیک اپونو AI اجنټان پیل شول"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: یو AI ایجنټ په %s کې بیک اپ پیل کړ."

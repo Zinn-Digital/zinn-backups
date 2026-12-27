@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Wannan ba lambar turawa ba ce. Lambar turawa tana farawa ne da zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Wannan lambar tura aikin ta lalace. Sake kwafarta daga ɗayan rukunin yanar gizon."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Lambar tura aikin ta kare ko kuma an goge ajiyar tsaronta. Samar da sabuwar lamba a dayan shafin."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Wannan lambar tura aiki ba ta nuna wani ajiyar Zinn® Backups ba."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Lambar tura aikin ta ƙare. Ƙirƙiri sabuwar lamba a ɗayan shafin."
 
@@ -933,13 +933,37 @@ msgstr "Ba a iya buɗe fayil ɗin ajiyar da aka matse ba. Bincika cewa wp-conten
 msgid "The storage service could not be reached: %s"
 msgstr "Ba a iya samun sabis ɗin ajiya ba: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "Takardar shaida ta SSL ta %s ba ta da aiki a yau, don haka ba a yi wata alaƙa ba. Ko dai takardar shaida ta ƙare, ko kuma agogon wannan saba ba daidai ba ne. Idan wurin Ajiya naka ne, sabunta takardar shaida tasa. Idan kuma ba naka ba ne, tambayi mai masaukin gidan yanar gizonka ya duba kwanan wata da lokacin saba."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "Takardar shaidar SSL da %s ya nuna na wani adireshin ne daban, saboda haka ba a kulla wata hanyar sadarwa ba. Duba adireshin wurin Ajiya ko akwai kuskuren rubutu. Idan wurin Ajiyar naku ne, dole ne takardar shaidarsa ta ambaci wannan adireshin."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Wannan saba ba ta iya tantance takardar shaida ta SSL ta %s ba, don haka ba a yi wata hanyar sadarwa ba. Nemi mai masaukin gidan yanar gizonku ya sabunta hukumomin takaddun shaida (takaddun shaida na CA) wadanda PHP da cURL suka amince da su a wannan saba. Idan wurin Ajiya na kanku ne, dole ne takardar shaidarsa ta fito daga hukumar takaddun shaida ta jama'a kuma a girka ta tare da cikakken sarkarta."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Cikakken bayanin fasaha don mai masaukin gidan yanar gizon ku: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s ya amsa da HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Ba a bayar da cikakkun bayanai ba"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Yana fara ajiyar ajiya zuwa wurin Ajiya da wannan shafi ke amfani da shi a halin yanzu (abin da za a ajiye: cikakke, tushen Bayanai ko fayiloli; bayanin zaɓi). Yana aiki ne kawai yayin da mai shafin ya ba da izinin ajiye bayanai na AI a shafin saituna na Zinn® Backups, na ƙayyadadden lokaci da adadin farawa. Karanta get-status domin ci gaba. Ba ya taɓa mayarwa, gogewa ko canza inda ajiye bayanai ke tafiya."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Ba a iya karanta wurin Ajiya na ajiyar ajiya ba: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Wani ajiyar ajiya, mayarwa ko shigo da shi ya riga yana gudana a wannan shafi. Karanta get-status kuma sake gwadawa idan ya kammala."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Wannan shafi ba shi da wurin ajiya da aka shiga don yin ajiye bayanai a ciki. Tambayi mai shafin ya haɗa ɗaya a shafin Wurin Ajiya na Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Ajiyar ajiya ta fara. Karanta get-status don ci gabanta; list-backups yana nuna ta idan ta kammala."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Ba a ba da izinin ajiye bayanai na AI a wannan shafi ba. Tambayi mai shafi ya ba da izinin ajiye bayanai na AI a shafin saituna na Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Izinin mai shafi na ajiye bayanai na AI ya ƙare. Nemi ya sake ba da izinin ajiye bayanai na AI."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Kowane farkon ajiyar ajiya da mai shafi ya ba da izini an yi amfani da shi. Nemi su sake ba da izinin ajiye bayanai na AI."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Kalmar sirri ta manhaja"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Ba a ba ku izinin yin wannan ba."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Ajiye bayanai na AI"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Bada izinin wakilan AI da aka haɗa su fara ajiyar ajiya zuwa wurin Ajiya naka, na iyakataccen lokaci da adadin farawa. Ba za su taɓa iya dawo da su ba, share su, ko canza inda ajiye bayanai za su tafi."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Halatta: an yi amfani da %1$d daga cikin mafari %2$d, yana ƙarewa a %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Dakatar da ajiye bayanai na AI yanzu"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "Awa 1"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "Awanni 24"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "Kwanaki 7"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Don"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Fara da aka ba da izini"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Bada izinin ajiye bayanan AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "An fara wakilan AI na ajiye bayanai"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: wani wakilin AI ya fara ajiyar ajiya a %s."

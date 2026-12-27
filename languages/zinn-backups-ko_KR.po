@@ -877,20 +877,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "배포 코드가 아닙니다. 배포 코드는 zbdeploy1(으)로 시작합니다."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "해당 배포 코드가 손상되었습니다. 다른 사이트에서 다시 복사해 주세요."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "배포 코드가 만료되었거나 백업이 삭제되었습니다. 다른 사이트에서 새 코드를 생성해 주세요."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "해당 배포 코드는 Zinn® Backups 백업을 가리키지 않습니다."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "배포 코드가 만료되었습니다. 다른 사이트에서 새 코드를 생성하세요."
 
@@ -926,13 +926,37 @@ msgstr "압축된 백업 파일을 열 수 없습니다. wp-content에 여유 �
 msgid "The storage service could not be reached: %s"
 msgstr "스토리지 서비스에 연결할 수 없습니다: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "%s의 SSL 인증서가 오늘 유효하지 않아 연결되지 않았습니다. 인증서가 만료되었거나 이 서버의 시계가 잘못되었습니다. 저장 공간이 본인 소유라면 인증서를 갱신하세요. 그렇지 않다면 웹 호스팅 업체에 서버의 날짜와 시간을 확인해 달라고 요청하세요."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "%s에서 표시한 SSL 인증서가 다른 주소에 속해 있어 연결되지 않았습니다. 저장 공간 주소에 오타가 있는지 확인하십시오. 저장 공간이 본인 소유인 경우, 해당 인증서에 이 주소가 명시되어 있어야 합니다."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "이 서버 가 %s의 SSL 인증서 를 확인할 수 없어 연결되지 않았습니다. 웹 호스팅 업체에 이 서버 에서 PHP 및 cURL이 신뢰하는 인증 기관(CA 인증서)을 업데이트하도록 요청하세요. 저장 공간 이 본인 소유인 경우, 해당 인증서 는 공인 인증 기관에서 발급받은 것이어야 하며 전체 체인과 함께 설치되어야 합니다."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "웹 호스트를 위한 기술 세부 정보: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s이(가) HTTP %2$d(으)로 응답했습니다: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "세부 정보가 제공되지 않음"
 
@@ -1729,91 +1753,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "이 사이트가 이미 사용 중인 저장 공간으로 백업을 시작합니다(대상: 전체, 데이터베이스 또는 파일, 선택 사항인 메모). 사이트 소유자가 Zinn® Backups 설정 탭에서 제한된 시간 및 시작 횟수 동안 AI 백업을 허용한 경우에만 작동합니다. 진행 상황은 get-status를 확인하십시오. 백업을 복원, 삭제하거나 백업이 저장되는 위치를 변경하지 않습니다."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "백업 저장 공간을 읽을 수 없습니다: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "이 사이트에서 이미 백업, 복원 또는 가져오기가 실행 중입니다. get-status를 확인하고 완료된 후 다시 시도해 주세요."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "이 사이트에는 백업할 로그인된 저장 공간이 없습니다. 사이트 소유자에게 Zinn® Backups 저장 공간 탭에서 연결하도록 요청하세요."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "백업이 시작되었습니다. 진행 상황은 get-status에서 확인하세요. 완료되면 list-backups에 표시됩니다."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "이 사이트에서는 AI 백업이 허용되지 않습니다. Zinn® Backups 설정 탭에서 AI 백업을 허용하도록 사이트 소유자에게 요청하세요."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "AI 백업에 대한 사이트 소유자의 권한이 만료되었습니다. AI 백업을 다시 허용하도록 요청하세요."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "사이트 소유자가 허용한 모든 백업 시작이 사용되었습니다. AI 백업을 다시 허용하도록 요청하세요."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "애플리케이션 비밀번호"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "이 작업을 수행할 권한이 없습니다."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "AI 백업"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "연결된 AI 에이전트가 제한된 시간 및 시작 횟수 동안 자체 저장 공간으로 백업을 시작하도록 허용합니다. 에이전트는 백업을 복원하거나 삭제할 수 없으며 백업이 저장되는 위치를 변경할 수도 없습니다."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "허용됨: %2$d회 중 %1$d회 시작 사용됨, 종료일: %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "지금 AI 백업 중지"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1시간"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24시간"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7일"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "대상"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "허용된 시작"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "AI 백업 허용"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "백업 AI 에이전트 시작됨"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: AI 에이전트가 %s에 백업을 시작했습니다."

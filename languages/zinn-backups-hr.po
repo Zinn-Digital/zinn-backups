@@ -891,20 +891,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "To nije kôd za implementaciju. Kôd za implementaciju počinje s zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Taj kôd za implementaciju je oštećen. Ponovno ga kopirajte s drugog web-mjesta."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Kôd za implementaciju je istekao ili je njegova sigurnosna kopija izbrisana. Izradite novi kôd na drugom web-mjestu."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Taj kod za implementaciju ne upućuje na sigurnosnu kopiju Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Kôd za implementaciju je istekao. Napravite novi kôd na drugom web-mjestu."
 
@@ -940,13 +940,37 @@ msgstr "Komprimirana sigurnosna kopija nije se mogla otvoriti. Provjerite ima li
 msgid "The storage service could not be reached: %s"
 msgstr "Nije moguće dohvatiti uslugu pohrane: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "SSL certifikat za %s danas nije valjan, stoga veza nije uspostavljena. Ili je certifikat istekao, ili je sat ovog poslužitelja netočan. Ako je pohrana vaša, obnovite njezin certifikat. Ako nije, zatražite od svog web pružatelja usluga hostinga da provjeri datum i vrijeme koje poslužitelj ima."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "SSL certifikat koji prikazuje %s pripada drugoj adresi, pa veza nije uspostavljena. Provjerite sadrži li adresa pohrane tipfelere. Ako je pohrana vaša vlastita, njezin certifikat mora navoditi ovu adresu."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Ovaj poslužitelj ne može provjeriti SSL certifikat za %s, stoga veza nije uspostavljena. Zatražite od svog web pružatelja usluga hostinga da ažurira izdavatelje certifikata (CA certifikati) kojima PHP i cURL vjeruju na ovom poslužitelju. Ako je pohrana vaša vlastita, njezin certifikat mora potjecati od javnog izdavatelja certifikata i biti instaliran sa svojim cijelim lancem."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Tehnički detalj za vašeg web pružatelja usluga: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s je odgovorio s HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Nisu navedeni detalji"
 
@@ -1746,91 +1770,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Pokreće sigurnosnu kopiju u pohranu koju ovo web-mjesto već koristi (što: potpuno, baza podataka ili datoteke; neobavezna bilješka). Radi samo dok je vlasnik web-mjesta dopustio AI sigurnosne kopije na kartici postavke za Zinn® Backups, na ograničeno vrijeme i ograničen broj pokretanja. Pročitajte get-status za napredak. Nikada ne vraća, ne briše niti mijenja kamo sigurnosne kopije odlaze."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Pohrana sigurnosnih kopija nije se mogla pročitati: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Na ovom web-mjestu već se izvodi sigurnosna kopija, vraćanje ili uvoz. Pročitajte get-status i pokušajte ponovno kada završi."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Ovo web-mjesto nema prijavljenu pohranu za izradu sigurnosnih kopija. Zatražite od vlasnika web-mjesta da je poveže na kartici Pohrana dodatka Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Sigurnosna kopija je započela. Pročitajte get-status za njezin napredak; list-backups je prikazuje kada završi."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "AI sigurnosne kopije nisu dopuštene na ovom web-mjestu. Zatražite od vlasnika web-mjesta da dopusti AI sigurnosne kopije na kartici postavki za Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Dopuštenje vlasnika web-mjesta za AI sigurnosne kopije je isteklo. Zatražite od njega da ponovno omogući AI sigurnosne kopije."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Svako pokretanje za sigurnosnu kopiju koje je dopustio vlasnik web-mjesta je iskorišteno. Zatražite od njih da ponovno dopuste AI sigurnosne kopije."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Lozinka aplikacije"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Nemate dopuštenje za ovu radnju."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Sigurnosne kopije AI-ja"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Dopustite povezanim AI agentima pokretanje sigurnosne kopije u vašu vlastitu pohranu, na ograničeno vrijeme i broj pokretanja. Oni nikada ne mogu vratiti, izbrisati niti promijeniti kamo sigurnosne kopije odlaze."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Dopušteno: iskorišteno %1$d od %2$d pokretanja, završava %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Zaustavite AI sigurnosne kopije sada"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 sat"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 sata"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 dana"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Za"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Dopuštena pokretanja"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Dopusti AI sigurnosne kopije"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "AI agenti sigurnosnih kopija pokrenuti"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: AI agent pokrenuo je: sigurnosna kopija u %s."

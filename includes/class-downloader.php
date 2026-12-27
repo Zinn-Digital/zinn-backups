@@ -72,6 +72,10 @@ final class Downloader {
 				)
 			);
 			if ( is_wp_error( $response ) ) {
+				$certificate = Http::certificate_error( $url, $response->get_error_message() );
+				if ( null !== $certificate ) {
+					throw $certificate; // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped -- escaped in certificate_error().
+				}
 				throw new Remote_Error( esc_html( $response->get_error_message() ), 0 );
 			}
 			$status = (int) wp_remote_retrieve_response_code( $response );

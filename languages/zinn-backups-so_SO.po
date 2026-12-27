@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Taasi ma aha koodhka daadgureynta. Koodhka daadgureynta wuxuu ka bilaabmaa zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Koodhkaas geynta wuu waxyeeloobay. Mar kale kaga soo koobi saytka kale."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Xeerka geynta wuu dhacay ama kaydkiisii waa la tirtiray. Ka samee koodh cusub goobta kale."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Koodkaas hawlgelinta ma tilmaamayo kaydka Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Xeerka hawlgelinta wuu dhacay. Ka samee koodh cusub goobta kale."
 
@@ -933,13 +933,37 @@ msgstr "Faylka kaydka ah ee la cadaadiyay lama furi karin. Hubi in wp-content uu
 msgid "The storage service could not be reached: %s"
 msgstr "Adeegga kaydinta lama gaari karin: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "Shahaadada SSL ee %s maanta ma shaqaynayso, sidaa darteed wax xidhiidh ah lama samayn. Shahaadadu way dhacday, ama saacadda seerfarkani waa khalad. Haddii ay kaydintu tahay taada, cusboonaysii shahaadadeeda. Haddii kale, weydii martigeliyahaaga shabakadda inuu hubiyo taariikhda iyo wakhtiga seerfarka."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "Shahaadada SSL ee %s soo bandhigtay waxay leedahay cinwaan kale, sidaa darteed wax xiriir ah lama samayn. Ka hubi cinwaanka kaydinta qalad xagga qorista ah. Haddii aad adigu leedahay kaydinta, shahaadadeedu waa inay magacawdaa cinwaankan."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Seerfarkani ma xaqiijin karo shahaadada SSL ee %s, sidaas darteed wax xiriir ah lama samayn. Weydii adeeg-bixiyahaaga martigelinta shabakadda inuu cusboonaysiiyo hay'adaha shahaadada (shahaadooyinka CA) ee PHP iyo cURL ku kalsoon yihiin seerfarkan. Haddii kaydintu tahay taada, shahaadadeedu waa inay ka timaaddaa hay'ad shahaado oo guud lana rakibaa iyada oo silsiladdeeda oo dhami la socoto."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Faahfaahin farsamo oo loogu talagalay martigeliyaha shabakaddaada: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s wuxuu kaga jawaabay HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Faahfaahin lama bixin"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Waxay bilaabaysaa kaydinta xogta ee kaydinta boggan uu horey u isticmaalayay (waxa: buuxa, kaydka xogta ama faylasha; qoraal ikhtiyaari ah). Waxay shaqeysaa oo keliya inta milkiilaha bogga uu u oggolaaday koobiyada kaydka ah ee AI tab-ka habsocodka ee Zinn® Backups, muddo xaddidan iyo tiro kooban oo bilaabasho ah. Akhri get-status si aad u aragto horumarka. Weligeed ma soo celiso, ma tirtirto, mana beddesho meesha ay koobiyada kaydka ah tagaan."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Kaydinta kaydinta xogta lama akhrin karin: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Kaydinta xogta, soo celinta ama soo dejinta ayaa mar hore ka socota boggan. Akhri get-status oo mar kale isku day marka ay dhammaato."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Boggan ma laha kaydinta la galay oo loo sameeyo koobiyada kaydka ah. Weydii mulkiilaha bogga inuu mid ku xiro tabka Kaydinta ee Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Kaydinta xogta waa la bilaabay. Akhri get-status si aad u ogaato horumarkiisa; list-backups ayaa muujinaya marka uu dhammaado."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Koobiyada kaydka ah ee AI looma oggola boggan. Weydiiso mulkiilaha bogga inuu oggolaado koobiyada kaydka ah ee AI ee ku jira tabka habsocodka Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Ogolaanshaha mulkiilaha bogga ee koobiyada kaydka ah ee AI wuu dhacay. Weydiiso inay mar kale oggolaadaan koobiyada kaydka ah ee AI."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Bilow kasta oo kaydinta xogta ah oo mulkiilaha bogga u oggolaaday waa la isticmaalay. Weydiiso inay mar kale oggolaadaan koobiyada kaydka ah ee AI."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Furaha sirta ah ee abka"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Loma oggola inaad tan sameyso."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Koobiyada kaydka ah ee AI"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "U oggolow wakiilada AI ee ku xiran inay bilaabaan kaydinta xogta oo ku socota kaydintaada gaarka ah, muddo xaddidan iyo tirada bilaabista ah. Waligood ma soo celin karaan, ma tirtiri karaan, mana beddeli karaan halka ay koobiyada kaydka ah aadayaan."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "La oggolaaday: %1$d ka mid ah %2$d bilow ayaa la isticmaalay, waxay ku egtahay %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Jooji koobiyada kaydka ah ee AI hadda"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 saac"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 saacadood"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 maalmood"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Wixii loogu talagalay"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Bilaabista la oggol yahay"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Oggolow koobiyada kaydka ah ee AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "Wakiilada AI ee koobiyada kaydka ah waa la bilaabay"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: wakiilka AI wuxuu bilaabay kaydinta xogta markay ahayd %s."

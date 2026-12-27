@@ -45,13 +45,17 @@ final class Deploy_Code {
 		if ( ! wp_http_validate_url( $url ) || ! str_starts_with( $url, 'https://' ) ) {
 			throw new \RuntimeException( esc_html__( 'That deploy code is damaged. Copy it again from the other site.', 'zinn-backups' ) );
 		}
-		$response = wp_safe_remote_get(
+		$response    = wp_safe_remote_get(
 			$url,
 			array(
 				'timeout'             => 60,
 				'limit_response_size' => 4194304,
 			)
 		);
+		$certificate = is_wp_error( $response ) ? Http::certificate_error( $url, $response->get_error_message() ) : null;
+		if ( null !== $certificate ) {
+			throw $certificate; // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped -- escaped in certificate_error().
+		}
 		if ( is_wp_error( $response ) || 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
 			throw new \RuntimeException( esc_html__( 'The deploy code has expired or its backup was deleted. Make a new code on the other site.', 'zinn-backups' ) );
 		}

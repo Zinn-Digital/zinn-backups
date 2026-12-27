@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.4.2
+Stable tag: 1.4.3
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,12 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.4.3 =
+* When this server cannot verify the SSL certificate of the storage, the error now says so in plain words, with what to do, and the job stops at once instead of trying again.
+* After an update that was not made on the WordPress screens (WP-CLI, a hosting panel, a copied folder), the site uses the new files at once instead of running old and new ones together for up to a minute.
+* Parts of a large backup are now sent to S3 storage marked as plain data. They used to be marked as a web form.
+* The notice about keeping backups running no longer makes the page wider than a phone screen.
 
 = 1.4.2 =
 * Translation template (POT) regenerated.

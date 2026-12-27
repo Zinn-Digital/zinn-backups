@@ -877,20 +877,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "ဒါဟာ ဖြန့်ကျက်မှုကုဒ် မဟုတ်ပါ။ ဖြန့်ကျက်မှုကုဒ်သည် zbdeploy1 ဖြင့် စတင်ပါသည်။"
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "ထိုလုပ်ငန်းစတင်သုံးစွဲမှု ကုဒ် ပျက်စီးနေပါသည်။ အခြားဆိုက်မှ ၎င်းကို ထပ်မံကူးယူပါ။"
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "ဖြန့်ကျက်မှုကုဒ် သက်တမ်းကုန်သွားပါပြီ သို့မဟုတ် ၎င်း၏ အရန်ကူးယူမှုကို ဖျက်လိုက်ပါပြီ။ အခြားဆိုက်တွင် ကုဒ်အသစ်တစ်ခု ဖန်တီးပါ။"
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "ထိုဖြန့်ကျက်မှုကုဒ်သည် Zinn® Backups အရန်သိမ်းဆည်းမှုတစ်ခုကို ညွှန်ပြခြင်းမရှိပါ။"
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "ဖြန့်ကျက်မှု ကုဒ် သက်တမ်းကုန်သွားပါပြီ။ အခြားဆိုက်တွင် ကုဒ်အသစ်တစ်ခု ဖန်တီးပါ။"
 
@@ -926,13 +926,37 @@ msgstr "ချုံ့ထားသော အရန်ဖိုင်ကို �
 msgid "The storage service could not be reached: %s"
 msgstr "သိုလှောင်မှု ဝန်ဆောင်မှုကို ဆက်သွယ်၍ မရပါ- %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "%s ၏ SSL လက်မှတ်သည် ယနေ့တွင် မမှန်ကန်ပါ၊ ထို့ကြောင့် ချိတ်ဆက်မှု မပြုလုပ်ခဲ့ပါ။ လက်မှတ် သက်တမ်းကုန်ဆုံးသွားခြင်း သို့မဟုတ် ဤဆာဗာ ၏ နာရီ မှားယွင်းနေခြင်း ဖြစ်နိုင်သည်။ သိုလှောင်ခန်း သည် သင်ကိုယ်တိုင်ပိုင်ဆိုင်သည်ဖြစ်ပါက ၎င်း၏လက်မှတ်ကို သက်တမ်းတိုးပါ။ မဟုတ်ပါက ဆာဗာ ၏ နေ့စွဲနှင့် အချိန်ကို စစ်ဆေးရန် သင့်ဝဘ်ဟိုစ့်အား အကြောင်းကြားပါ။"
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "%s မှ ပြသထားသော SSL လက်မှတ်သည် အခြားလိပ်စာတစ်ခု၏ လက်မှတ်ဖြစ်နေသဖြင့် ချိတ်ဆက်မှု မပြုလုပ်ခဲ့ပါ။ စာရိုက်အမှား ရှိ၊ မရှိ သိုလှောင်ခန်း လိပ်စာကို စစ်ဆေးပါ။ အကယ်၍ သိုလှောင်ခန်းသည် သင်၏ကိုယ်ပိုင်ဖြစ်ပါက၊ ၎င်း၏ လက်မှတ်တွင် ဤလိပ်စာကို အမည်ဖော်ပြထားရပါမည်။"
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "ဤ ဆာဗာ သည် %s ၏ SSL လက်မှတ် ကို အတည်မပြုနိုင်သောကြောင့် ချိတ်ဆက်မှု မပြုလုပ်ခဲ့ပါ။ ဤ ဆာဗာ တွင် PHP နှင့် cURL တို့ ယုံကြည်စိတ်ချရသော လက်မှတ်ထုတ်ပေးသည့် အဖွဲ့အစည်းများ (CA လက်မှတ်များ) ကို အပ်ဒိတ်လုပ်ရန် သင့် ဝဘ်ဟို့စ်ထံ တောင်းဆိုပါ။ သိုလှောင်ခန်း သည် သင်ကိုယ်တိုင်ပိုင်ဆိုင်သည့်အရာဖြစ်ပါက ၎င်း၏ လက်မှတ် သည် အများသုံးလက်မှတ်ထုတ်ပေးသည့် အဖွဲ့အစည်းထံမှ လာရမည်ဖြစ်ပြီး ၎င်း၏ ကွင်းဆက်တစ်ခုလုံးနှင့်အတူ ထည့်သွင်းထားရပါမည်။"
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "သင့်ဝဘ်ဟို့စ်အတွက် နည်းပညာဆိုင်ရာ အသေးစိတ်- %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s သည် HTTP %2$d ဖြင့် ပြန်လည်ဖြေကြားခဲ့သည်- %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "အသေးစိတ် ဖော်ပြမထားပါ"
 
@@ -1729,91 +1753,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "ဤဆိုက်မှ အသုံးပြုထားပြီးဖြစ်သော သိုလှောင်ခန်းသို့ အရန်သိမ်းဆည်းမှုတစ်ခုကို စတင်သည် (အရာဝတ္ထု- အပြည့်အစုံ၊ ဒေတာဘေ့စ် သို့မဟုတ် ဖိုင်များ၊ စိတ်ကြိုက်ထည့်နိုင်သော မှတ်စု)။ ဆိုက်ပိုင်ရှင်က ကန့်သတ်ထားသော အချိန်နှင့် စတင်မှုအရေအတွက်အတွက် Zinn® Backups ဆက်တင်များ တက်ဘ်တွင် AI အရန်သိမ်းဆည်းမှုများကို ခွင့်ပြုထားစဉ်တွင်သာ လုပ်ဆောင်သည်။ တိုးတက်မှုအတွက် get-status ကို ဖတ်ရှုပါ။ ၎င်းသည် အရန်သိမ်းဆည်းမှုများ ရောက်ရှိမည့်နေရာကို မည်သည့်အခါမျှ ပြန်လည်ရယူခြင်း၊ ဖျက်ခြင်း သို့မဟုတ် ပြောင်းလဲခြင်း မပြုပါ။"
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "အရန်သိမ်းဆည်းမှု သိုလှောင်ခန်းကို ဖတ်၍မရပါ- %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "ဤဆိုက်တွင် အရန်သိမ်းဆည်းမှု၊ ပြန်လည်ရယူမှု သို့မဟုတ် တင်သွင်းမှုတစ်ခု လုပ်ဆောင်နေပြီးဖြစ်သည်။ get-status ကို ဖတ်ရှုပြီး ပြီးဆုံးသည့်အခါ ထပ်မံကြိုးစားပါ။"
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "ဤဆိုက်တွင် အရန်သိမ်းဆည်းမှုများ ပြုလုပ်ရန် အကောင့်ဝင်ထားသော သိုလှောင်ခန်း မရှိပါ။ Zinn® Backups သိုလှောင်ခန်း တက်ဘ်တွင် တစ်ခု ချိတ်ဆက်ပေးရန် ဆိုက်ပိုင်ရှင်ထံ တောင်းဆိုပါ။"
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "အရန်သိမ်းဆည်းမှု စတင်ပါပြီ။ ၎င်း၏တိုးတက်မှုအခြေအနေအတွက် get-status ကို ဖတ်ရှုပါ၊ ပြီးဆုံးပါက list-backups တွင် ပြသပါမည်။"
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "ဤဆိုက်တွင် AI အရန်သိမ်းဆည်းမှုများကို ခွင့်မပြုပါ။ Zinn® Backups ဆက်တင်များ တက်ဘ်တွင် AI အရန်သိမ်းဆည်းမှုများကို ခွင့်ပြုရန် ဆိုက်ပိုင်ရှင်အား တောင်းဆိုပါ။"
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "AI အရန်သိမ်းဆည်းမှုများအတွက် ဆိုက်ပိုင်ရှင်၏ ခွင့်ပြုချက် သက်တမ်းကုန်ဆုံးသွားပါပြီ။ AI အရန်သိမ်းဆည်းမှုများကို ပြန်လည်ခွင့်ပြုရန် ၎င်းတို့အား တောင်းဆိုပါ။"
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "ဆိုက်ပိုင်ရှင် ခွင့်ပြုထားသော အရန်သိမ်းဆည်းမှု စတင်ခြင်းတိုင်းကို အသုံးပြုပြီးပါပြီ။ AI အရန်သိမ်းဆည်းမှုများကို ထပ်မံခွင့်ပြုရန် ၎င်းတို့အား တောင်းဆိုပါ။"
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "အပလီကေးရှင်း စကားဝှက်"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "ဤသို့ပြုလုပ်ရန် သင့်အား ခွင့်မပြုထားပါ။"
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "AI အရန်သိမ်းဆည်းမှုများ"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "ချိတ်ဆက်ထားသော AI အေးဂျင့်များကို သတ်မှတ်ထားသော အချိန်နှင့် စတင်မှု အရေအတွက်အတွင်း သင်၏ ကိုယ်ပိုင် သိုလှောင်ခန်းသို့ အရန်သိမ်းဆည်းမှု စတင်ရန် ခွင့်ပြုပါ။ ၎င်းတို့သည် အရန်သိမ်းဆည်းမှုများ မည်သည့်နေရာသို့ ရောက်ရှိမည်ကို ပြန်လည်ရယူခြင်း၊ ဖျက်ခြင်း သို့မဟုတ် ပြောင်းလဲခြင်းများကို မည်သည့်အခါမျှ ပြုလုပ်နိုင်မည် မဟုတ်ပါ။"
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "ခွင့်ပြုထားသည်- စတင်မှု %2$d ခုတွင် %1$d ခု အသုံးပြုပြီး၊ %3$s တွင် ပြီးဆုံးမည်။"
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "AI အရန်သိမ်းဆည်းမှုများကို ယခု ရပ်တန့်ရန်"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "၁ နာရီ"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "၂၄ နာရီ"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "၇ ရက်"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "အတွက်"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "ခွင့်ပြုထားသော စတင်မှုများ"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "AI အရန်သိမ်းဆည်းမှုများကို ခွင့်ပြုရန်"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "အရန်သိမ်းဆည်းမှုများ AI အေးဂျင့်များ စတင်ခဲ့သည်"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: AI အေးဂျင့်တစ်ခုသည် %s တွင် အရန်သိမ်းဆည်းမှု စတင်ခဲ့သည်။"

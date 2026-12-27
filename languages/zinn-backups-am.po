@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "ያ የማሰማሪያ ኮድ አይደለም። የማሰማሪያ ኮድ በ zbdeploy1 ይጀምራል።"
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "ያ የማሰማሪያ ኮድ ተጎድቷል። ከሌላው ጣቢያ እንደገና ይቅዱት።"
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "የማሰማሪያው ኮድ ጊዜው አልፎበታል ወይም ምትኬው ተሰርዟል። በሌላኛው ጣቢያ ላይ አዲስ ኮድ ያመንጩ።"
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "ያ የማሰማሪያ ኮድ ወደ Zinn® Backups ምትኬ አያመለክትም።"
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "የማሰማሪያው ኮድ ጊዜው አልፎበታል። በሌላኛው ጣቢያ ላይ አዲስ ኮድ ያመንጩ።"
 
@@ -933,13 +933,37 @@ msgstr "የታመቀ የቅጂ ፋይል ሊከፈት አልቻለም። በ wp-
 msgid "The storage service could not be reached: %s"
 msgstr "የማከማቻ አገልግሎቱን ማግኘት አልተቻለም፦ %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "የ%s የ-SSL የምስክር ወረቀት ዛሬ ዋጋ የለውም፣ ስለዚህ ምንም ግንኙነት አልተደረገም። ወይ የምስክር ወረቀቱ ጊዜው አልፎበታል፣ ወይም የዚህ ሰርቨር ሰዓት የተሳሳተ ነው። ማከማቻው የእርስዎ ከሆነ፣ የምስክር ወረቀቱን ያድሱ። ካልሆነ ደግሞ የድር ማስተናገጃዎን የሰርቨሩን ቀንና ሰዓት እንዲያረጋግጥ ይጠይቁት።"
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "በ%s የቀረበው የSSL የምስክር ወረቀት የሌላ አድራሻ ነው፣ ስለዚህ ምንም ግንኙነት አልተደረገም። በማከማቻው አድራሻ ላይ የፊደል ስህተት መኖሩን ያረጋግጡ። ማከማቻው የእርስዎ ከሆነ፣ የምስክር ወረቀቱ ይህንን አድራሻ መጥቀስ አለበት።"
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "ይህ ሰርቨር የ%sን የSSL የምስክር ወረቀት ማረጋገጥ አልቻለም፤ ስለዚህ ምንም ግንኙነት አልተደረገም። PHP እና cURL በዚህ ሰርቨር ላይ የሚያምኗቸውን የምስክር ወረቀት ባለስልጣናት (CA የምስክር ወረቀቶች) እንዲያዘምኑ የድር አስተናጋጅዎን ይጠይቁ። ማከማቻው የእርስዎ ከሆነ፣ የምስክር ወረቀቱ ከሕዝባዊ የምስክር ወረቀት ባለስልጣን መምጣት እና ከሙሉ ሰንሰለቱ ጋር መጫን አለበት።"
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "ለድር አስተናጋጅዎ ቴክኒካዊ ዝርዝር፦ %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s በ HTTP %2$d መለሰ፦ %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "ምንም ዝርዝር አልተሰጠም"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "ይህ ድህረ ገጽ ቀድሞውኑ ወደሚጠቀመው ማከማቻ ምትኬ ይጀምራል (ምን፦ ሙሉ፣ ዳታቤዝ ወይም ፋይሎች፤ አማራጭ ማስታወሻ)። የሚሠራው የድህረ ገጹ ባለቤት በ Zinn® Backups ቅንብሮች ትር ላይ የ AI ምትኬዎችን ለተወሰነ ጊዜ እና ለተወሰነ የጅምሮች ቁጥር ሲፈቅድ ብቻ ነው። ለሂደቱ get-status ያንብቡ። ምትኬዎች የሚሄዱበትን ቦታ በፍጹም ወደነበረበት አይመልስም፣ አይሰርዝም ወይም አይለውጥም።"
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "የምትኬ ማከማቻውን ማንበብ አልተቻለም፦ %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "ምትኬ፣ ወደነበረበት መመለስ ወይም ማስመጣት በዚህ ድህረ ገጽ ላይ እየተካሄደ ነው። get-status ን ያንብቡ እና ሲጠናቀቅ እንደገና ይሞክሩ።"
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "ይህ ድህረ ገጽ ምትኬዎችን የሚያስቀምጥበት የገባ ማከማቻ የለውም። የድህረ ገጹ ባለቤት በ Zinn® Backups ማከማቻ ትር ላይ አንዱን እንዲያገናኝ ይጠይቁ።"
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "ምትኬው ተጀምሯል። ለሂደቱ get-status ያንብቡ፤ ሲጠናቀቅ list-backups ያሳየዋል።"
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "የAI ምትኬዎች በዚህ ድህረ ገጽ ላይ አልተፈቀዱም። በZinn® Backups የቅንብሮች ትር ላይ የAI ምትኬዎችን እንዲፈቅድ የድህረ ገጹን ባለቤት ይጠይቁ።"
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "የድህረ ገጹ ባለቤት ለAI ምትኬዎች የሰጡት ፈቃድ ጊዜው አልፎበታል። እባክዎ የAI ምትኬዎችን እንደገና እንዲፈቅዱ ይጠይቋቸው።"
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "የድህረ ገጽ ባለቤቱ የፈቀዱት እያንዳንዱ የምትኬ ማስጀመሪያ ጥቅም ላይ ውሏል። እንደገና የAI ምትኬዎችን እንዲፈቅዱ ይጠይቋቸው።"
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "የመተግበሪያ የይለፍ ቃል"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "ይህን ለማድረግ አልተፈቀደልዎም።"
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "የ AI ምትኬዎች"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "የተገናኙ የAI ወኪሎች ለተወሰነ ጊዜ እና የጅማሮ ብዛት ወደ እርስዎ የራስዎ ማከማቻ ምትኬ እንዲጀምሩ ይፍቀዱላቸው። እነሱ ምትኬዎች የሚሄዱበትን ቦታ በፍጹም መመለስ፣ መሰረዝ ወይም መለወጥ አይችሉም።"
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "የተፈቀደ፡ ከ%2$d ጅምሮች ውስጥ %1$d ጥቅም ላይ ውሏል፣ በ%3$s ያበቃል።"
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "የAI ምትኬዎችን አሁን ያቁሙ"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 ሰዓት"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 ሰዓታት"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 ቀናት"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "ለ"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "የተፈቀዱ ጅማሬዎች"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "የAI ምትኬዎችን ፍቀድ"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "የምትኬዎች AI ወኪሎች ተጀምረዋል"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: የAI ወኪል ምትኬን በ%s ላይ ጀምሯል።"

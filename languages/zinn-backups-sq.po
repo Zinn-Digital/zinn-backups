@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Ky nuk është një kod shpërndarjeje. Një kod shpërndarjeje fillon me zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Ai kod instalimi është i dëmtuar. Kopjojeni përsëri nga sajti tjetër."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Kodi i vendosjes ka skaduar ose kopja rezervë e tij është fshirë. Krijoni një kod të ri në sajtin tjetër."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Ky kod vendosjeje nuk tregon një kopje rezervë të Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Kodi i vendosjes ka skaduar. Krijoni një kod të ri në faqen tjetër."
 
@@ -933,13 +933,37 @@ msgstr "Nuk mund të hapej një skedar i ngjeshur kopjeje rezervë. Kontrolloni 
 msgid "The storage service could not be reached: %s"
 msgstr "Shërbimi i depozitimit nuk u arrit dot: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "Certifikata SSL e %s nuk është e vlefshme sot, ndaj nuk u krijua asnjë lidhje. Ose ka skaduar certifikata, ose ora e këtij serveri është e gabuar. Nëse hapësira ruajtëse është e juaja, rinovoni certifikatën e saj. Nëse jo, kërkojini ofruesit tuaj të pritjes së uebit të kontrollojë datën dhe orën e serverit."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "Certifikata SSL e shfaqur nga %s i përket një adrese tjetër, prandaj nuk u krye asnjë lidhje. Kontrolloni adresën e hapësirës ruajtëse për ndonjë gabim shkrimi. Nëse hapësira ruajtëse është e juaja, certifikata e saj duhet të përmbajë këtë adresë."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Ky serveri nuk mund të verifikojë certifikatën SSL të %s, kështu që nuk u krye asnjë lidhje. Kërkojini hostit tuaj të uebit të përditësojë autoritetet e certifikatave (certifikatat CA) të cilave PHP dhe cURL u besojnë në këtë server. Nëse hapësira ruajtëse është e juaja, certifikatë e saj duhet të vijë nga një autoritet publik certifikimi dhe të instalohet me të gjithë zinxhirin e saj."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Hollësi teknike për ofruesin tuaj të strehimit: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s u përgjigj me HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Nuk janë dhënë hollësi"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Nis një kopje rezervë në hapësirën ruajtëse që kjo faqe tashmë përdor (çfarë: e plotë, baza e të dhënave ose skedarët; një shënim opsional). Funksionon vetëm për sa kohë që pronari i faqes ka lejuar kopjet rezervë me AI në skedën cilësimet të Zinn® Backups, për një kohë dhe numër nisjesh të kufizuar. Lexoni get-status për ecurinë. Nuk rikthen, nuk fshin dhe nuk ndryshon kurrë vendin se ku shkojnë kopjet rezervë."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Hapësira ruajtëse e kopjeve rezervë nuk mund të lexohej: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Një kopje rezervë, rikthim ose importim tashmë po ekzekutohet në këtë faqe. Lexoni get-status dhe provoni përsëri pasi të ketë përfunduar."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Kjo faqe nuk ka një hapësirë ruajtëse të identifikuar për të krijuar kopjet rezervë. Kërkojini pronarit të faqes të lidhë një të tillë te skeda Hapësira ruajtëse e Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Kopja rezervë ka filluar. Lexoni get-status për ecurinë e saj; list-backups e shfaq atë kur të ketë përfunduar."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Kopjet rezervë me AI nuk lejohen në këtë faqe. Kërkojini pronarit të faqes të lejojë kopjet rezervë me AI te skeda e cilësimeve të Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Leja e pronarit të faqes për kopjet rezervë me AI ka skaduar. Kërkojini atij të lejojë sërish kopjet rezervë me AI."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Çdo nisje e kopjes rezervë e lejuar nga pronari i faqes është përdorur. Kërkojuni atyre të lejojnë përsëri kopjet rezervë AI."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Fjalëkalim aplikacioni"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Nuk keni leje ta bëni këtë."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Kopjet rezervë të AI-së"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Lejoni agjentët e lidhur të AI të nisin një kopje rezervë në hapësirën tuaj ruajtëse, për një kohë dhe numër të kufizuar nisjesh. Ata nuk mund të rikthejnë, fshijnë apo ndryshojnë kurrë vendin se ku shkojnë kopjet rezervë."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Të lejuara: %1$d nga %2$d nisje të përdorura, përfundon më %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Ndalni kopjet rezervë AI tani"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 orë"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 orë"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 ditë"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Për"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Nisje të lejuara"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Lejo kopjet rezervë me AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "Agjentët AI të kopjeve rezervë filluan"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: një agjent AI nisi një kopje rezervë në %s."

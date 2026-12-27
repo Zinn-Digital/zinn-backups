@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Ин рамзи воридкунӣ нест. Рамзи воридкунӣ бо zbdeploy1 оғоз мешавад."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Он рамзи густариш вайрон шудааст. Онро аз сомонаи дигар дубора нусхабардорӣ кунед."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Мӯҳлати рамзи густариш гузашт ё нусхаи эҳтиётии он нест карда шуд. Дар сайти дигар рамзи нав созед."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Ин рамзи густариш ба нусхаи эҳтиётии Zinn® Backups ишора намекунад."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Мӯҳлати рамзи густариш гузашт. Дар сайти дигар рамзи нав созед."
 
@@ -933,13 +933,37 @@ msgstr "Файли фишурдаи нусхаи эҳтиётиро кушода
 msgid "The storage service could not be reached: %s"
 msgstr "Хидмати захирагоҳ дастрас нашуд: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "Гувоҳномаи SSL-и %s имрӯз эътибор надорад, бинобар ин пайвастшавӣ анҷом наёфт. Ё муҳлати гувоҳнома гузаштааст, ё соати ин сервер нодуруст аст. Агар анбор азони шумо бошад, гувоҳномаи онро тамдид кунед. Агар не, аз мизбони веби худ хоҳиш кунед, ки сана ва вақти серверро тафтиш кунад."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "Гувоҳномаи SSL-е, ки аз ҷониби %s пешниҳод шудааст, ба нишонии дигар тааллуқ дорад, бинобар ин ягон пайвастшавӣ ба роҳ монда нашуд. Нишонии анборро барои ғалати чопӣ санҷед. Агар анбор аз они худи шумо бошад, гувоҳномаи он бояд ин нишониро зикр намояд."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Ин сервер гувоҳномаи SSL-и %s-ро тасдиқ карда наметавонад, бинобар ин пайвастшавӣ анҷом наёфт. Аз мизбони веби худ хоҳиш кунед, ки марказҳои гувоҳномадиҳиро (гувоҳномаҳо-и CA), ки PHP ва cURL дар ин сервер бовар мекунанд, навсозӣ кунад. Агар анбор аз они худи шумо бошад, гувоҳномаи он бояд аз ҷониби як маркази оммавии гувоҳномадиҳӣ дода шавад ва бо тамоми занҷираш насб гардад."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Тафсилоти техникӣ барои мизбони веби шумо: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s бо HTTP %2$d ҷавоб дод: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Тафсилот дода нашудааст"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Нусхаи эҳтиётиро ба анборе, ки ин сомона аллакай истифода мебарад, оғоз мекунад (чӣ: пурра, пойгоҳи додаҳо ё файлҳо; тавзеҳи ихтиёрӣ). Танҳо дар сурате кор мекунад, ки соҳиби сомона нусхаҳои эҳтиётии AI-ро дар ҷадвали танзимоти Zinn® Backups иҷозат дода бошад, барои вақт ва шумораи маҳдуди оғозҳо. Барои пешрафт get-status-ро хонед. Он ҳеҷ гоҳ барқарор намекунад, нест намекунад ё макони рафтани нусхаҳои эҳтиётиро тағйир намедиҳад."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Анбори нусхаҳои эҳтиётӣ хонда нашуд: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Дар ин сомона аллакай як нусхаи эҳтиётӣ, барқароркунӣ ё воридот иҷро шуда истодааст. get-status-ро хонед ва пас аз анҷоми он дубора кӯшиш кунед."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Ин сомона барои нусхаҳои эҳтиётӣ анбори воридшуда надорад. Аз соҳиби сомона хоҳиш кунед, ки дар ҷадвали Анбори Zinn® Backups якеро пайваст кунад."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Нусхаи эҳтиётӣ оғоз ёфт. Барои дидани раванди он get-status-ро хонед; баъди анҷомёбӣ list-backups онро нишон медиҳад."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Нусхаҳои эҳтиётии AI дар ин сомона иҷозат дода намешаванд. Аз соҳиби сомона хоҳиш намоед, ки ба нусхаҳои эҳтиётии AI дар варақаи танзимоти Zinn® Backups иҷозат диҳад."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Мӯҳлати иҷозати молики сомона барои нусхаҳои эҳтиётии AI ба охир расид. Аз ӯ хоҳиш кунед, ки нусхаҳои эҳтиётии AI-ро боз иҷозат диҳад."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Ҳар як оғози нусхаи эҳтиётӣ, ки соҳиби сомона иҷозат додааст, истифода шуд. Аз онҳо хоҳиш кунед, ки нусхаҳои эҳтиётии зеҳни сунъиро дубора иҷозат диҳанд."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Гузарвожаи барнома"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Шумо барои иҷрои ин амал иҷозат надоред."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Нусхаҳои эҳтиётии ҲМ"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Ба агентҳои васлшудаи AI иҷозат диҳед, ки барои муддати маҳдуд ва шумораи маҳдуди оғозҳо ба анбори шахсии шумо нусхаи эҳтиётӣ оғоз кунанд. Онҳо ҳеҷ гоҳ наметавонанд барқарор кунанд, нест кунанд ё ҷойи рафтани нусхаҳои эҳтиётиро тағйир диҳанд."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Иҷозат дода шудааст: аз %2$d оғоз %1$d истифода шудааст, %3$s ба охир мерасад."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Ҳоло нусхаҳои эҳтиётии AI-ро боздоред"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 соат"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 соат"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 рӯз"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Барои"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Оғозҳои иҷозатдодашуда"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Иҷозати нусхаҳои эҳтиётии AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "Агентҳои AI-и нусхаҳои эҳтиётӣ оғоз ёфтанд"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: агенти AI нусхаи эҳтиётӣ-ро дар %s оғоз кард."

@@ -891,20 +891,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Esse não é um código de implantação. Um código de implantação começa com zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Esse código de implantação está danificado. Copie-o novamente a partir do outro site."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "O código de implantação expirou ou seu backup foi excluído. Crie um novo código no outro site."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Esse código de implantação não aponta para um backup do Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "O código de implantação expirou. Crie um novo código no outro site."
 
@@ -940,13 +940,37 @@ msgstr "Não foi possível abrir um arquivo de backup compactado. Verifique se a
 msgid "The storage service could not be reached: %s"
 msgstr "Não foi possível alcançar o serviço de armazenamento: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "O certificado SSL de %s não é válido hoje, portanto nenhuma conexão foi feita. O certificado expirou ou o relógio deste servidor está errado. Se o armazenamento for seu, renove o certificado. Se não for, peça ao seu provedor de hospedagem para verificar a data e a hora do servidor."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "O certificado SSL apresentado por %s pertence a outro endereço, portanto nenhuma conexão foi feita. Verifique se há erros de digitação no endereço de armazenamento. Se o armazenamento for seu, o certificado dele deverá indicar este endereço."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Este servidor não pode verificar o certificado SSL de %s, portanto nenhuma conexão foi feita. Peça ao seu host da web para atualizar as autoridades certificadoras (certificados CA) em que o PHP e o cURL confiam neste servidor. Se o armazenamento for seu, o certificado dele deve vir de uma autoridade certificadora pública e ser instalado com toda a sua cadeia."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Detalhe técnico para o seu provedor de hospedagem: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s respondeu com HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Nenhum detalhe fornecido"
 
@@ -1745,91 +1769,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Inicia um backup no armazenamento que este site já usa (o quê: completo, banco de dados ou arquivos; uma nota opcional). Funciona apenas enquanto o proprietário do site tiver permitido backups de IA na aba configurações do Zinn® Backups, por um tempo e número de inicializações limitados. Leia get-status para o progresso. Ele nunca restaura, exclui ou altera para onde os backups vão."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Não foi possível ler o armazenamento de backup: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Um backup, restauração ou importação já está em execução neste site. Leia get-status e tente novamente quando terminar."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Este site não possui um armazenamento conectado para salvar backups. Solicite ao proprietário do site que conecte um na aba Armazenamento do Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "O backup foi iniciado. Leia get-status para ver seu progresso; list-backups o exibirá quando estiver concluído."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Backups de IA não são permitidos neste site. Peça ao proprietário do site para permitir backups de IA na aba de configurações do Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "A permissão do proprietário do site para backups com IA expirou. Peça a ele para permitir backups com IA novamente."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Cada inicialização de backup permitida pelo proprietário do site foi utilizada. Peça a ele para permitir backups por IA novamente."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Senha do aplicativo"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Você não tem permissão para fazer isso."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Backups de IA"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Permita que agentes de IA conectados iniciem um backup em seu próprio armazenamento, por um período de tempo e um número de inicializações limitados. Eles nunca poderão restaurar, excluir ou alterar para onde os backups vão."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Permitido: %1$d de %2$d inícios usados, termina em %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Parar backups de IA agora"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 hora"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 horas"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 dias"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Para"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Inícios permitidos"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Permitir backups de IA"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "Agentes de IA de backups iniciados"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: um agente de IA iniciou um backup às %s."

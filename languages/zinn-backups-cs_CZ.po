@@ -898,20 +898,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Toto není kód pro nasazení. Kód pro nasazení začíná na zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Tento kód pro nasazení je poškozený. Zkopírujte jej znovu z druhého webu."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Platnost nasazovacího kódu vypršela nebo byla smazána jeho záloha. Vytvořte nový kód na druhém webu."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Tento kód nasazení neodkazuje na zálohu Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Platnost kódu pro nasazení vypršela. Vytvořte nový kód na druhém webu."
 
@@ -947,13 +947,37 @@ msgstr "Komprimovaný soubor zálohy se nepodařilo otevřít. Zkontrolujte, zda
 msgid "The storage service could not be reached: %s"
 msgstr "Ke službě úložiště se nelze připojit: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "SSL certifikát pro %s dnes není platný, takže nebylo navázáno žádné spojení. Buď vypršela platnost pro certifikát, nebo jsou hodiny tohoto serveru nastaveny špatně. Pokud je toto úložiště Vaše vlastní, obnovte jeho certifikát. Pokud tomu tak není, požádejte svého poskytovatele webhostingu, aby zkontroloval datum a čas, které má tento server."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "SSL certifikát zobrazený %s patří jiné adrese, takže nebylo navázáno žádné připojení. Zkontrolujte adresu úložiště, zda neobsahuje překlep. Pokud je úložiště vaše vlastní, jeho certifikát musí tuto adresu uvádět."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Tento server nemůže ověřit SSL certifikát pro %s, proto nebylo navázáno žádné spojení. Požádejte svého webového hostitele, aby aktualizoval certifikační autority (certifikáty CA), kterým PHP a cURL na tomto serveru důvěřují. Pokud je úložiště vaše vlastní, jeho certifikát musí pocházet od veřejné certifikační autority a musí být nainstalován s celým řetězcem."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Technické podrobnosti pro vašeho webhostitele: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s odpověděl s HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Nebyly uvedeny žádné podrobnosti"
 
@@ -1753,91 +1777,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Spustí zálohu do úložiště, které tento web již používá (co: úplná, databáze nebo soubory; volitelná poznámka). Funguje pouze tehdy, pokud vlastník webu povolil AI zálohy na kartě nastavení Zinn® Backups, a to po omezenou dobu a na omezený počet spuštění. Informace o postupu naleznete v části get-status. Nikdy neobnovuje, nemaže ani nemění umístění, kam zálohy směřují."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Úložiště záloh se nepodařilo přečíst: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Na tomto webu již běží záloha, obnovení nebo import. Přečtěte si get-status a zkuste to znovu po dokončení."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Tento web nemá žádné přihlášené úložiště, do kterého by mohl vytvářet zálohy. Požádejte vlastníka webu, aby nějaké připojil na kartě Úložiště v Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Záloha byla zahájena. Její průběh můžete sledovat pomocí get-status; po dokončení ji zobrazí list-backups."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "AI zálohy nejsou na tomto webu povoleny. Požádejte vlastníka webu o povolení AI záloh na kartě nastavení Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Oprávnění vlastníka webu pro AI zálohy vypršelo. Požádejte jej, aby AI zálohy znovu povolil."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Každé spuštění zálohy povolené vlastníkem webu bylo využito. Požádejte jej, aby zálohy pomocí AI znovu povolil."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Heslo aplikace"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Nemáte oprávnění k této akci."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "Zálohy AI"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Povolte připojeným AI agentům spustit zálohu do vašeho vlastního úložiště na omezenou dobu a počet spuštění. Nikdy nemohou obnovovat, mazat ani měnit, kam se zálohy ukládají."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "Povoleno: využito %1$d z %2$d spuštění, končí %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "Zastavit AI zálohy nyní"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 hodina"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 hodin"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 dní"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "Pro"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "Povolená spuštění"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "Povolit zálohy AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "AI agenti záloh spuštěni"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: Agent AI zahájil v %s proces: záloha."

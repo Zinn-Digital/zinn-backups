@@ -877,20 +877,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "ນັ້ນບໍ່ແມ່ນລະຫັດການນຳໃຊ້. ລະຫັດການນຳໃຊ້ເລີ່ມຕົ້ນດ້ວຍ zbdeploy1."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "ລະຫັດການນຳໃຊ້ນັ້ນເສຍຫາຍແລ້ວ. ກະລຸນາສຳເນົາມັນອີກຄັ້ງຈາກເວັບໄຊອື່ນ."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "ລະຫັດການນຳໃຊ້ນີ້ໝົດອາຍຸແລ້ວ ຫຼື ສຳຮອງຂໍ້ມູນຂອງມັນຖືກລຶບໄປແລ້ວ. ກະລຸນາສ້າງລະຫັດໃໝ່ໃນເວັບໄຊອື່ນ."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "ລະຫັດການນຳໃຊ້ນັ້ນບໍ່ໄດ້ຊີ້ໄປຫາການສຳຮອງຂໍ້ມູນ Zinn® Backups."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "ລະຫັດການນຳໃຊ້ໝົດອາຍຸແລ້ວ. ສ້າງລະຫັດໃໝ່ໃນເວັບໄຊອື່ນ."
 
@@ -926,13 +926,37 @@ msgstr "ບໍ່ສາມາດເປີດໄຟລ໌ສຳຮອງທີ່
 msgid "The storage service could not be reached: %s"
 msgstr "ບໍ່ສາມາດຕິດຕໍ່ຫາບໍລິການບ່ອນຈັດເກັບຂໍ້ມູນໄດ້: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "SSL ໃບຢັ້ງຢືນ ຂອງ %s ບໍ່ຖືກຕ້ອງໃນມື້ນີ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີການເຊື່ອມຕໍ່ໃດໆ. ໃບຢັ້ງຢືນ ອາດຈະໝົດອາຍຸແລ້ວ, ຫຼື ໂມງຂອງ ເຊີບເວີ ນີ້ບໍ່ຖືກຕ້ອງ. ຖ້າ ພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ເປັນຂອງທ່ານເອງ, ໃຫ້ຕໍ່ອາຍຸ ໃບຢັ້ງຢືນ ຂອງມັນ. ຖ້າບໍ່ແມ່ນ, ໃຫ້ຂໍໃຫ້ຜູ້ໃຫ້ບໍລິການເວັບໂຮສຕິ້ງຂອງທ່ານກວດສອບວັນທີ ແລະ ເວລາຂອງ ເຊີບເວີ."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "ໃບຢັ້ງຢືນ SSL ທີ່ສະແດງໂດຍ %s ເປັນຂອງທີ່ຢູ່ອື່ນ, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີການເຊື່ອມຕໍ່ໃດໆ. ກວດເບິ່ງທີ່ຢູ່ພື້ນທີ່ຈັດເກັບຂໍ້ມູນສຳລັບຂໍ້ຜິດພາດໃນການພິມ. ຖ້າພື້ນທີ່ຈັດເກັບຂໍ້ມູນເປັນຂອງທ່ານເອງ, ໃບຢັ້ງຢືນຂອງມັນຕ້ອງລະບຸຊື່ທີ່ຢູ່ນີ້."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "ເຊີບເວີ ນີ້ບໍ່ສາມາດຢັ້ງຢືນ ໃບຢັ້ງຢືນ SSL ຂອງ %s ໄດ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ມີການເຊື່ອມຕໍ່ໃດໆເກີດຂຶ້ນ. ກະລຸນາຕິດຕໍ່ຜູ້ໃຫ້ບໍລິການເວັບໂຮສຕິ້ງຂອງທ່ານເພື່ອອັບເດດໜ່ວຍງານອອກໃບຢັ້ງຢືນ (ໃບຢັ້ງຢືນ CA) ທີ່ PHP ແລະ cURL ເຊື່ອຖືໃນ ເຊີບເວີ ນີ້. ຖ້າ ພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ເປັນຂອງທ່ານເອງ, ໃບຢັ້ງຢືນ ຂອງມັນຕ້ອງມາຈາກໜ່ວຍງານອອກໃບຢັ້ງຢືນສາທາລະນະ ແລະ ຖືກຕິດຕັ້ງພ້ອມກັບຕ່ອງໂສ້ທັງໝົດຂອງມັນ."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "ລາຍລະອຽດທາງດ້ານເຕັກນິກສຳລັບເວັບໂຮສຂອງທ່ານ: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s ຕອບກັບດ້ວຍ HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "ບໍ່ມີລາຍລະອຽດທີ່ລະບຸ"
 
@@ -1729,91 +1753,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "ເລີ່ມການສຳຮອງຂໍ້ມູນໄປຍັງພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເວັບໄຊນີ້ໃຊຢູແລ້ວ (ສິ່ງໃດ: ທັງໝົດ, ຖານຂໍ້ມູນ ຫຼື ໄຟລ໌; ໝາຍເຫດທາງເລືອກ). ເຮັດວຽກໄດ້ສະເພາະຕອນທີ່ເຈົ້າຂອງເວັບໄຊໄດ້ອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ໃນແຖບການຕັ້ງຄ່າ Zinn® Backups, ສຳລັບເວລາ ແລະ ຈຳນວນຄັ້ງການເລີ່ມທີ່ຈຳກັດ. ອ່ານ get-status ເພື່ອເບິ່ງຄວາມຄືບໜ້າ. ມັນຈະບໍ່ກູ້ຄືນ, ລຶບ ຫຼື ປ່ຽນແປງບ່ອນທີ່ການສຳຮອງຂໍ້ມູນໄປເດັດຂາດ."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "ບໍ່ສາມາດອ່ານພື້ນທີ່ຈັດເກັບຂໍ້ມູນການສຳຮອງຂໍ້ມູນໄດ້: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "ການສຳຮອງຂໍ້ມູນ, ການກູ້ຄືນ ຫຼື ການນຳເຂົ້າກຳລັງເຮັດວຽກຢູ່ໃນເວັບໄຊນີ້ແລ້ວ. ອ່ານ get-status ແລະ ລອງໃໝ່ອີກຄັ້ງເມື່ອມັນສຳເລັດແລ້ວ."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "ເວັບໄຊນີ້ບໍ່ມີພື້ນທີ່ຈັດເກັບຂໍ້ມູນທີ່ເຂົ້າສູ່ລະບົບໄວ້ເພື່ອສຳຮອງຂໍ້ມູນ. ກະລຸນາບອກເຈົ້າຂອງເວັບໄຊໃຫ້ເຊື່ອມຕໍ່ອັນໃດອັນໜຶ່ງໃນແຖບ ພື້ນທີ່ຈັດເກັບຂໍ້ມູນ ຂອງ Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "ການສຳຮອງຂໍ້ມູນໄດ້ເລີ່ມຕົ້ນແລ້ວ. ອ່ານ get-status ສຳລັບຄວາມຄືບໜ້າຂອງມັນ; list-backups ຈະສະແດງມັນເມື່ອສຳເລັດ."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "ບໍ່ອະນຸຍາດໃຫ້ນຳໃຊ້ການສຳຮອງຂໍ້ມູນ AI ໃນເວັບໄຊນີ້. ກະລຸນາຕິດຕໍ່ເຈົ້າຂອງເວັບໄຊເພື່ອອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ໃນແຖບການຕັ້ງຄ່າ Zinn® Backups."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "ການອະນຸຍາດຂອງເຈົ້າຂອງເວັບໄຊສຳລັບການສຳຮອງຂໍ້ມູນ AI ໝົດອາຍຸແລ້ວ. ຂໍໃຫ້ພວກເຂົາອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ອີກຄັ້ງ."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "ທຸກໆການເລີ່ມຕົ້ນການສຳຮອງຂໍ້ມູນທີ່ເຈົ້າຂອງເວັບໄຊອະນຸຍາດໄດ້ຖືກນຳໃຊ້ແລ້ວ. ກະລຸນາຂໍໃຫ້ພວກເຂົາອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI ອີກຄັ້ງ."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "ລະຫັດຜ່ານແອັບພລິເຄຊັນ"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຮັດສິ່ງນີ້."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "ການສຳຮອງຂໍ້ມູນ AI"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "ອະນຸຍາດໃຫ້ຕົວແທນ AI ທີ່ເຊື່ອມຕໍ່ເລີ່ມຕົ້ນການສຳຮອງຂໍ້ມູນໄປຍັງພື້ນທີ່ຈັດເກັບຂໍ້ມູນຂອງທ່ານເອງ, ສຳລັບເວລາ ແລະ ຈຳນວນຄັ້ງເລີ່ມຕົ້ນທີ່ຈຳກັດ. ພວກເຂົາບໍ່ສາມາດກູ້ຄືນ, ລຶບ ຫຼື ປ່ຽນບ່ອນທີ່ການສຳຮອງຂໍ້ມູນໄປໄດ້ເລີຍ."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "ອະນຸຍາດ: ໃຊ້ໄປແລ້ວ %1$d ຈາກ %2$d ການເລີ່ມຕົ້ນ, ສິ້ນສຸດ %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "ຢຸດການສຳຮອງຂໍ້ມູນ AI ດຽວນີ້"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 ຊົ່ວໂມງ"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 ຊົ່ວໂມງ"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 ມື້"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "ສຳລັບ"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "ການເລີ່ມຕົ້ນທີ່ອະນຸຍາດ"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "ອະນຸຍາດການສຳຮອງຂໍ້ມູນ AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "ຕົວແທນ AI ການສຳຮອງຂໍ້ມູນເລີ່ມແລ້ວ"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: ຕົວແທນ AI ໄດ້ເລີ່ມການສຳຮອງຂໍ້ມູນເມື່ອ %s."

@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "అది విస్తరణ కోడ్ కాదు. విస్తరణ కోడ్ zbdeploy1తో ప్రారంభమవుతుంది."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "ఆ డిప్లాయ్ కోడ్ పాడైంది. ఇతర సైట్ నుండి దాన్ని మళ్లీ కాపీ చేయండి."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "డిప్లాయ్ కోడ్ గడువు ముగిసింది లేదా దాని బ్యాకప్ తొలగించబడింది. ఇతర సైట్‌లో కొత్త కోడ్‌ను సృష్టించండి."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "ఆ విస్తరణ కోడ్ Zinn® Backups బ్యాకప్‌ను సూచించదు."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "డిప్లాయ్ కోడ్ గడువు ముగిసింది. ఇతర సైట్‌లో కొత్త కోడ్‌ను సృష్టించండి."
 
@@ -933,13 +933,37 @@ msgstr "కుదించబడిన బ్యాకప్ ఫైల్‌న�
 msgid "The storage service could not be reached: %s"
 msgstr "నిల్వ సేవను చేరుకోలేకపోయాము: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "%s యొక్క SSL ధృవీకరణ పత్రం ఈ రోజు చెల్లుబాటులో లేదు, కాబట్టి కనెక్షన్ ఏర్పడలేదు. ధృవీకరణ పత్రం గడువు ముగిసింది, లేదా ఈ సర్వర్ గడియారం తప్పుగా ఉంది. స్టోరేజ్ మీ స్వంతమైతే, దాని ధృవీకరణ పత్రాన్ని పునరుద్ధరించండి. కాకపోతే, సర్వర్ తేదీ మరియు సమయాన్ని తనిఖీ చేయమని మీ వెబ్ హోస్ట్‌ను అడగండి."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "%s చూపిన SSL ధృవీకరణ పత్రం వేరొక చిరునామాకు చెందినది, కాబట్టి కనెక్షన్ ఏర్పడలేదు. ఏవైనా టైపింగ్ తప్పులు ఉన్నాయేమో స్టోరేజ్ చిరునామాను తనిఖీ చేయండి. స్టోరేజ్ మీ స్వంతమైనదైతే, దాని ధృవీకరణ పత్రం ఈ చిరునామాను పేర్కొనాలి."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "ఈ సర్వర్ %s యొక్క SSL ధృవీకరణ పత్రం ను ధృవీకరించలేకపోయింది, కాబట్టి ఎటువంటి కనెక్షన్ ఏర్పడలేదు. ఈ సర్వర్ పై PHP మరియు cURL విశ్వసించే సర్టిఫికెట్ అథారిటీలని (CA ధృవపత్రాలు) నవీకరించమని మీ వెబ్ హోస్ట్‌ను అడగండి. స్టోరేజ్ మీ స్వంతమైతే, దాని ధృవీకరణ పత్రం తప్పనిసరిగా పబ్లిక్ సర్టిఫికెట్ అథారిటీ నుండి వచ్చి ఉండాలి మరియు దాని మొత్తం చైన్‌తో ఇన్‌స్టాల్ చేయబడి ఉండాలి."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "మీ వెబ్ హోస్ట్ కొరకు సాంకేతిక వివరము: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s HTTP %2$d తో ప్రతిస్పందించింది: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "ఎలాంటి వివరాలు అందించబడలేదు"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "ఈ సైట్ ఇప్పటికే ఉపయోగిస్తున్న స్టోరేజ్ కు బ్యాకప్ ను ప్రారంభిస్తుంది (ఏమిటి: పూర్తి, డేటాబేస్ లేదా ఫైళ్లు; ఐచ్ఛిక గమనిక). సైట్ యజమాని Zinn® Backups సెట్టింగ్‌లు ట్యాబ్‌లో AI బ్యాకప్‌లను అనుమతించినప్పుడు మాత్రమే, పరిమిత సమయం మరియు ప్రారంభాల సంఖ్య వరకు పని చేస్తుంది. పురోగతి కోసం get-status ను చదవండి. ఇది ఎప్పటికీ పునరుద్ధరించదు, తొలగించదు లేదా బ్యాకప్‌లు ఎక్కడికి వెళ్లాలో మార్చదు."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "బ్యాకప్ స్టోరేజ్ చదవడం సాధ్యపడలేదు: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "ఈ సైట్‌లో ఇప్పటికే బ్యాకప్, పునరుద్ధరణ లేదా దిగుమతి రన్ అవుతోంది. get-status చదివి, అది పూర్తయిన తర్వాత మళ్ళీ ప్రయత్నించండి."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "బ్యాకప్‌లు తీసుకోవడానికి ఈ సైట్‌కి సైన్-ఇన్ చేసిన స్టోరేజ్ లేదు. Zinn® Backups స్టోరేజ్ ట్యాబ్‌లో ఒకదాన్ని కనెక్ట్ చేయమని సైట్ యజమానిని అడగండి."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "బ్యాకప్ ప్రారంభమైంది. దాని పురోగతి కోసం get-status చదవండి; పూర్తయినప్పుడు list-backups దానిని చూపిస్తుంది."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "ఈ సైట్‌లో AI బ్యాకప్‌లు అనుమతించబడవు. Zinn® Backups సెట్టింగ్‌ల ట్యాబ్‌లో AI బ్యాకప్‌లను అనుమతించమని సైట్ యజమానిని అడగండి."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "AI బ్యాకప్‌ల కోసం సైట్ యజమాని అనుమతి గడువు ముగిసింది. AI బ్యాకప్‌లను మళ్లీ అనుమతించమని వారిని అడగండి."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "సైట్ యజమాని అనుమతించిన ప్రతి బ్యాకప్ ప్రారంభం ఉపయోగించబడింది. AI బ్యాకప్‌లను మళ్లీ అనుమతించమని వారిని అడగండి."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "అప్లికేషన్ పాస్‌వర్డ్"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "దీన్ని చేయడానికి మీకు అనుమతి లేదు."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "AI బ్యాకప్‌లు"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "కనెక్ట్ చేయబడిన AI ఏజెంట్లు పరిమిత సమయం మరియు ప్రారంభాల సంఖ్య కోసం మీ స్వంత స్టోరేజ్‌కి బ్యాకప్‌ను ప్రారంభించడానికి అనుమతించండి. బ్యాకప్‌లు ఎక్కడికి వెళ్తాయో వారు ఎప్పటికీ పునరుద్ధరించలేరు, తొలగించలేరు లేదా మార్చలేరు."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "అనుమతించబడింది: %2$d ప్రారంభాలలో %1$d ఉపయోగించబడ్డాయి, ముగింపు తేదీ %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "AI బ్యాకప్‌లను ఇప్పుడే ఆపండి"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 గంట"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 గంటలు"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 రోజులు"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "కొరకు"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "అనుమతించబడిన ప్రారంభాలు"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "AI బ్యాకప్‌లను అనుమతించండి"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "బ్యాకప్‌లు AI ఏజెంట్లు ప్రారంభమయ్యాయి"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: AI ఏజెంట్ %s వద్ద బ్యాకప్ ప్రారంభించారు."

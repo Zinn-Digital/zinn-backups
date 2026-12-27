@@ -18,6 +18,12 @@ defined( 'ABSPATH' ) || exit;
 class Remote_Error extends \RuntimeException {
 
 	/**
+	 * The code when the other side's SSL certificate could not be verified. No request was made,
+	 * so there is no HTTP status; repeating the call cannot help until somebody repairs it.
+	 */
+	public const CERTIFICATE = 495;
+
+	/**
 	 * Whether repeating the same call later may succeed.
 	 *
 	 * @return bool

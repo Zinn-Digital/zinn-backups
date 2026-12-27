@@ -884,20 +884,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "Bu bir dağıtım kodu değildir. Dağıtım kodu zbdeploy1 ile başlar."
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "Bu dağıtım kodu bozuk. Diğer siteden tekrar kopyalayın."
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "Dağıtım kodunun süresi doldu veya yedeği silindi. Diğer sitede yeni bir kod oluşturun."
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "Bu dağıtım kodu bir Zinn® Backups yedeklemesine işaret etmiyor."
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Dağıtım kodunun süresi doldu. Diğer sitede yeni bir kod oluşturun."
 
@@ -933,13 +933,37 @@ msgstr "Sıkıştırılmış bir yedekleme dosyası açılamadı. wp-content kla
 msgid "The storage service could not be reached: %s"
 msgstr "Depolama hizmetine ulaşılamadı: %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "%s SSL sertifikası bugün geçerli değil, bu nedenle bağlantı kurulamadı. Sertifikanın süresi dolmuş olabilir veya bu sunucunun saati yanlış. Depolama alanı size aitse, sertifikasını yenileyin. Size ait değilse, web barındırıcınızdan sunucunun tarih ve saatini kontrol etmesini isteyin."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "%s tarafından gösterilen SSL sertifikası başka bir adrese ait olduğundan bağlantı kurulmadı. Yazım hatası olup olmadığını görmek için depolama adresini kontrol edin. Depolama size aitse, sertifikasında bu adresin belirtilmesi gerekir."
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "Bu sunucu, %s SSL sertifikasını doğrulayamıyor, bu nedenle bağlantı kurulamadı. Web barındırma sağlayıcınızdan, bu sunucu üzerinde PHP ve cURL'ün güvendiği sertifika yetkililerini (CA sertifikaları) güncellemesini isteyin. depolama size aitse, sertifikası herkese açık bir sertifika yetkilisinden alınmalı ve tüm zinciriyle birlikte yüklenmelidir."
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "Web barındırıcınız için teknik ayrıntı: %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s, HTTP %2$d ile yanıt verdi: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "Ayrıntı belirtilmedi"
 
@@ -1737,91 +1761,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "Bu sitenin zaten kullandığı depolama alanına bir yedekleme başlatır (ne: tam, veritabanı veya dosyalar; isteğe bağlı bir not). Yalnızca site sahibi Zinn® Backups Ayarlar sekmesinde yapay zeka yedeklemelerine izin verdiği sürece, sınırlı bir süre ve başlangıç sayısı için çalışır. İlerleme durumu için get-status komutunu okuyun. Asla geri yüklemez, silmez veya yedeklerin nereye gideceğini değiştirmez."
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "Yedekleme depolama alanı okunamadı: %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "Bu sitede zaten bir yedekleme, geri yükleme veya içe aktarma işlemi çalışıyor. get-status çıktısını okuyun ve tamamlandığında tekrar deneyin."
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "Bu sitenin yedekler alabileceği oturum açılmış bir depolama alanı yok. Site sahibinden Zinn® Backups Depolama sekmesinden birini bağlamasını isteyin."
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "Yedekleme başladı. İlerlemesi için get-status komutunu okuyun; tamamlandığında list-backups bunu gösterir."
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "Bu sitede AI yedeklerine izin verilmiyor. Zinn® Backups ayarlar sekmesinde AI yedeklerine izin vermesi için site sahibine danışın."
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "Site sahibinin yapay zekâ yedekleri için izninin süresi doldu. Yapay zekâ yedeklerine yeniden izin vermesini isteyin."
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "Site sahibinin izin verdiği her yedekleme başlangıcı kullanıldı. Kendilerinden yapay zeka yedeklemelerine tekrar izin vermelerini isteyin."
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "Uygulama şifresi"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "Bunu yapmaya izniniz yok."
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "YZ yedekleri"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "Bağlı yapay zekâ aracılarının, sınırlı bir süre ve başlatma sayısı dahilinde kendi depolama alanınıza bir yedekleme başlatmasına izin verin. Bu aracılar hiçbir zaman yedekleri geri yükleyemez, silemez veya bunların nereye gideceğini değiştiremez."
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "İzin verilen: %2$d başlangıçtan %1$d tanesi kullanıldı, bitiş: %3$s."
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "YZ yedeklerini şimdi durdurun"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 saat"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 saat"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 gün"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "İçin"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "İzin verilen başlatmalar"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "AI yedeklerine izin verin"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "Yedekler yapay zeka aracıları başlatıldı"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: bir yapay zekâ aracısı %s zamanında yedekleme başlattı."

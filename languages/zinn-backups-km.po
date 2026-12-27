@@ -877,20 +877,20 @@ msgid "That is not a deploy code. A deploy code starts with zbdeploy1."
 msgstr "នោះមិនមែនជាកូដដាក់ឱ្យដំណើរការទេ។ កូដដាក់ឱ្យដំណើរការចាប់ផ្តើមដោយ zbdeploy1។"
 
 #: includes/class-deploy-code.php:46
-#: includes/class-deploy-code.php:67
-#: includes/class-deploy-code.php:76
+#: includes/class-deploy-code.php:71
+#: includes/class-deploy-code.php:80
 msgid "That deploy code is damaged. Copy it again from the other site."
 msgstr "កូដដាក់ឱ្យដំណើរការនោះបានខូចហើយ។ សូមចម្លងវាឡើងវិញពីគេហទំព័រមួយទៀត។"
 
-#: includes/class-deploy-code.php:56
+#: includes/class-deploy-code.php:60
 msgid "The deploy code has expired or its backup was deleted. Make a new code on the other site."
 msgstr "កូដដាក់ឱ្យដំណើរការបានផុតកំណត់ ឬការបម្រុងទុករបស់វាត្រូវបានលុប។ សូមបង្កើតកូដថ្មីនៅលើគេហទំព័រមួយទៀត។"
 
-#: includes/class-deploy-code.php:60
+#: includes/class-deploy-code.php:64
 msgid "That deploy code does not point at a Zinn® Backups backup."
 msgstr "កូដដាក់ឱ្យដំណើរការនោះមិនចង្អុលទៅការបម្រុងទុករបស់ Zinn® Backups ទេ។"
 
-#: includes/class-deploy-code.php:63
+#: includes/class-deploy-code.php:67
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "កូដដាក់ឱ្យដំណើរការបានផុតកំណត់ហើយ។ សូមបង្កើតកូដថ្មីនៅលើគេហទំព័រមួយទៀត។"
 
@@ -926,13 +926,37 @@ msgstr "មិនអាចបើកឯកសារបម្រុងទុកដ
 msgid "The storage service could not be reached: %s"
 msgstr "មិនអាចទាក់ទងទៅសេវាកម្មផ្ទុកទិន្នន័យបានទេ៖ %s"
 
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:100
+#, php-format
+msgid "The SSL certificate of %s is not valid today, so no connection was made. Either the certificate has expired, or the clock of this server is wrong. If the storage is your own, renew its certificate. If it is not, ask your web host to check the date and time of the server."
+msgstr "SSL វិញ្ញាបនបត្រ នៃ %s គឺមិនត្រឹមត្រូវទេនៅថ្ងៃនេះ ដូច្នេះគ្មានការតភ្ជាប់ណាមួយត្រូវបានធ្វើឡើងឡើយ។ ប្រហែលជា វិញ្ញាបនបត្រ បានផុតកំណត់ ឬនាឡិកានៃ ម៉ាស៊ីនបម្រើ នេះមិនត្រឹមត្រូវ។ ប្រសិនបើ ទំហំផ្ទុក នេះជារបស់អ្នកផ្ទាល់ សូមបន្តសុពលភាព វិញ្ញាបនបត្រ របស់វា។ ប្រសិនបើមិនមែនទេ សូមស្នើឱ្យអ្នកផ្តល់សេវាបង្ហោះគេហទំព័ររបស់អ្នកពិនិត្យមើលកាលបរិច្ឆេទ និងពេលវេលារបស់ ម៉ាស៊ីនបម្រើ។"
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:103
+#, php-format
+msgid "The SSL certificate shown by %s belongs to another address, so no connection was made. Check the storage address for a typing mistake. If the storage is your own, its certificate must name this address."
+msgstr "វិញ្ញាបនបត្រ SSL ដែលបង្ហាញដោយ %s ជាកម្មសិទ្ធិរបស់អាសយដ្ឋានផ្សេងទៀត ដូច្នេះគ្មានការតភ្ជាប់ត្រូវបានបង្កើតឡើងទេ។ សូមពិនិត្យមើលអាសយដ្ឋានទំហំផ្ទុកសម្រាប់កំហុសក្នុងការវាយបញ្ចូល។ ប្រសិនបើទំហំផ្ទុកជាកម្មសិទ្ធិផ្ទាល់ខ្លួនរបស់អ្នក វិញ្ញាបនបត្ររបស់វាត្រូវតែបញ្ជាក់ឈ្មោះអាសយដ្ឋាននេះ។"
+
+#. translators: %s: the storage's host name.
+#: includes/class-http.php:106
+#, php-format
+msgid "This server cannot verify the SSL certificate of %s, so no connection was made. Ask your web host to update the certificate authorities (CA certificates) that PHP and cURL trust on this server. If the storage is your own, its certificate must come from a public certificate authority and be installed with its whole chain."
+msgstr "ម៉ាស៊ីនបម្រើ នេះមិនអាចផ្ទៀងផ្ទាត់ វិញ្ញាបនបត្រ SSL នៃ %s បានទេ ដូច្នេះមិនមានការតភ្ជាប់ណាមួយត្រូវបានធ្វើឡើងឡើយ។ សូមស្នើឱ្យអ្នកផ្តល់សេវាបង្ហោះគេហទំព័ររបស់អ្នកធ្វើបច្ចុប្បន្នភាពអាជ្ញាធរបញ្ជាក់វិញ្ញាបនបត្រ (វិញ្ញាបនបត្រ CA) ដែល PHP និង cURL ទុកចិត្តនៅលើ ម៉ាស៊ីនបម្រើ នេះ។ ប្រសិនបើ ទំហំផ្ទុក នេះជាកម្មសិទ្ធិផ្ទាល់ខ្លួនរបស់អ្នក នោះ វិញ្ញាបនបត្រ របស់វាត្រូវតែមកពីអាជ្ញាធរបញ្ជាក់វិញ្ញាបនបត្រសាធារណៈ ហើយត្រូវបានដំឡើងជាមួយខ្សែសង្វាក់ទាំងមូលរបស់វា។"
+
+#. translators: %s: the network error message, in English, for the web host.
+#: includes/class-http.php:112
+#, php-format
+msgid "Technical detail for your web host: %s"
+msgstr "ព័ត៌មានលម្អិតបច្ចេកទេសសម្រាប់ម៉ាស៊ីនបម្រើវេបសាយរបស់អ្នក៖ %s"
+
 #. translators: 1: service name, 2: HTTP status code, 3: the service's own error text.
-#: includes/class-http.php:78
+#: includes/class-http.php:137
 #, php-format
 msgid "%1$s answered with HTTP %2$d: %3$s"
 msgstr "%1$s បានឆ្លើយតបជាមួយ HTTP %2$d: %3$s"
 
-#: includes/class-http.php:113
+#: includes/class-http.php:172
 msgid "no details given"
 msgstr "មិនមានសេចក្ដីលម្អិតត្រូវបានផ្ដល់ឱ្យទេ"
 
@@ -1729,91 +1753,91 @@ msgid "Starts a backup to the storage this site already uses (what: full, databa
 msgstr "ចាប់ផ្តើមការបម្រុងទុកទៅកាន់ទំហំផ្ទុកដែលគេហទំព័រនេះកំពុងប្រើប្រាស់រួចហើយ (អ្វីខ្លះ៖ ពេញលេញ មូលដ្ឋានទិន្នន័យ ឬឯកសារ ព្រមទាំងចំណាំស្រេចចិត្ត)។ ដំណើរការបានលុះត្រាតែម្ចាស់គេហទំព័របានអនុញ្ញាតការបម្រុងទុក AI នៅលើផ្ទាំងការកំណត់ Zinn® Backups សម្រាប់រយៈពេល និងចំនួននៃការចាប់ផ្តើមដែលមានកំណត់។ សូមអាន get-status ដើម្បីដឹងពីដំណើរការ។ វាមិនដែលស្តារ លុប ឬផ្លាស់ប្តូរកន្លែងដែលការបម្រុងទុកទៅនោះទេ។"
 
 #. translators: %s: the storage's own error message.
-#: includes/mcp/class-abilities.php:204
+#: includes/mcp/class-abilities.php:207
 #, php-format
 msgid "The backup storage could not be read: %s"
 msgstr "មិនអាចអានទំហំផ្ទុកការបម្រុងទុកបានទេ៖ %s"
 
-#: includes/mcp/class-abilities.php:313
+#: includes/mcp/class-abilities.php:316
 msgid "A backup, restore or import is already running on this site. Read get-status and try again when it has finished."
 msgstr "ការបម្រុងទុក ការស្តារឡើងវិញ ឬការនាំចូលកំពុងដំណើរការនៅលើគេហទំព័រនេះរួចហើយ។ សូមអាន get-status ហើយព្យាយាមម្តងទៀតនៅពេលវាបានបញ្ចប់។"
 
-#: includes/mcp/class-abilities.php:316
+#: includes/mcp/class-abilities.php:319
 msgid "This site has no signed-in storage to back up to. Ask the site owner to connect one on the Zinn® Backups Storage tab."
 msgstr "គេហទំព័រនេះមិនមានទំហំផ្ទុកដែលបានចូលគណនីដើម្បីធ្វើការបម្រុងទុកនោះទេ។ សូមស្នើឱ្យម្ចាស់គេហទំព័រភ្ជាប់មួយនៅក្នុងផ្ទាំងទំហំផ្ទុកនៃ Zinn® Backups។"
 
-#: includes/mcp/class-abilities.php:350
+#: includes/mcp/class-abilities.php:353
 msgid "The backup has started. Read get-status for its progress; list-backups shows it when it is complete."
 msgstr "ការបម្រុងទុកបានចាប់ផ្ដើមហើយ។ សូមអាន get-status សម្រាប់វឌ្ឍនភាពរបស់វា; list-backups បង្ហាញវា នៅពេលវាបានបញ្ចប់។"
 
-#: includes/mcp/class-abilities.php:362
+#: includes/mcp/class-abilities.php:365
 msgid "AI backups are not allowed on this site. Ask the site owner to allow AI backups on the Zinn® Backups Settings tab."
 msgstr "ការបម្រុងទុក AI មិនត្រូវបានអនុញ្ញាតនៅលើគេហទំព័រនេះទេ។ សូមស្នើសុំម្ចាស់គេហទំព័រឱ្យអនុញ្ញាតការបម្រុងទុក AI នៅលើផ្ទាំងការកំណត់ Zinn® Backups។"
 
-#: includes/mcp/class-abilities.php:363
+#: includes/mcp/class-abilities.php:366
 msgid "The site owner’s permission for AI backups has expired. Ask them to allow AI backups again."
 msgstr "ការអនុញ្ញាតរបស់ម្ចាស់គេហទំព័រសម្រាប់ការបម្រុងទុក AI បានផុតកំណត់ហើយ។ សូមស្នើឱ្យពួកគេអនុញ្ញាតការបម្រុងទុក AI ម្តងទៀត។"
 
-#: includes/mcp/class-abilities.php:364
+#: includes/mcp/class-abilities.php:367
 msgid "Every backup start the site owner allowed has been used. Ask them to allow AI backups again."
 msgstr "រាល់ការចាប់ផ្តើមការបម្រុងទុកដែលម្ចាស់គេហទំព័របានអនុញ្ញាតត្រូវបានប្រើប្រាស់អស់ហើយ។ សូមស្នើសុំឱ្យពួកគេអនុញ្ញាតការបម្រុងទុក AI ម្តងទៀត។"
 
-#: includes/mcp/class-abilities.php:382
+#: includes/mcp/class-abilities.php:385
 msgid "Application password"
 msgstr "ពាក្យសម្ងាត់កម្មវិធី"
 
-#: includes/mcp/class-abilities.php:392
+#: includes/mcp/class-abilities.php:395
 msgid "You are not allowed to do this."
 msgstr "អ្នកមិនត្រូវបានអនុញ្ញាតឱ្យធ្វើបែបនេះទេ។"
 
-#: includes/mcp/class-abilities.php:418
+#: includes/mcp/class-abilities.php:421
 msgid "AI backups"
 msgstr "ការបម្រុងទុក AI"
 
-#: includes/mcp/class-abilities.php:419
+#: includes/mcp/class-abilities.php:422
 msgid "Let connected AI agents start a backup to your own storage, for a limited time and number of starts. They can never restore, delete or change where backups go."
 msgstr "អនុញ្ញាតឱ្យភ្នាក់ងារ AI ដែលបានភ្ជាប់ចាប់ផ្ដើមការបម្រុងទុកទៅកាន់ទំហំផ្ទុកផ្ទាល់ខ្លួនរបស់អ្នក សម្រាប់រយៈពេល និងចំនួននៃការចាប់ផ្ដើមដែលមានកំណត់។ ពួកគេមិនអាចស្តារ លុប ឬផ្លាស់ប្តូរកន្លែងដែលការបម្រុងទុកត្រូវទៅនោះឡើយ។"
 
 #. translators: 1: starts used, 2: starts allowed, 3: date and time it ends.
-#: includes/mcp/class-abilities.php:425
+#: includes/mcp/class-abilities.php:428
 #, php-format
 msgid "Allowed: %1$d of %2$d starts used, ends %3$s."
 msgstr "បានអនុញ្ញាត៖ បានប្រើ %1$d នៃ %2$d ការចាប់ផ្ដើម បញ្ចប់នៅ %3$s។"
 
-#: includes/mcp/class-abilities.php:426
+#: includes/mcp/class-abilities.php:429
 msgid "Stop AI backups now"
 msgstr "បញ្ឈប់ការបម្រុងទុក AI ឥឡូវនេះ"
 
-#: includes/mcp/class-abilities.php:429
+#: includes/mcp/class-abilities.php:432
 msgid "1 hour"
 msgstr "1 ម៉ោង"
 
-#: includes/mcp/class-abilities.php:430
+#: includes/mcp/class-abilities.php:433
 msgid "24 hours"
 msgstr "24 ម៉ោង"
 
-#: includes/mcp/class-abilities.php:431
+#: includes/mcp/class-abilities.php:434
 msgid "7 days"
 msgstr "7 ថ្ងៃ"
 
-#: includes/mcp/class-abilities.php:433
+#: includes/mcp/class-abilities.php:436
 msgid "For"
 msgstr "សម្រាប់"
 
-#: includes/mcp/class-abilities.php:437
+#: includes/mcp/class-abilities.php:440
 msgid "Starts allowed"
 msgstr "ការចាប់ផ្ដើមដែលបានអនុញ្ញាត"
 
-#: includes/mcp/class-abilities.php:438
+#: includes/mcp/class-abilities.php:441
 msgid "Allow AI backups"
 msgstr "អនុញ្ញាតការបម្រុងទុក AI"
 
-#: includes/mcp/class-abilities.php:443
+#: includes/mcp/class-abilities.php:446
 msgid "Backups AI agents started"
 msgstr "ភ្នាក់ងារ AI នៃការបម្រុងទុកបានចាប់ផ្តើម"
 
 #. translators: %s: date and time.
-#: includes/mcp/class-abilities.php:464
+#: includes/mcp/class-abilities.php:467
 #, php-format
 msgid "Zinn® Backups: an AI agent started a backup at %s."
 msgstr "Zinn® Backups: ភ្នាក់ងារ AI បានចាប់ផ្ដើមការបម្រុងទុកនៅ %s។"
