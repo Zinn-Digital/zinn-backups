@@ -473,11 +473,51 @@ final class Restore_Job extends Job {
 			);
 		}
 		if ( $raw !== $local ) {
-			Crypto::decrypt_file( $raw, $local, $this->passphrase() );
+			$this->decrypt( $raw, $local );
 			wp_delete_file( $raw );
 		}
 		$this->state['dl_remote'] = '';
 		return true;
+	}
+
+	/**
+	 * Decrypt a downloaded file. A typed passphrase is the only one tried; with none typed, every
+	 * passphrase saved on this site is, because a copy opens only with the one of its day.
+	 *
+	 * @param string $from Encrypted file.
+	 * @param string $to   Where the plain file goes.
+	 * @return void
+	 * @throws \RuntimeException When none fits, or the file is damaged.
+	 */
+	private function decrypt( string $from, string $to ): void {
+		$first = $this->passphrase();
+		$tries = '' !== $this->state['passphrase'] ? array( $first ) : array_unique( array_merge( array( $first ), self::saved_passphrases() ) );
+		$error = null;
+		foreach ( $tries as $passphrase ) {
+			try {
+				Crypto::decrypt_file( $from, $to, $passphrase );
+				return;
+			} catch ( \RuntimeException $e ) {
+				$error = $error ?? $e;
+			}
+		}
+		throw $error; // phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped -- escaped where Crypto made it.
+	}
+
+	/**
+	 * The passphrases Zinn® Backups Pro saved on this site, the current one first. Read here so an
+	 * encrypted copy can be restored when Pro was deleted or its licence has ended.
+	 *
+	 * @return array<int,string>
+	 */
+	private static function saved_passphrases(): array {
+		$saved = get_option( 'zinn_backups_pro_settings', array() );
+		$saved = is_array( $saved ) ? $saved : array();
+		$out   = array();
+		foreach ( array_merge( array( $saved['passphrase'] ?? '' ), array_reverse( (array) ( $saved['older'] ?? array() ) ) ) as $sealed ) {
+			$out[] = is_string( $sealed ) ? (string) ( Secrets::open( $sealed )['p'] ?? '' ) : '';
+		}
+		return array_values( array_filter( $out, static fn( string $p ): bool => '' !== $p ) );
 	}
 
 	/**
@@ -493,7 +533,8 @@ final class Restore_Job extends Job {
 		 *
 		 * @param string $given The passphrase typed for this restore ('' when none).
 		 */
-		return (string) apply_filters( 'zinn_backups_passphrase', $given );
+		$given = (string) apply_filters( 'zinn_backups_passphrase', $given );
+		return '' !== $given ? $given : ( self::saved_passphrases()[0] ?? '' );
 	}
 
 	// ── import mode ─────────────────────────────────────────────────────────────
