@@ -306,7 +306,7 @@ final class Cli {
 					if ( null === $record ) {
 						\WP_CLI::error( 'No such destination.' );
 					}
-					Destinations::client( $record )->test();
+					Destinations::check( $record );
 					\WP_CLI::success( 'Connected: a test file was written and removed.' );
 					return;
 				case 'remove':
@@ -325,7 +325,7 @@ final class Cli {
 								'id'    => $r['id'],
 								'type'  => $r['type'],
 								'label' => $r['label'],
-								'ready' => Destinations::is_ready( $r ) ? 'yes' : 'no',
+								'ready' => Destinations::is_working( $r ) ? 'yes' : 'no',
 							),
 							Settings::destinations()
 						),

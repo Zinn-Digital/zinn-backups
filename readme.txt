@@ -7,7 +7,7 @@ Tags: backup, restore, migration, dropbox, google drive
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.4.3
+Stable tag: 1.4.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -168,6 +168,9 @@ No. The AI agent (MCP) abilities only read: the list of backups, the backup stat
 3. Importing an UpdraftPlus backup.
 
 == Changelog ==
+
+= 1.4.4 =
+* The Storage tab now says Ready only after your storage has answered, and shows the reason when it cannot be reached.
 
 = 1.4.3 =
 * When this server cannot verify the SSL certificate of the storage, the error now says so in plain words, with what to do, and the job stops at once instead of trying again.

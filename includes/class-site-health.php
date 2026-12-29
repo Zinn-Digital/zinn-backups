@@ -70,7 +70,7 @@ final class Site_Health {
 				'label'   => (string) ( $record['label'] ?? '' ),
 				'kind'    => (string) ( $types[ $type ] ?? $type ),
 				'enabled' => ! empty( $record['enabled'] ),
-				'ready'   => Destinations::is_ready( $record ),
+				'ready'   => Destinations::is_working( $record ),
 			);
 		}
 		$history = get_option( Runner::HISTORY, array() );

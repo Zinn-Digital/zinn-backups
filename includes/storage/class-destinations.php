@@ -227,7 +227,53 @@ final class Destinations {
 	}
 
 	/**
-	 * Saved destinations that are switched on and ready, as [record, client] pairs.
+	 * Write and remove a small file in the destination, and remember the answer.
+	 *
+	 * @param array<string,mixed> $record Saved destination.
+	 * @return void
+	 * @throws \Throwable What the storage answered.
+	 */
+	public static function check( array $record ): void {
+		try {
+			self::client( $record )->test();
+		} catch ( \Throwable $e ) {
+			$error = '' !== $e->getMessage() ? $e->getMessage() : $e::class;
+			Settings::note_check( (string) $record['id'], $error );
+			throw $e;
+		}
+		Settings::note_check( (string) $record['id'], '' );
+	}
+
+	/**
+	 * What we know about a destination: 'setup' (a key or sign-in is missing), 'untested',
+	 * 'failed' (the last contact did not work) or 'ok'.
+	 *
+	 * @param array<string,mixed> $record Saved destination.
+	 * @return string
+	 */
+	public static function state( array $record ): string {
+		if ( ! self::is_ready( $record ) ) {
+			return 'setup';
+		}
+		if ( ! isset( $record['checked']['ok'] ) ) {
+			return 'untested';
+		}
+		return $record['checked']['ok'] ? 'ok' : 'failed';
+	}
+
+	/**
+	 * Whether a destination may be called ready: set up, and its last contact did not fail.
+	 *
+	 * @param array<string,mixed> $record Saved destination.
+	 * @return bool
+	 */
+	public static function is_working( array $record ): bool {
+		return in_array( self::state( $record ), array( 'ok', 'untested' ), true );
+	}
+
+	/**
+	 * Saved destinations that are switched on and ready, as [record, client] pairs. One whose
+	 * last contact failed stays in: the next backup finds out whether it is back.
 	 *
 	 * @return array<int,array{0:array<string,mixed>,1:Destination}>
 	 */

@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "ගොනු %1$d ක් %2$s වෙත ලියන ලදි"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "උපස්ථ"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "ක්‍රියාත්මක වෙමින් පවතී…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "අවසන් විය"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "අසාර්ථක විය"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "අවලංගු කරන ලදි"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "අවලංගු කරන්න"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "ප්‍රතිසාධනය කරන්න"
@@ -295,369 +295,375 @@ msgid "Saved."
 msgstr "සුරකින ලදි."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "සූදානම්"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "සම්බන්ධ වී නැත"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "ප්ලගිනයෙන් මෙම ගමනාන්තය ඉවත් කරන්නද? එහි ගබඩා කර ඇති උපස්ථ මකා නොදමනු ඇත."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "ප්‍රතිසාධනය කළ අඩවිය බැලීමට පිටුව නැවත පූරණය කරන්න."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "ආචයනය"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "ආයාත කර සංක්‍රමණය කරන්න"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "සැකසුම්"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "කොටස්"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Google Drive සම්බන්ධ කර ඇත."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "Google Drive සම්බන්ධ කිරීමට නොහැකි විය."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "විස්තර"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "දැන් උපස්ථ කරන්න"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "උපස්ථයන් යන්නේ මෙම සේවාදායකයට නොව, ඔබගේම ගබඩාවටයි. පළමුව <a href=\"%s\">ඔබගේ ගබඩාව සම්බන්ධ කරන්න</a>."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "බැකප් කළ යුත්තේ මොනවාද"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "ගොනු සහ දත්ත සමුදාය"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "දත්ත සමුදාය පමණි"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "ගොනු පමණි"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "සටහන (විකල්ප)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "මීළඟ කොටස සෑදීමට පෙර සෑම කොටසක්ම ඔබගේ ගබඩාවට උඩුගත කර මෙම සේවාදායකයෙන් ඉවත් කරනු ලැබේ, එබැවින් උපස්ථය ඔබගේ සත්කාරකයේ කිසි විටෙකත් ඉඩ ලබා නොගනී."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "ඔබගේ උපස්ථ"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "නැවුම් කරන්න"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "මෙම උපස්ථය ප්‍රතිස්ථාපනය කරන්න"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "මුරවැකිය"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "මෙමගින් මෙම වෙබ් අඩවියේ ගොනු සහ දත්ත සමුදාය උපස්ථයේ ඇති දේවලින් ප්‍රතිස්ථාපනය වන බව මම තේරුම් ගනිමි. උපස්ථයෙහි නොමැති uploads ෆෝල්ඩරයේ ඇති ගොනු මැකෙනු ඇත (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS සකසා ඇත); උපස්ථයෙහි නොමැති අනෙකුත් ගොනු තබා ගනු ඇත."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "මෙමගින් මෙම අඩවියේ ගොනු සහ දත්ත සමුදාය උපස්ථයේ ඇති ඒවා මගින් ප්‍රතිස්ථාපනය වන බව මම වටහා ගතිමි. උපස්ථයේ නොමැති ගොනු එලෙසම තබා ගනු ඇත."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "මෙම අඩවිය කවදා හෝ අක්‍රිය වුවහොත්, ඔබට තවමත් WordPress නොමැතිව උපස්ථයක් විවෘත කළ හැක: ඔබගේ ආචයනය වෙතින් උපස්ථ ෆෝල්ඩරය පිටපත් කර ඕනෑම පරිගණකයක PHP සමඟ ස්වාධීන නිස්සාරකය (extractor) %1$s ධාවනය කරන්න, උදාහරණයක් ලෙස %2$s. එය සංකේතාංකනය කළ සහ වර්ධක උපස්ථ හසුරුවයි."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "මෑතකාලීන ක්‍රියාකාරකම්"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "උපස්ථය"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "ප්‍රතිසාධනය / ආයාත කරන්න"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s ගොනුව මඟ හැරිණි"
 msgstr[1] "ගොනු %sක් ඉවත් කර ඇත"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "මෙම ගොනු කියවිය නොහැකි වූ බැවින් ඒවා මෙම උපස්ථයේ අඩංගු නොවේ. සාමාන්‍යයෙන් ඒවායේ අවසර මඟින් WordPress ඒවා කියවීම වළක්වයි, නැතහොත් උපස්ථය ක්‍රියාත්මක වන අතරතුර ඒවා මකා දමා ඇත. වෙබ් සේවාදායකයට ඒවා කියවිය හැකි වන පරිදි සකසන ලෙස ඔබේ සත්කාරකයාගෙන් ඉල්ලන්න (නැතහොත් ඔබේ ගොනු කළමනාකරු භාවිතා කරන්න), ඉන්පසු නැවත උපස්ථ කරන්න."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "සහ තවත් ගොනු %s."
 msgstr[1] "සහ තවත් ගොනු %sක්."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "ක්‍රියාත්මක වෙමින් පවතී"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "ඔබගේ ආචයනය"
 msgstr[1] "ඔබගේ ගබඩා ගමනාන්ත"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "තවමත් ආචයනයක් නැත. ඔබගේ උපස්ථ සුරැකිය යුතු ස්ථානය පහතින් තෝරන්න."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "සූදානම්"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "තවමත් පරීක්ෂා කර නැත"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "සම්බන්ධ වී නැත"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "සම්බන්ධ වන්න"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "පරීක්ෂාව"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "සංස්කරණය කරන්න"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "ඉවත් කරන්න"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "ආචයනය එක් කරන්න"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "උපස්ථ එක් ගබඩා ගමනාන්තයකට යයි. වෙනත් එකක් භාවිතා කිරීමට, ඉහත ඇති එක සංස්කරණය කරන්න හෝ ඉවත් කරන්න."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "ගබඩා වර්ගය"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "නම (ඔබ සඳහා)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "සපයන්නා"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "Cloudflare ගිණුම් හැඳුනුම්පත"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "අන්ත ලක්ෂ්‍ය ලිපිනය"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "කලාපය"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "බකට්"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "ප්‍රවේශ යතුරු හැඳුනුම්පත"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "රහස්‍ය ප්‍රවේශ යතුර"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "සුරකින ලද යතුර තබා ගැනීමට හිස්ව තබන්න"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2 සඳහා: Cloudflare පාලක පුවරුවේ R2 විවෘත කරන්න, බකට් එකක් සාදන්න, පසුව “Manage R2 API tokens” → එම බකට් එක සඳහා Object Read & Write සහිත ටෝකනයක් සාදා, ප්‍රවේශ යතුරු හැඳුනුම්පත (access key id) සහ රහස්‍යය (secret) මෙහි පිටපත් කරන්න."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Dropbox යෙදුම් යතුර"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "dropbox.com/developers/apps (Scoped access, App folder) හි files.content.read, files.content.write සහ files.metadata.read අවසරයන් සහිතව යෙදුමක් සාදා, එහි App key මෙහි පිටපත් කරන්න. සුරකින්න, ඉන්පසු Connect ඔබන්න."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "OAuth සේවාලාභී හැඳුනුම්පත"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "OAuth සේවාලාභී රහස"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "සුරකින ලද රහස තබා ගැනීමට හිස්ව තබන්න"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console තුළ, Google Drive API සබල කරන්න, ඉන්පසු මෙම ලිපිනය බලයලත් යළි-යොමු කිරීමේ URI ලෙස යොදා ගනිමින් \"Web application\" වර්ගයේ OAuth සේවාලාභියෙකු සාදන්න:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "සුරකින්න, ඉන්පසු සම්බන්ධ කරන්න ඔබන්න. ප්ලගිනයට පෙනෙන්නේ එය විසින් සාදන ලද ගොනු පමණි."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "ආචයනය තුළ ඇති ෆෝල්ඩරය (විකල්ප)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "ආචයනය ඉතිරි කරන්න"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "වෙනත් ප්ලගිනයකින් හෝ සත්කාරකයකින් උපස්ථයක් ආයාත කරන්න"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, හෝ එහි .sql ඩම්ප් එක සහිත WordPress අඩවියක ඕනෑම zip/tar සංරක්ෂිතයකින් සාදන ලද උපස්ථයකින් අඩවියක් රැගෙන එන්න. අන්තර්ගතය wp-content වෙත යන අතර දත්ත සමුදාය මෙම අඩවියේ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරයි; ලිපින ස්වයංක්‍රීයව මෙම අඩවියේ ලිපිනවලට වෙනස් වේ."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "ඔබගේ පරිගණකයෙන් උඩුගත කරන්න"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "උපස්ථයේ සෑම ගොනුවක්ම එකවර තෝරන්න (UpdraftPlus ගොනු කිහිපයක් සාදයි). විශාල ගොනු කුඩා කොටස් වශයෙන් යවනු ලැබේ, එබැවින් ඔබේ සත්කාරකයේ උඩුගත කිරීමේ සීමාව අදාළ නොවේ."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "හෝ සබැඳි වලින් (Google Drive, Dropbox හෝ ඕනෑම බාගැනීම් ලිපිනයක්)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "පේළියකට එක් සබැඳියක් බැගින්. Google Drive සහ Dropbox සඳහා, ගොනුව \"සබැඳිය ඇති ඕනෑම අයෙකු\" සමඟ බෙදාගෙන එම සබැඳිය අලවන්න; පසුව නැවත බෙදාගැනීම අක්‍රිය කරන්න."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "හෝ දැනටමත් මෙම සේවාදායකයේ ඇති ගොනුවක්"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "FTP හෝ ඔබේ සත්කාරකයේ ගොනු කළමනාකරු මඟින් ලේඛනාගාර %s වෙත උඩුගත කර මෙම පිටුව නැවත පූරණය කරන්න."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "හෝ වෙනත් අඩවියකින් යෙදවුම් කේතයක්"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "වෙනත් වෙබ් අඩවියකින් ඔබට Zinn® Backups යෙදවුම් කේතයක් (deploy code) ලබා දුන්නේ නම්, එහි ගබඩා යතුරු බෙදා නොගෙන එම උපස්ථය මෙම අඩවියට පිටපත් කිරීමට එය මෙහි අලවන්න. කේතයක් ක්‍රියාත්මක වන්නේ පැය කිහිපයක් පමණි; එය මුරපදයක් ලෙස සලකන්න."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "මුරවැකිය (එම උපස්ථය සංකේතනය කර ඇත්නම් පමණි)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "ආයාත කරන්න"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "ආයාත කිරීම මඟින් මෙම අඩවියේ අන්තර්ගතය සහ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරන බව මට වැටහේ. ඉන්පසු, ආයාත කළ අඩවියේ ගිණුමකින් පුරනය වන්න."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® සත්කාරකත්වය වෙත මාරු වෙනවාද?"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® හට ඔබගේ පැරණි සත්කාරකයෙන් ඔබගේ වෙබ් අඩවිය ඔබ වෙනුවෙන් ගෙන යා හැක. ඔබගේ පැරණි සත්කාරකයෙන් ඔබට FTP, SSH හෝ පාලක පුවරු ප්‍රවේශය ලබා නොදෙන්නේ නම්, පැරණි වෙබ් අඩවියේ Zinn® Migrate ස්ථාපනය කරන්න; එය ඔබට මෙහි ආයාත කිරීමට හෝ Zinn® වෙත භාර දීමට හැකි එක් සංරක්ෂිතයක් සාදයි."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "උපස්ථයකට ඇතුළත් වන්නේ මොනවාද"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPress හිම ගොනු (wp-admin, wp-includes) ඇතුළත් කරන්න. සාමාන්‍යයෙන් අවශ්‍ය නොවේ: WordPress සැමවිටම නැවත ස්ථාපනය කළ හැක."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "මෙම ෆෝල්ඩර හෝ ගොනු ද බැහැර කරන්න (පේළියකට එකක්, WordPress ෆෝල්ඩරයට සාපේක්ෂව)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "සෑම විටම බැහැර කරනු ලැබේ: හැඹිලි, යාවත්කාලීන තාවකාලික ඉඩ, සහ අනෙකුත් උපස්ථ ප්ලගීනවලම සංරක්ෂිත ෆෝල්ඩර:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "එක් එක් කොටසේ ප්‍රමාණය (MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "ප්ලගිනය ක්‍රියාවිරහිත කර ඇති විටද උපස්ථ ධාවනය වෙමින් පවතින්න"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "ඔබ එය ක්‍රියාත්මක කරන තුරු අක්‍රියයි. මෙම ප්ලගිනය අක්‍රිය කර ඇත්නම්, හෝ ප්‍රතිසාධනය කළ දත්ත සමුදායක් එය තවදුරටත් සක්‍රිය ලෙස ලැයිස්තුගත නොකරන්නේ නම්, උපස්ථ, ප්‍රතිසාධන සහ WP-CLI විධානයන් අඛණ්ඩව ධාවනය කරයි. ඒ සඳහා ඔබ must-use ප්ලගීන ෆෝල්ඩරය තුළට පිටපත් කරන කුඩා ලෝඩරයක් භාවිත කරයි."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "පූරක තවමත් ස්ථානගත කර නොමැත. Zinn® Backups විසින් අනිවාර්ය ප්ලගීන (must-use plugins) ෆෝල්ඩරය වෙත ස්වයංක්‍රීයව ලියනු නොලැබේ: පහත කේතය මෙම පෙතෙහි නව ගොනුවකට පිටපත් කරන්න (WP-CLI මඟින් එය මුද්‍රණය කරන්නේ මෙසේය: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "සැකසුම් සුරකින්න"
 
@@ -766,11 +772,11 @@ msgid_plural "%s files were left out because they could not be read; see Details
 msgstr[0] "කියවීමට නොහැකි වූ නිසා %s ගොනුව ඉවත් කරන ලදී; විස්තර බලන්න."
 msgstr[1] "කියවීමට නොහැකි වූ බැවින් ගොනු %sක් ඉවත් කරන ලදී; විස්තර බලන්න."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "දැනටමත් උඩුගත කර ඇති සමහර කොටස් ඔබගේ ආචයනයෙන් ඉවත් කිරීමට නොහැකි විය; ඒවා අසම්පූර්ණ උපස්ථ ෆෝල්ඩරයක ඇති අතර ප්‍රතිසාධනය සඳහා කිසි විටෙකත් ඉදිරිපත් නොකෙරේ."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "උපස්ථය ක්‍රියාත්මක වන අතරතුර ගබඩා ගමනාන්තයක් ඉවත් කරන ලදී."
 
@@ -789,7 +795,7 @@ msgstr "Later වර්ධක උපස්ථ මෙම උපස්ථය ම�
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "එම හැඳුනුම්පත සහිත ගමනාන්තයක් නොමැත. බලන්න: wp zinn-backups destination list"
 
@@ -901,16 +907,16 @@ msgstr "එම යෙදවුම් කේතය Zinn® Backups උපස්ථ
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "යෙදවුම් කේතයේ වලංගු කාලය ඉකුත් වී ඇත. අනෙක් අඩවියේ නව කේතයක් සාදන්න."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "සේවාදායකය අර්ධ බාගැනීම් පිළිගැනීම නවතා ඇත. කරුණාකර ආයාත කිරීම නැවත ආරම්භ කරන්න."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "සබැඳිය ගොනුවක් වෙනුවට වෙබ් පිටුවක් විවෘත කළේය. Google Drive සහ Dropbox සඳහා, ගොනුව \"සබැඳිය ඇති ඕනෑම අයෙකු\" සමඟ බෙදාගෙන එම සබැඳිය අලවන්න."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "සබැඳිය HTTP %d සමඟ ප්‍රතිචාර දැක්වීය."
@@ -1012,59 +1018,59 @@ msgstr "එය පසුබිමෙහි ධාවනය වීම නවත�
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "ප්‍රතිසාධනය මඟින් මෙම අඩවියේ ගොනු සහ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරන බව තහවුරු කිරීමට කොටුව සලකුණු කරන්න."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "පළමුව ගමනාන්තය සුරකින්න."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "සම්බන්ධ විය: පරීක්ෂණ ගොනුවක් ලියා ඉවත් කරන ලදී."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "පළමුව ඔබගේ Dropbox යෙදුමේ යෙදුම් යතුර ඇතුළත් කරන්න (පෝරමය අසල ඇති පියවර බලන්න)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "මෙම ආකාරයේ ගබඩාව පුරනය වන්නේ නැත."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "පුරනය වීමේ කාලය ඉකුත් විය. නැවත සම්බන්ධ කරන්න ඔබන්න."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Dropbox සම්බන්ධ කර ඇත."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "සැකසුම් සුරකින ලදි. පසුබිම් පූරකය: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "සැකසුම් සුරකින ලදි."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "තවත් උපස්ථයක්, ප්‍රතිසාධනයක් හෝ ආයාත කිරීමක් ක්‍රියාත්මක වෙමින් පවතී. එය අවසන් වන තෙක් රැඳී සිටින්න, නැතහොත් එය අවලංගු කරන්න."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "උඩුගත කිරීම නිසියාකාරව ආරම්භ නොවීය. නැවත ආරම්භ කරන්න."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "කොටස නොපැමිණියේය. ඔබගේ සේවාදායකය උඩුගත කිරීමේ ප්‍රමාණයන් සීමා කළ හැක; නැවත උත්සාහ කරන්න."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "ආයාත කිරීම මඟින් මෙම වෙබ් අඩවියේ අන්තර්ගතය සහ දත්ත සමුදාය ප්‍රතිස්ථාපනය කරන බව තහවුරු කිරීමට කොටුව සලකුණු කරන්න."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "ආයාත කිරීමට සංරක්ෂිතයක් තෝරන්න: එය උඩුගත කරන්න, සබැඳියක් අලවන්න, නැතහොත් ආයාත ෆෝල්ඩරයෙන් එකක් තෝරන්න."
 
@@ -1658,49 +1664,53 @@ msgstr "නොදන්නා මෙවලම."
 msgid "AI agents (MCP)"
 msgstr "AI නියෝජිතයන් (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "MCP (Model Context Protocol) හරහා Claude, Cursor හෝ VS Code වැනි AI සහායකයින්ට ඔබ වෙනුවෙන් මෙම අඩවියේ වැඩ කිරීමට ඉඩ දෙන්න. ඔවුන් WordPress පරිශීලකයෙකු ලෙස පුරනය වන අතර (මෙහි Claude සහ ChatGPT අනුමත කිරීමෙන්, අනෙක් අය යෙදුම් මුරපදයක් සමඟින්) එම පරිශීලකයාට කිරීමට අවසර දී ඇති දේ පමණක් කළ හැකිය."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "MCP (Model Context Protocol) හරහා ඔබ වෙනුවෙන් මෙම අඩවියේ වැඩ කිරීමට Claude, Cursor හෝ VS Code වැනි AI සහායකයින්ට ඉඩ දෙන්න. ඔවුන් යෙදුම් මුරපදයක් සමඟ WordPress පරිශීලකයෙකු ලෙස පුරනය වන අතර එම පරිශීලකයාට කිරීමට අවසර දී ඇති දේ පමණක් කළ හැකිය."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI නියෝජිතයන් සඳහා WordPress 6.9 හෝ ඊට පසු අනුවාදයක් අවශ්‍ය වේ. ඒවා භාවිත කිරීමට WordPress යාවත්කාලීන කරන්න."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI නියෝජිතයින්ට (MCP) ඉඩ දෙන්න"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "අක්‍රියයි: පහත මෙවලම් සහ ඒවායේ REST මාර්ග කිසිසේත්ම ලියාපදිංචි කර නොමැත."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "මෙය අක්‍රිය කර ඇති විට, AI නියෝජිතයින්ට මෙම අඩවියෙහි මෙම ප්ලගිනයේ කිසිදු මෙවලමක් භාවිත කළ නොහැක."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "සම්බන්ධතා ලිපිනය (MCP අන්ත ලක්ෂ්‍යය)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "ඔබගේ පරිශීලකයා සඳහා යෙදුම් මුරපදයක් සාදන්න"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "ඔබගේ පරිශීලක නාමය සහ එම මුරපදය සමඟින් මෙය ඔබගේ AI යෙදුමේ MCP සැකසීම් වෙත එක් කරන්න:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: එම ඇතුළත් කිරීම .vscode/mcp.json හි \"servers\" යටතේ තබන්න, \"mcpServers\" යටතේ නොවේ."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI නියෝජිතයෙකුට මෙහි භාවිතා කළ හැකි මෙවලම් (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "පරිශීලක මාර්ගෝපදේශය: AI නියෝජිතයන් සහ MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "සංවර්ධක ලේඛන: හැකියාවන්, REST සහ MCP"
 
@@ -1910,11 +1920,11 @@ msgstr "Google Drive සම්බන්ධ කර නැත. ගබඩාව ප
 msgid "The storage service did not start the upload."
 msgstr "ගබඩා සේවාව උඩුගත කිරීම ආරම්භ නොකළේය."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "ගබඩා සේවාව කියවිය නොහැකි ප්‍රතිචාරයක් එවා ඇත."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "තාවකාලික උපස්ථ ගොනුවක් කියවිය නොහැකි විය."
 

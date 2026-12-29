@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "%1$d கோப்புகள் %2$s இல் எழுதப்பட்டன"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "காப்புப்பிரதிகள்"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "செயல்பாட்டில் உள்ளது…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "முடிந்தது"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "தோல்வியடைந்தது"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "ரத்து செய்யப்பட்டது"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "ரத்துசெய்"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "மீட்டமை"
@@ -295,369 +295,375 @@ msgid "Saved."
 msgstr "சேமிக்கப்பட்டது."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "தயார்"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "இணைக்கப்படவில்லை"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "இந்த இலக்கை செருகுநிரலிலிருந்து நீக்கவா? அதில் சேமிக்கப்பட்டுள்ள காப்புப் பிரதிகள் நீக்கப்படாது."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "மீட்டமைக்கப்பட்ட தளத்தைப் பார்க்க பக்கத்தை மீண்டும் ஏற்றவும்."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "சேமிப்பகம்"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "இறக்குமதி செய்து இடமாற்றவும்"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "அமைப்புகள்"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "பிரிவுகள்"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Google Drive இணைக்கப்பட்டுள்ளது."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "Google Drive-ஐ இணைக்க முடியவில்லை."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "விவரங்கள்"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "இப்போதே காப்புநகலெடு"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "காப்புப்பிரதிகள் இந்த சேவையகத்திற்கு அல்லாமல், உங்கள் சொந்த சேமிப்பகத்திற்குச் செல்லும். முதலில் <a href=\"%s\">உங்கள் சேமிப்பகத்தை இணைக்கவும்</a>."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "எதை காப்பெடுக்க வேண்டும்"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "கோப்புகள் மற்றும் தரவுத்தளம்"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "தரவுத்தளம் மட்டும்"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "கோப்புகள் மட்டும்"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "குறிப்பு (விருப்பத்தேர்வு)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "அடுத்த பகுதி உருவாக்கப்படுவதற்கு முன் ஒவ்வொரு பகுதியும் உங்கள் சேமிப்பகத்தில் பதிவேற்றப்பட்டு இந்தச் சேவையகத்திலிருந்து அகற்றப்படும், எனவே காப்புப்பிரதி உங்கள் ஹோஸ்டிங்கில் ஒருபோதும் இடத்தை எடுத்துக்கொள்ளாது."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "உங்கள் காப்புப்பிரதிகள்"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "புதுப்பி"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "இந்தக் காப்புப் பிரதியை மீட்டமைக்கவும்"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "கடவுச்சொற்றொடர்"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "இது இந்தத் தளத்தின் கோப்புகளையும் தரவுத்தளத்தையும் காப்பகத்தில் உள்ளவற்றால் மாற்றியமைக்கும் என்பதை நான் புரிந்துகொள்கிறேன். காப்பகத்தில் இல்லாத uploads கோப்புறையில் உள்ள கோப்புகள் நீக்கப்படும் (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS அமைக்கப்பட்டுள்ளது); காப்பகத்தில் இல்லாத பிற கோப்புகள் தக்கவைக்கப்படும்."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "இது இந்த தளத்தின் கோப்புகள் மற்றும் தரவுத்தளத்தை காப்புப் பிரதியின் மூலம் மாற்றியமைக்கும் என்பதை நான் புரிந்துகொள்கிறேன். காப்புப் பிரதியில் இல்லாத கோப்புகள் அப்படியே வைத்திருக்கப்படும்."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "இந்த தளம் எப்போதாவது முடங்கினால், நீங்கள் WordPress இல்லாமலேயே காப்புப்பிரதி-ஐத் திறக்கலாம்: உங்கள் சேமிப்பகம்-லிருந்து காப்புப்பிரதி கோப்புறையை நகலெடுத்து, எந்தக் கணினியிலும் PHP உடன் தனித்த பிரித்தெடுப்பான் %1$s-ஐ இயக்கவும், எடுத்துக்காட்டாக %2$s. இது மறைகுறியாக்கப்பட்ட மற்றும் அதிகரிக்கும் காப்புப்பிரதிகள்-ஐக் கையாள்கிறது."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "சமீபத்திய செயல்பாடு"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "காப்புப்பிரதி"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "மீட்டமை / இறக்குமதி செய்"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s கோப்பு தவிர்க்கப்பட்டது"
 msgstr[1] "%s கோப்புகள் விடுபட்டுள்ளன"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "இந்தக் கோப்புகளைப் படிக்க முடியவில்லை, எனவே அவை இந்த காப்புப் பிரதியில் இல்லை. பொதுவாக அவற்றின் அனுமதிகள் WordPress அவற்றை வாசிப்பதைத் தடுக்கின்றன, அல்லது காப்புப் பிரதி எடுக்கப்படும்போது அவை நீக்கப்பட்டிருக்கலாம். வலை சேவையகத்தால் அவற்றைப் படிக்கக்கூடியதாக மாற்ற உங்கள் ஹோஸ்ட்டிடம் கேட்கவும் (அல்லது உங்கள் கோப்பு நிர்வாகியைப் பயன்படுத்தவும்), பின்னர் மீண்டும் காப்புப் பிரதி எடுக்கவும்."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "மேலும் %s கோப்பு."
 msgstr[1] "மேலும் %s கோப்புகள்."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "இயங்குகிறது"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "உங்கள் சேமிப்பகம்"
 msgstr[1] "உங்கள் சேமிப்பக இலக்குகள்"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "இன்னும் சேமிப்பகம் இல்லை. உங்கள் காப்புப்பிரதிகள் எங்கு செல்ல வேண்டும் என்பதை கீழே தேர்வுசெய்யவும்."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "தயார்"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "இன்னும் சோதிக்கப்படவில்லை"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "இணைக்கப்படவில்லை"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "இணைக்கவும்"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "சோதனை"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "திருத்து"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "நீக்கு"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "சேமிப்பகத்தைச் சேர்"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "காப்புப்பிரதிகள் ஒரு சேமிப்பக இலக்குக்குச் செல்கின்றன. வேறு ஒன்றைப் பயன்படுத்த, மேலே உள்ளதைத் திருத்தவும் அல்லது அகற்றவும்."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "சேமிப்பக வகை"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "பெயர் (உங்களுக்காக)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "வழங்குநர்"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "Cloudflare கணக்கு ஐடி"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "இறுதிப்புள்ளி முகவரி"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "பிராந்தியம்"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "பக்கெட்"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "அணுகல் விசை ஐடி"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "ரகசிய அணுகல் விசை"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "சேமிக்கப்பட்ட விசையை வைத்திருக்க காலியாக விடவும்"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2-க்கு: Cloudflare கட்டுப்பாட்டுப் பலகத்தில் R2-ஐத் திறந்து, ஒரு பக்கெட்டை (bucket) உருவாக்கவும், பின்னர் “Manage R2 API tokens” → அந்த பக்கெட்டிற்கு Object Read & Write அனுமதியுடன் ஒரு டோக்கனை உருவாக்கி, அணுகல் விசை ஐடி (access key id) மற்றும் ரகசியத்தை இங்கே நகலெடுக்கவும்."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Dropbox ஆப் சாவி"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "dropbox.com/developers/apps (Scoped access, App folder) இல் files.content.read, files.content.write மற்றும் files.metadata.read அனுமதிகளுடன் ஒரு செயலியை உருவாக்கி, அதன் App key-ஐ இங்கே நகலெடுக்கவும். சேமிக்கவும், பின்னர் Connect என்பதை அழுத்தவும்."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "OAuth கிளையண்ட் ஐடி"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "OAuth கிளையண்ட் ரகசியம்"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "சேமிக்கப்பட்ட ரகசியத்தை வைத்திருக்க காலியாக விடவும்"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console இல், Google Drive API ஐச் செயல்படுத்தவும், பின்னர் இந்த முகவரியை அங்கீகரிக்கப்பட்ட திசைதிருப்புதல் URI ஆகக் கொண்டு \"Web application\" வகையிலான OAuth கிளையண்டை உருவாக்கவும்:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "சேமிக்கவும், பின்னர் இணை என்பதை அழுத்தவும். இந்தச் செருகுநிரல் தான் உருவாக்கும் கோப்புகளை மட்டுமே பார்க்கும்."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "சேமிப்பகத்திற்குள் உள்ள கோப்புறை (விருப்பத்தேர்வு)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "சேமிப்பகத்தை சேமிக்கவும்"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "மற்றொரு செருகுநிரல் அல்லது ஹோஸ்டிலிருந்து காப்புப்பிரதியை இறக்குமதி செய்யவும்"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate அல்லது .sql dump கொண்டுள்ள WordPress தளத்தின் ஏதேனும் ஒரு zip/tar காப்பகத்தின் காப்புப் பிரதியிலிருந்து ஒரு தளத்தைக் கொண்டு வாருங்கள். உள்ளடக்கம் wp-content-க்குச் செல்லும் மற்றும் தரவுத்தளம் இந்தத் தளத்தின் தரவுத்தளத்தை மாற்றும்; முகவரிகள் தானாகவே இந்தத் தளத்தின் முகவரிகளுக்கு மாற்றப்படும்."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "உங்கள் கணினியிலிருந்து பதிவேற்றவும்"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "காப்புப்பிரதியின் ஒவ்வொரு கோப்பையும் ஒரே நேரத்தில் தேர்ந்தெடுக்கவும் (UpdraftPlus பலவற்றை உருவாக்குகிறது). பெரிய கோப்புகள் சிறிய துண்டுகளாக அனுப்பப்படுகின்றன, எனவே உங்கள் ஹோஸ்ட்டின் பதிவேற்ற வரம்பு பொருந்தாது."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "அல்லது இணைப்புகளிலிருந்து (Google Drive, Dropbox அல்லது ஏதேனும் பதிவிறக்க முகவரி)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "ஒரு வரிக்கு ஒரு இணைப்பு. Google Drive மற்றும் Dropbox ஆகியவற்றிற்கு, கோப்பை \"இணைப்பைக் கொண்ட எவருடனும்\" பகிர்வதுடன் அந்த இணைப்பை ஒட்டவும்; பின்னர் பகிர்வதை மீண்டும் முடக்கவும்."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "அல்லது ஏற்கனவே இந்த சேவையகத்தில் உள்ள ஒரு கோப்பு"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "FTP அல்லது உங்கள் ஹோஸ்ட்டின் கோப்பு மேலாளர் வழியாக காப்பகங்களை %s இல் பதிவேற்றி இந்தப் பக்கத்தை மீண்டும் ஏற்றவும்."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "அல்லது மற்றொரு தளத்திலிருந்து ஒரு வரிசைப்படுத்தல் குறியீடு"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "மற்றொரு தளம் உங்களுக்கு Zinn® Backups பயன்பாட்டுக் குறியீட்டை (deploy code) வழங்கியிருந்தால், அதன் சேமிப்பக விசைகளைப் பகிராமல் அந்த காப்புப்பிரதியை இந்தத் தளத்திற்கு நகலெடுக்க அதை இங்கே ஒட்டவும். ஒரு குறியீடு சில மணிநேரங்களுக்கு மட்டுமே செயல்படும்; அதை கடவுச்சொல் போல பாதுகாப்பாகக் கையாளவும்."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "கடவுச்சொற்றொடர் (அந்தக் காப்புப்பிரதி மறைகுறியாக்கப்பட்டிருந்தால் மட்டுமே)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "இறக்குமதி செய்"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "இறக்குமதி இந்த தளத்தின் உள்ளடக்கம் மற்றும் தரவுத்தளத்தை மாற்றியமைக்கிறது என்பதை நான் புரிந்துகொள்கிறேன். அதன் பிறகு, இறக்குமதி செய்யப்பட்ட தளத்தின் கணக்கைக் கொண்டு உள்நுழையவும்."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® ஹோஸ்டிங்கிற்கு மாறுகிறீர்களா?"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® உங்கள் பழைய ஹோஸ்டிலிருந்து உங்கள் தளத்தை உங்களுக்காக நகர்த்த முடியும். உங்கள் பழைய ஹோஸ்ட் உங்களுக்கு FTP, SSH அல்லது கட்டுப்பாட்டுப் பலக அணுகலை வழங்கவில்லை என்றால், பழைய தளத்தில் Zinn® Migrate-ஐ நிறுவுங்கள்; இது நீங்கள் இங்கு இறக்குமதி செய்யக்கூடிய அல்லது Zinn®-இடம் ஒப்படைக்கக்கூடிய ஒரு காப்பகத்தை உருவாக்குகிறது."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "காப்புப்பிரதியில் என்ன அடங்கும்"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPress-இன் சொந்தக் கோப்புகளை (wp-admin, wp-includes) சேர்க்கவும். வழக்கமாகத் தேவையில்லை: WordPress-ஐ எப்போதும் மீண்டும் நிறுவ முடியும்."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "இந்தக் கோப்புறைகள் அல்லது கோப்புகளையும் தவிர்க்கவும் (ஒரு வரிக்கு ஒன்று, WordPress கோப்புறைக்கு தொடர்புடையதாக)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "எப்போதும் தவிர்க்கப்படுபவை: தற்காலிக நினைவகங்கள் (caches), புதுப்பித்தல் தற்காலிக இடம் மற்றும் பிற காப்புநகல் செருகுநிரல்களின் சொந்த காப்பகக் கோப்புறைகள்:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "ஒவ்வொரு பகுதியின் அளவு (MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "செருகுநிரல் முடக்கப்பட்டிருக்கும்போதும் காப்புப்பிரதிகளைத் தொடர்ந்து இயக்கவும்"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "நீங்கள் இயக்கும் வரை முடக்கப்பட்டிருக்கும். இந்தச் செருகுநிரல் முடக்கப்பட்டிருந்தாலும் அல்லது மீட்டமைக்கப்பட்ட தரவுத்தளம் இதை இனி செயலில் உள்ளதாகப் பட்டியலிடாவிட்டாலும், காப்புப்பிரதிகள், மீட்டமைப்புகள் மற்றும் WP-CLI கட்டளைகளைத் தொடர்ந்து இயங்கச் செய்யும். இது must-use செருகுநிரல்கள் கோப்புறையில் நீங்கள் நகலெடுக்கும் ஒரு சிறிய ஏற்றியைப் பயன்படுத்துகிறது."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "லோடர் இன்னும் சரியான இடத்தில் இல்லை. Zinn® Backups கட்டாயப் பயன்பாட்டுச் செருகுநிரல்கள் (must-use plugins) கோப்புறைக்குள் தானாகவே எழுதுவதில்லை: கீழே உள்ள குறியீட்டை இந்தப் பாதையில் உள்ள ஒரு புதிய கோப்பில் நகலெடுக்கவும் (WP-CLI இதை இவ்வாறு அச்சிடுகிறது: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "அமைப்புகளைச் சேமிக்கவும்"
 
@@ -766,11 +772,11 @@ msgid_plural "%s files were left out because they could not be read; see Details
 msgstr[0] "%s கோப்பைப் படிக்க முடியாததால் அது தவிர்க்கப்பட்டது; விவரங்களைப் பார்க்கவும்."
 msgstr[1] "%s கோப்புகளைப் படிக்க முடியாததால் அவை தவிர்க்கப்பட்டன; விவரங்களைப் பார்க்கவும்."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "ஏற்கனவே பதிவேற்றப்பட்ட சில பகுதிகளை உங்கள் சேமிப்பகத்திலிருந்து நீக்க முடியவில்லை; அவை முழுமையற்ற காப்பகக் கோப்புறையில் உள்ளன மற்றும் மீட்டெடுப்பிற்கு எப்போதும் வழங்கப்படாது."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "காப்பகப்படுத்துதல் இயங்கிக்கொண்டிருந்தபோது சேமிப்பக இலக்கு நீக்கப்பட்டது."
 
@@ -789,7 +795,7 @@ msgstr "Later அதிகரிக்கும் காப்புப்ப�
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "அந்த ஐடியுடன் இலக்கு எதுவும் இல்லை. பார்க்க: wp zinn-backups destination list"
 
@@ -901,16 +907,16 @@ msgstr "அந்த வரிசைப்படுத்தல் குறி�
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "வரிசைப்படுத்தல் குறியீட்டின் காலாவதி முடிந்தது. மற்றொரு தளத்தில் புதிய குறியீட்டை உருவாக்கவும்."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "சேவையகம் பகுதி பதிவிறக்கங்களை ஏற்றுக்கொள்வதை நிறுத்திவிட்டது. இறக்குமதியை மீண்டும் தொடங்கவும்."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "இணைப்பு கோப்பிற்குப் பதிலாக வலைப்பக்கத்தைத் திறந்தது. Google Drive மற்றும் Dropbox-க்கு, கோப்பை \"இணைப்பைக் கொண்டுள்ள எவருடனும்\" பகிர்ந்து, அந்த இணைப்பை ஒட்டவும்."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "இணைப்பு HTTP %d உடன் பதிலளித்தது."
@@ -1012,59 +1018,59 @@ msgstr "இது பின்னணியில் இயங்குவதை 
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "மீட்டமைப்பானது இந்தத் தளத்தின் கோப்புகளையும் தரவுத்தளத்தையும் மாற்றியமைக்கும் என்பதை உறுதிப்படுத்த பெட்டியைத் தேர்வுசெய்யவும்."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "முதலில் சேருமிடத்தைச் சேமிக்கவும்."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "இணைக்கப்பட்டது: ஒரு சோதனை கோப்பு எழுதப்பட்டு நீக்கப்பட்டது."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "முதலில் உங்கள் Dropbox செயலியின் செயலி சாவியை உள்ளிடவும் (படிவத்தின் அருகிலுள்ள படிகளைப் பார்க்கவும்)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "இந்த வகை சேமிப்பகம் உள்நுழையாது."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "உள்நுழைவு காலாவதியானது. மீண்டும் இணை என்பதை அழுத்தவும்."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Dropbox இணைக்கப்பட்டுள்ளது."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "அமைப்புகள் சேமிக்கப்பட்டன. பின்னணி ஏற்றி: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "அமைப்புகள் சேமிக்கப்பட்டன."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "மற்றொரு காப்புப்பிரதி, மீட்டமைத்தல் அல்லது இறக்குமதி செயல்பாட்டில் உள்ளது. அது முடியும் வரை காத்திருக்கவும், அல்லது அதை ரத்துசெய்யவும்."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "பதிவேற்றம் சரியாகத் தொடங்கவில்லை. மீண்டும் தொடங்கவும்."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "துண்டு வரவில்லை. உங்கள் சேவையகம் பதிவேற்ற அளவுகளைக் கட்டுப்படுத்தக்கூடும்; மீண்டும் முயற்சிக்கவும்."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "இறக்குமதியானது இந்தத் தளத்தின் உள்ளடக்கம் மற்றும் தரவுத்தளத்தை மாற்றியமைக்கும் என்பதை உறுதிப்படுத்த பெட்டியைத் தேர்வுசெய்யவும்."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "இறக்குமதி செய்ய காப்பகத்தைத் தேர்வுசெய்யவும்: அதைப் பதிவேற்றவும், இணைப்பை ஒட்டவும், அல்லது இறக்குமதி கோப்புறையிலிருந்து ஒன்றைத் தேர்ந்தெடுக்கவும்."
 
@@ -1658,49 +1664,53 @@ msgstr "தெரியாத கருவி."
 msgid "AI agents (MCP)"
 msgstr "AI முகவர்கள் (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "MCP (Model Context Protocol) வழியாக Claude, Cursor அல்லது VS Code போன்ற AI உதவியாளர்கள் உங்களுக்காக இந்த தளத்தில் பணிபுரிய அனுமதியுங்கள். அவர்கள் ஒரு WordPress பயனராக உள்நுழைகிறார்கள் (இங்கே Claude மற்றும் ChatGPT-ஐ அங்கீகரிப்பதன் மூலமும், மற்றவை பயன்பாட்டுக் கடவுச்சொல் மூலமும்) மேலும் அந்தப் பயனருக்கு என்ன செய்ய அனுமதி உள்ளதோ அதை மட்டுமே செய்ய முடியும்."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "MCP (Model Context Protocol) வழியாக உங்களுக்காக Claude, Cursor அல்லது VS Code போன்ற AI உதவியாளர்களை இந்த தளத்தில் பணிபுரிய அனுமதியுங்கள். அவர்கள் பயன்பாட்டுக் கடவுச்சொல் மூலம் WordPress பயனராக உள்நுழைந்து, அந்தப் பயனருக்கு அனுமதிக்கப்பட்டதை மட்டுமே செய்ய முடியும்."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI முகவர்களுக்கு WordPress 6.9 அல்லது அதற்குப் பிந்தைய பதிப்பு தேவைப்படுகிறது. அவற்றைப் பயன்படுத்த WordPress-ஐப் புதுப்பிக்கவும்."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI முகவர்களை (MCP) அனுமதிக்கவும்"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "முடக்கப்பட்டது: கீழே உள்ள கருவிகள் மற்றும் அவற்றின் REST வழிகள் பதிவு செய்யப்படவில்லை."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "இது முடக்கப்பட்டிருக்கும்போது, ​​AI முகவர்கள் இந்த தளத்தில் இந்த செருகுநிரலின் எந்தவொரு கருவியையும் பயன்படுத்த முடியாது."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "இணைப்பு முகவரி (MCP இறுதிப்புள்ளி)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "உங்கள் பயனருக்கு ஒரு பயன்பாட்டுக் கடவுச்சொல்லை உருவாக்கவும்"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "உங்கள் பயனர்பெயர் மற்றும் அந்த கடவுச்சொல்லுடன் இதை உங்கள் AI செயலியின் MCP அமைப்புகளில் சேர்க்கவும்:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: அதே உள்ளீட்டை .vscode/mcp.json இல் \"mcpServers\" இன் கீழ் இல்லாமல், \"servers\" இன் கீழ் வைக்கவும்."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "ஒரு AI முகவர் இங்கே பயன்படுத்தக்கூடிய கருவிகள் (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "பயனர் வழிகாட்டி: AI முகவர்கள் மற்றும் MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "டெவலப்பர் ஆவணங்கள்: திறன்கள், REST மற்றும் MCP"
 
@@ -1910,11 +1920,11 @@ msgstr "Google Drive இணைக்கப்படவில்லை. சேம
 msgid "The storage service did not start the upload."
 msgstr "சேமிப்பக சேவை பதிவேற்றத்தைத் தொடங்கவில்லை."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "சேமிப்பக சேவை படிக்க முடியாத பதிலை அனுப்பியுள்ளது."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "ஒரு தற்காலிக காப்பு நகல் கோப்பைப் படிக்க முடியவில்லை."
 

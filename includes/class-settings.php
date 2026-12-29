@@ -210,6 +210,29 @@ final class Settings {
 	}
 
 	/**
+	 * Remember whether the last real contact with a destination worked. Saving a destination
+	 * again drops the note: it belongs to the details it was measured with.
+	 *
+	 * @param string $id    Destination id.
+	 * @param string $error What went wrong; '' when it worked.
+	 * @return void
+	 */
+	public static function note_check( string $id, string $error ): void {
+		$all = self::all();
+		foreach ( $all['destinations'] as $index => $row ) {
+			if ( ( $row['id'] ?? '' ) === $id ) {
+				$all['destinations'][ $index ]['checked'] = array(
+					'ok'    => '' === $error,
+					'error' => $error,
+					'at'    => time(),
+				);
+				update_option( self::OPTION, $all, false );
+				return;
+			}
+		}
+	}
+
+	/**
 	 * Set or remove one connection key of a destination ({@see Connection_Keys}).
 	 *
 	 * @param string      $id     Destination id.

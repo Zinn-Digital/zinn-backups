@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "%1$d archivos escritos en %2$s"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Copias de seguridad"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "Procesando…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "Terminado"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "Fallido"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "Cancelado"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "Cancelar"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "Restaurar"
@@ -295,127 +295,137 @@ msgid "Saved."
 msgstr "Guardado."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "Listo"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "No conectado"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "¿Eliminar este destino del plugin? Las copias de seguridad almacenadas en él no se eliminarán."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "Recarga la página para ver el sitio restaurado."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "Almacenamiento"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "Importar y migrar"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "Ajustes"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "Secciones"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Google Drive está conectado."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "No se pudo conectar Google Drive."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "Detalles"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "Hacer copia de seguridad ahora"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "Las copias de seguridad van a tu propio almacenamiento, no a este servidor. Primero <a href=\"%s\">conecta tu almacenamiento</a>."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "Qué respaldar"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "Archivos y base de datos"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "Solo base de datos"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "Solo archivos"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "Nota (opcional)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "Cada parte se sube a tu almacenamiento y se elimina de este servidor antes de que se cree la siguiente, por lo que la copia de seguridad nunca ocupa espacio en tu alojamiento."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "Tus copias de seguridad"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "Actualizar"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "Restaurar esta copia de seguridad"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "Frase de contraseña"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "Entiendo que esto sustituye los archivos y la base de datos de este sitio por los de la copia de seguridad. Los archivos de la carpeta uploads que no estén en la copia de seguridad se ELIMINAN (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS está activado); el resto de archivos que no estén en la copia de seguridad se conservan."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Entiendo que esto sustituye los archivos y la base de datos de este sitio por los de la copia de seguridad. Se conservan los archivos que no están en la copia de seguridad."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "Si este sitio alguna vez deja de funcionar, aún puedes abrir una copia de seguridad sin WordPress: copia la carpeta de la copia de seguridad de tu almacenamiento y ejecuta el extractor independiente %1$s con PHP en cualquier ordenador, por ejemplo %2$s. Admite copias de seguridad cifradas e incrementales."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "Actividad reciente"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Copia de seguridad"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "Restaurar / importar"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
@@ -423,12 +433,12 @@ msgstr[0] "%s archivo omitido"
 msgstr[1] "%s archivos omitidos"
 msgstr[2] "%s archivos omitidos"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "No se pudieron leer estos archivos, por lo que no están en esta copia de seguridad. Por lo general, sus permisos impiden que WordPress los lea, o se eliminaron mientras se ejecutaba la copia de seguridad. Pide a tu proveedor de alojamiento (o usa tu administrador de archivos) que permita al servidor web leerlos y, a continuación, vuelve a hacer la copia de seguridad."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
@@ -436,231 +446,227 @@ msgstr[0] "Y %s archivo más."
 msgstr[1] "Y %s archivos más."
 msgstr[2] "Y %s archivos más."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "En ejecución"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Tu almacenamiento"
 msgstr[1] "Tus destinos de almacenamiento"
 msgstr[2] "Tus destinos de almacenamiento"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Aún no hay almacenamiento. Elige abajo dónde van tus copias de seguridad."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "Listo"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "Aún no probado"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "No conectado"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "Conectar"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "Probar"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "Editar"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "Eliminar"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "Añadir almacenamiento"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Las copias de seguridad van a un único destino de almacenamiento. Para usar uno diferente, edita o elimina el anterior."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "Tipo de almacenamiento"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "Nombre (para ti)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "Proveedor"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "ID de cuenta de Cloudflare"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "Dirección del extremo"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "Región"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "Bucket"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "ID de clave de acceso"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "Clave de acceso secreta"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "Déjalo vacío para conservar la clave guardada"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Para Cloudflare R2: en el panel de control de Cloudflare, abre R2, crea un bucket, luego ve a «Manage R2 API tokens» → crea un token con permisos de Object Read & Write para ese bucket y copia aquí el access key id y el secret."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Clave de la app de Dropbox"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Crea una aplicación en dropbox.com/developers/apps (Scoped access, App folder) con los permisos files.content.read, files.content.write y files.metadata.read, y copia su App key aquí. Guarda y luego pulsa Connect."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "ID de cliente OAuth"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "Secreto de cliente de OAuth"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "Déjalo vacío para conservar el secreto guardado"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "En Google Cloud Console, activa la Google Drive API y, a continuación, crea un cliente de OAuth de tipo «Web application» con esta dirección como URI de redireccionamiento autorizado:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Guarda y luego pulsa Conectar. El plugin solo ve los archivos que crea."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "Carpeta dentro del almacenamiento (opcional)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "Ahorra almacenamiento"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "Importa una copia de seguridad desde otro plugin o alojamiento"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Importa un sitio desde una copia de seguridad creada por UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate o cualquier archivo zip/tar de un sitio de WordPress con su volcado .sql. El contenido va a wp-content y la base de datos reemplaza la de este sitio; las direcciones se cambian automáticamente a las de este sitio."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "Subir desde tu ordenador"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Elige todos los archivos de la copia de seguridad a la vez (UpdraftPlus crea varios). Los archivos grandes se envían en partes pequeñas, por lo que el límite de subida de tu alojamiento no se aplica."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "O desde enlaces (Google Drive, Dropbox o cualquier dirección de descarga)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Un enlace por línea. Para Google Drive y Dropbox, comparte el archivo con «cualquiera que tenga el enlace» y pega ese enlace; desactiva el uso compartido después."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "O un archivo que ya esté en este servidor"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Sube los archivos por FTP o mediante el administrador de archivos de tu alojamiento a %s y recarga esta página."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "O un código de despliegue de otro sitio"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Si otro sitio te dio un código de despliegue de Zinn® Backups, pégalo aquí para copiar esa copia de seguridad en este sitio sin compartir sus claves de almacenamiento. Un código funciona durante unas horas; trátalo como una contraseña."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Frase de contraseña (solo si esa copia de seguridad está cifrada)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "Importar"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Entiendo que la importación reemplaza el contenido y la base de datos de este sitio. Después, inicia sesión con una cuenta del sitio importado."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "¿Te vas a mudar al alojamiento web de Zinn®?"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® puede migrar tu sitio desde tu antiguo proveedor por ti. Si tu antiguo proveedor no te ofrece acceso por FTP, SSH o panel de control, instala Zinn® Migrate en el sitio antiguo; creará un único archivo que puedes importar aquí o entregar a Zinn®."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "Qué incluye una copia de seguridad"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Incluye los archivos propios de WordPress (wp-admin, wp-includes). Normalmente no es necesario: WordPress siempre se puede reinstalar."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Excluye también estas carpetas o archivos (uno por línea, relativo a la carpeta de WordPress)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Siempre excluidos: cachés, espacio temporal de actualizaciones y las carpetas de archivo de otros plugins de copia de seguridad:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "Tamaño de cada parte (MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Seguir haciendo copias de seguridad cuando el plugin esté desactivado"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Desactivado a menos que lo actives. Mantiene las copias de seguridad, las restauraciones y los comandos de WP-CLI en ejecución si este plugin está desactivado, o si una base de datos restaurada ya no lo incluye como activo. Utiliza un pequeño cargador que copias en la carpeta de plugins imprescindibles (must-use)."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "El cargador aún no está en su lugar. Zinn® Backups no escribe por sí mismo en la carpeta de plugins indispensables: copia el siguiente código en un nuevo archivo en esta ruta (WP-CLI lo imprime con: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "Guardar ajustes"
 
@@ -773,11 +779,11 @@ msgstr[0] "Se omitió el archivo %s porque no se pudo leer; consulta Detalles."
 msgstr[1] "Se omitieron %s archivos porque no se pudieron leer; consulta Detalles."
 msgstr[2] "Se omitieron %s archivos porque no se pudieron leer; consulta Detalles."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "Algunas partes ya subidas no se pudieron eliminar de tu almacenamiento; están en una carpeta de copia de seguridad incompleta y nunca se ofrecerán para restaurar."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "Se eliminó un destino de almacenamiento mientras se ejecutaba la copia de seguridad."
 
@@ -796,7 +802,7 @@ msgstr "Las copias de seguridad incrementales Later se basan en esta. Elimina es
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "No hay ningún destino con ese ID. Consulta: wp zinn-backups destination list"
 
@@ -908,16 +914,16 @@ msgstr "Ese código de despliegue no apunta a una copia de seguridad de Zinn® B
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "El código de despliegue ha caducado. Crea un código nuevo en el otro sitio."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "El servidor ha dejado de admitir descargas parciales. Vuelve a iniciar la importación."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "El enlace ha abierto una página web en lugar de un archivo. Para Google Drive y Dropbox, comparte el archivo con «cualquiera que tenga el enlace» y pega ese enlace."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "El enlace respondió con HTTP %d."
@@ -1019,59 +1025,59 @@ msgstr "Detén su ejecución en segundo plano"
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Marca la casilla para confirmar que la restauración sustituye los archivos y la base de datos de este sitio."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "Guarda el destino primero."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "Conectado: se ha escrito y eliminado un archivo de prueba."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Introduce primero la clave de la app de tu aplicación de Dropbox (consulta los pasos junto al formulario)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "Este tipo de almacenamiento no inicia sesión."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "La sesión ha caducado. Pulsa Conectar de nuevo."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Dropbox está conectado."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Ajustes guardados. El cargador en segundo plano: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "Ajustes guardados."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Se está ejecutando otra copia de seguridad, restauración o importación. Espera a que termine o cancela el proceso."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "La subida no se ha iniciado correctamente. Empieza de nuevo."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "El fragmento no llegó. Es posible que tu servidor límite el tamaño de las subidas; inténtalo de nuevo."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Marca la casilla para confirmar que la importación sustituye el contenido y la base de datos de este sitio."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Elige un archivo para importar: súbelo, pega un enlace o elige uno de la carpeta de importación."
 
@@ -1666,49 +1672,53 @@ msgstr "Herramienta desconocida."
 msgid "AI agents (MCP)"
 msgstr "Agentes de IA (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Permite que asistentes de IA como Claude, Cursor o VS Code trabajen en este sitio por ti a través de MCP (Model Context Protocol). Inician sesión como usuario de WordPress (Claude y ChatGPT aprobándolos aquí, otros con una contraseña de aplicación) y solo pueden hacer lo que ese usuario tiene permitido hacer."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Permite que asistentes de IA como Claude, Cursor o VS Code trabajen en este sitio para ti a través de MCP (Model Context Protocol). Inician sesión como usuario de WordPress con una contraseña de aplicación y solo pueden hacer lo que ese usuario tiene permitido."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Los agentes de IA necesitan WordPress 6.9 o posterior. Actualiza WordPress para usarlos."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "Permitir agentes de IA (MCP)"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "Desactivado: las herramientas siguientes y sus rutas REST no están registradas en absoluto."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "Cuando esto está desactivado, los agentes de IA no pueden usar ninguna herramienta de este plugin en este sitio."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "Dirección de conexión (extremo MCP)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "Crea una contraseña de aplicación para tu usuario"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Añade esto a la configuración de MCP de tu aplicación de AI, con tu nombre de usuario y esa contraseña:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: pon la misma entrada en «servers» en .vscode/mcp.json, no en «mcpServers»."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Herramientas que un agente de IA puede usar aquí (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "Guía de usuario: agentes de IA y MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Documentación para desarrolladores: capacidades, REST y MCP"
 
@@ -1918,11 +1928,11 @@ msgstr "Google Drive no está conectado. Conéctalo de nuevo en la pestaña Alma
 msgid "The storage service did not start the upload."
 msgstr "El servicio de almacenamiento no inició la subida."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "El servicio de almacenamiento envió una respuesta que no se pudo leer."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "No se pudo leer un archivo de copia de seguridad temporal."
 

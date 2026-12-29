@@ -385,6 +385,16 @@ final class Plugin {
 				list( $record, $secrets ) = Destinations::from_input( $input );
 				$saved                    = Settings::put_destination( $record, $secrets );
 				Catalog::flush();
+				// Saved is not reached: ask the storage now, so the screen never says "Ready" about
+				// one that does not answer. The details stay saved either way; the row says why.
+				if ( Destinations::is_ready( $saved ) ) {
+					try {
+						Destinations::check( $saved );
+					} catch ( \Throwable $e ) {
+						unset( $e ); // Kept with the destination, shown in its row.
+					}
+					$saved = Settings::destination( (string) $saved['id'] ) ?? $saved;
+				}
 				return array(
 					'destination' => Admin::public_destination( $saved ),
 				);
@@ -420,7 +430,7 @@ final class Plugin {
 				if ( null === $record ) {
 					throw new \InvalidArgumentException( esc_html__( 'Save the destination first.', 'zinn-backups' ) );
 				}
-				Destinations::client( $record )->test();
+				Destinations::check( $record );
 				return array( 'message' => __( 'Connected: a test file was written and removed.', 'zinn-backups' ) );
 			}
 		);
@@ -488,7 +498,7 @@ final class Plugin {
 				$tokens = Dropbox::exchange_code( Destinations::dropbox_key( (array) $record['config'] ), self::post( 'code' ), (string) $pending['verifier'] );
 				Settings::merge_secrets( (string) $record['id'], $tokens );
 				delete_transient( 'zinn_backups_oauth_' . get_current_user_id() );
-				Destinations::client( (array) Settings::destination( (string) $record['id'] ) )->test();
+				Destinations::check( (array) Settings::destination( (string) $record['id'] ) );
 				return array( 'message' => __( 'Dropbox is connected.', 'zinn-backups' ) );
 			}
 		);

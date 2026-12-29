@@ -127,6 +127,8 @@ final class Admin {
 					'uploading'     => __( 'Uploading %1$s: %2$s%%', 'zinn-backups' ),
 					'pasteCode'     => __( 'Sign in to Dropbox in the window that opened, then paste the code Dropbox shows you:', 'zinn-backups' ),
 					'saved'         => __( 'Saved.', 'zinn-backups' ),
+					'ready'         => __( 'Ready', 'zinn-backups' ),
+					'notConnected'  => __( 'Not connected', 'zinn-backups' ),
 					'removeDest'    => __( 'Remove this destination from the plugin? The backups stored in it are not deleted.', 'zinn-backups' ),
 					'reload'        => __( 'Reload the page to see the restored site.', 'zinn-backups' ),
 				),
@@ -158,7 +160,7 @@ final class Admin {
 			'type'        => (string) $record['type'],
 			'label'       => (string) $record['label'],
 			'config'      => (array) $record['config'],
-			'ready'       => Destinations::is_ready( $record ),
+			'ready'       => Destinations::is_working( $record ),
 			'has_secret'  => '' !== ( $secrets['access_secret'] ?? $secrets['client_secret'] ?? '' ),
 			'needs_login' => in_array( $record['type'], array( 'dropbox', 'gdrive' ), true ),
 		);
@@ -421,16 +423,25 @@ final class Admin {
 		echo '<ul class="zb-destinations">';
 		foreach ( $records as $record ) {
 			$public = self::public_destination( $record );
+			$state  = Destinations::state( $record );
 			printf(
-				'<li class="zb-destination" data-destination="%1$s"><strong>%2$s</strong> <span class="zb-badge zb-badge--%3$s">%4$s</span> <span class="zb-dest-actions">%5$s<button type="button" class="button zb-test">%6$s</button> <button type="button" class="button zb-edit">%7$s</button> <button type="button" class="button-link zb-remove">%8$s</button></span> <span class="zb-dest-result" role="status"></span></li>',
+				'<li class="zb-destination" data-destination="%1$s"><strong>%2$s</strong> <span class="zb-badge zb-badge--%3$s">%4$s</span> <span class="zb-dest-actions">%5$s<button type="button" class="button zb-test">%6$s</button> <button type="button" class="button zb-edit">%7$s</button> <button type="button" class="button-link zb-remove">%8$s</button></span> <span class="zb-dest-result%9$s" role="status">%10$s</span></li>',
 				esc_attr( (string) wp_json_encode( $public ) ),
 				esc_html( (string) $record['label'] ),
-				$public['ready'] ? 'ok' : 'warn',
-				esc_html( $public['ready'] ? __( 'Ready', 'zinn-backups' ) : __( 'Not connected', 'zinn-backups' ) ),
+				'ok' === $state ? 'ok' : 'warn',
+				esc_html(
+					match ( $state ) {
+						'ok'       => __( 'Ready', 'zinn-backups' ),
+						'untested' => __( 'Not tested yet', 'zinn-backups' ),
+						default    => __( 'Not connected', 'zinn-backups' ),
+					}
+				),
 				$public['needs_login'] ? '<button type="button" class="button zb-connect">' . esc_html__( 'Connect', 'zinn-backups' ) . '</button> ' : '',
 				esc_html__( 'Test', 'zinn-backups' ),
 				esc_html__( 'Edit', 'zinn-backups' ),
-				esc_html__( 'Remove', 'zinn-backups' )
+				esc_html__( 'Remove', 'zinn-backups' ),
+				'failed' === $state ? ' zb-error' : '',
+				'failed' === $state ? esc_html( (string) $record['checked']['error'] ) : ''
 			);
 		}
 		echo '</ul></section>';

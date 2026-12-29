@@ -269,7 +269,7 @@ final class Abilities {
 				'kind'    => (string) ( $types[ $type ] ?? $type ),
 				'label'   => (string) ( $record['label'] ?? '' ),
 				'enabled' => ! empty( $record['enabled'] ),
-				'ready'   => Destinations::is_ready( $record ),
+				'ready'   => Destinations::is_working( $record ),
 			);
 		}
 		return array(

@@ -363,6 +363,7 @@
 				}
 			} );
 			fields.type = destForm.type.value;
+			say( $( '.zb-form-result', destForm ), t.working, true );
 			try {
 				await post( 'save_destination', { destination: fields } );
 				say( $( '.zb-form-result', destForm ), t.saved, true );
@@ -377,11 +378,16 @@
 		const dest = JSON.parse( row.dataset.destination );
 		const result = $( '.zb-dest-result', row );
 		$( '.zb-test', row ).addEventListener( 'click', async () => {
+			const mark = $( '.zb-badge', row );
 			say( result, t.working, true );
 			try {
 				say( result, ( await post( 'test_destination', { id: dest.id } ) ).message, true );
+				mark.textContent = t.ready;
+				mark.className = 'zb-badge zb-badge--ok';
 			} catch ( e ) {
 				say( result, e.message, false );
+				mark.textContent = t.notConnected;
+				mark.className = 'zb-badge zb-badge--warn';
 			}
 		} );
 		$( '.zb-remove', row ).addEventListener( 'click', async () => {

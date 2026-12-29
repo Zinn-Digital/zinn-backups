@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "%1$d mga file ang naisulat sa %2$s"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Mga Backup"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "Gumagana…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "Tapos na"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "Nabigo"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "Kinansela"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "Kanselahin"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "Ibalik"
@@ -295,369 +295,375 @@ msgid "Saved."
 msgstr "Nai-save na."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "Handa"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "Hindi nakakonekta"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "Alisin ang destinasyong ito mula sa plugin? Hindi tatanggalin ang mga backup na nakaimbak dito."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "I-reload ang pahina upang makita ang naibalik na site."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "Storage"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "Mag-import at mag-migrate"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "Mga Setting"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "Mga Seksiyon"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Nakakonekta ang Google Drive."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "Hindi maikonekta ang Google Drive."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "Mga Detalye"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "Mag-backup ngayon"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "Pumupunta ang mga backup sa sarili mong storage, hindi sa server na ito. <a href=\"%s\">Ikonekta muna ang iyong storage</a>."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "Kung ano ang iba-backup"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "Mga file at database"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "Database lamang"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "Mga file lamang"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "Paalala (opsyonal)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "Ina-upload ang bawat bahagi sa iyong storage at inaalis mula sa server na ito bago gawin ang susunod, kaya hindi kailanman kumukuha ng espasyo ang backup sa iyong hosting."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "Ang iyong mga backup"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "I-refresh"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "Ibalik ang backup na ito"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "Passphrase"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "Nauunawaan ko na pinapalitan nito ang mga file at database ng site na ito ng mga nasa backup. Ang mga file sa folder ng uploads na wala sa backup ay BUBURAHIN (nakatakda ang ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS); ang iba pang mga file na wala sa backup ay pananatilihin."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Nauunawaan ko na pinapalitan nito ang mga file at database ng site na ito ng mga nasa backup. Pananatilihin ang mga file na wala sa backup."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "Kung magka-down man ang site na ito, maaari ka pa ring magbukas ng backup nang walang WordPress: kopyahin ang folder ng backup mula sa iyong storage at patakbuhin ang standalone extractor na %1$s gamit ang PHP sa anumang computer, halimbawa %2$s. Pinapangasiwaan nito ang mga naka-encrypt at incremental na mga Backup."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "Kamakailang aktibidad"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Backup"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "Ibalik / i-import"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s file ang hindi isinama"
 msgstr[1] "%s (na) file ang hindi isinama"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Hindi mabasa ang mga file na ito, kaya wala ang mga ito sa backup na ito. Karaniwang pinipigilan ng kanilang mga pahintulot ang WordPress na basahin ang mga ito, o kaya ay nabura ang mga ito habang tumatakbo ang backup. Hilingin sa iyong host (o gamitin ang iyong file manager) na gawing nababasa ang mga ito ng web server, pagkatapos ay mag-backup muli."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "At %s pang file."
 msgstr[1] "At %s pang mga file."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "Tumatakbo"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Ang iyong storage"
 msgstr[1] "Iyong mga destinasyon ng storage"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Wala pang storage. Piliin sa ibaba kung saan mapupunta ang mga backup mo."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "Handa"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "Hindi pa nasusubukan"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "Hindi nakakonekta"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "Ikonekta"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "Subukan"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "I-edit"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "Alisin"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "Magdagdag ng storage"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Napupunta ang mga backup sa iisang imbakan. Para gumamit ng iba, i-edit o alisin ang nasa itaas."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "Uri ng storage"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "Pangalan (para sa iyo)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "Provider"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "ID ng Cloudflare account"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "Address ng endpoint"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "Rehiyon"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "Bucket"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "ID ng access key"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "Lihim na access key"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "Iwanang blangko upang panatilihin ang naka-save na key"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Para sa Cloudflare R2: sa Cloudflare dashboard, buksan ang R2, gumawa ng bucket, pagkatapos ay “Manage R2 API tokens” → gumawa ng token na may Object Read & Write para sa bucket na iyon, at kopyahin ang access key id at secret dito."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Key ng Dropbox app"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Gumawa ng app sa dropbox.com/developers/apps (Scoped access, App folder) na may mga pahintulot na files.content.read, files.content.write, at files.metadata.read, at kopyahin ang App key nito rito. I-save, pagkatapos ay pindutin ang Connect."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "OAuth client ID"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "Lihim ng client ng OAuth"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "Iwanang blangko upang panatilihin ang naka-save na lihim"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Sa Google Cloud Console, i-enable ang Google Drive API, pagkatapos ay gumawa ng OAuth client na may uri na \"Web application\" gamit ang address na ito bilang awtorisadong redirect URI:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "I-save, pagkatapos ay pindutin ang Ikonekta. Nakikita lang ng plugin ang mga file na nililikha nito."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "Folder sa loob ng storage (opsyonal)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "Magtipid ng storage"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "Mag-import ng backup mula sa ibang plugin o host"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Mag-import ng site mula sa isang backup na ginawa ng UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, o anumang zip/tar archive ng isang WordPress site kasama ang .sql dump nito. Mapupunta ang nilalaman sa wp-content at papalitan ng database ang sa site na ito; awtomatikong papalitan ang mga address upang itugma sa site na ito."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "Mag-upload mula sa iyong computer"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Piliin ang bawat file ng backup nang sabay-sabay (gumagawa ang UpdraftPlus ng ilan). Ipinapadala ang malalaking file sa maliliit na piraso, kaya hindi nalalapat ang limitasyon sa pag-upload ng iyong host."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "O mula sa mga link (Google Drive, Dropbox, o anumang download address)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Isang link bawat linya. Para sa Google Drive at Dropbox, ibahagi ang file sa \"sinumang may link\" at i-paste ang link na iyon; i-off muli ang pagbabahagi pagkatapos."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "O isang file na nasa server na ito"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Mag-upload ng mga archive sa pamamagitan ng FTP o file manager ng iyong host sa %s at i-reload ang pahinang ito."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "O isang deploy code mula sa ibang site"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Kung binigyan ka ng isa pang site ng Zinn® Backups deploy code, i-paste ito rito upang kopyahin ang backup na iyon sa site na ito nang hindi ibinabahagi ang mga storage key nito. Gumagana ang code sa loob ng ilang oras; ituring ito tulad ng isang password."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Passphrase (kung naka-encrypt lang ang backup na iyon)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "Mag-import"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Naiintindihan ko na papalitan ng pag-import ang nilalaman at database ng site na ito. Pagkatapos nito, mag-sign in gamit ang isang account mula sa na-import na site."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "Lumilipat sa hosting ng Zinn®?"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Maaaring ilipat ng Zinn Digital® ang iyong site mula sa iyong lumang host para sa iyo. Kung ang iyong lumang host ay hindi nagbibigay sa iyo ng access sa FTP, SSH o control-panel, i-install ang Zinn® Migrate sa lumang site; gumagawa ito ng isang archive na maaari mong i-import dito o ibigay sa Zinn®."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "Kung ano ang kasama sa isang backup"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Isama ang sariling mga file ng WordPress (wp-admin, wp-includes). Karaniwang hindi kinakailangan: laging maaaring muling i-install ang WordPress."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Iwanan din ang mga folder o file na ito (isa bawat linya, may kaugnayan sa WordPress folder)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Palaging hindi kasama: mga cache, espasyo para sa update scratch, at sariling mga archive folder ng iba pang backup plugin:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "Laki ng bawat bahagi (MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Panatilihing tumatakbo ang mga backup kapag naka-off ang plugin"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Naka-off maliban kung i-on mo ito. Pinapanatiling tumatakbo ang mga backup, pag-restore, at mga command ng WP-CLI kung naka-off ang plugin na ito, o kung hindi na ito nakalista bilang aktibo sa isang na-restore na database. Gumagamit ito ng maliit na loader na kokopyahin mo sa folder ng must-use plugins."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Wala pa sa tamang lugar ang loader. Hindi mismo sumusulat ang Zinn® Backups sa folder ng mga must-use plugin: kopyahin ang code sa ibaba sa isang bagong file sa path na ito (ina-output ito ng WP-CLI gamit ang: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "I-save ang mga setting"
 
@@ -766,11 +772,11 @@ msgid_plural "%s files were left out because they could not be read; see Details
 msgstr[0] "Hindi isinama ang %s file dahil hindi ito mabasa; tingnan ang Mga Detalye."
 msgstr[1] "Hindi isinama ang %s file dahil hindi mabasa ang mga ito; tingnan ang Mga Detalye."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "Ang ilang bahaging na-upload na ay hindi maalis sa iyong storage; ang mga ito ay nasa isang folder ng hindi kumpletong backup at hindi kailanman iniaalok para sa pag-restore."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "Inalis ang isang imbakan habang tumatakbo ang backup."
 
@@ -789,7 +795,7 @@ msgstr "Ang mga incremental na mga Backup ng Later ay nakabatay dito. I-delete m
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Walang destinasyon na may ganyang ID. Tingnan ang: wp zinn-backups destination list"
 
@@ -901,16 +907,16 @@ msgstr "Ang deploy code na iyon ay hindi tumuturo sa isang backup ng Zinn® Back
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Nag-expire na ang deploy code. Gumawa ng bagong code sa kabilang site."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "Itinigil ng server ang pagtanggap sa mga bahagyang pag-download. Simulan muli ang pag-import."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "Nagbukas ang link ng isang webpage sa halip na file. Para sa Google Drive at Dropbox, ibahagi ang file sa \"sinumang may link\" at i-paste ang link na iyon."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "Sumagot ang link gamit ang HTTP %d."
@@ -1012,59 +1018,59 @@ msgstr "Itigil ang pagpapatakbo nito sa background"
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Lagyan ng tsek ang kahon upang kumpirmahing papalitan ng pag-restore ang mga file at database ng site na ito."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "I-save muna ang destinasyon."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "Konektado: naisulat at naalis ang isang pansubok na file."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Ilagay muna ang app key ng iyong Dropbox app (tingnan ang mga hakbang sa tabi ng form)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "Ang ganitong uri ng storage ay hindi nag-sa-sign in."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "Nag-expire ang pag-sign in. Pindutin muli ang Ikonekta."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Konektado ang Dropbox."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Nai-save ang mga setting. Ang background loader: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "Nai-save ang mga setting."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "May isa pang backup, restore, o import na kasalukuyang tumatakbo. Maghintay hanggang sa matapos ito, o kanselahin ito."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "Hindi nagsimula nang maayos ang pag-upload. Magsimula muli."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Hindi nakarating ang piraso. Maaaring nililimitahan ng iyong server ang laki ng pag-upload; subukang muli."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Lagyan ng tsek ang kahon upang kumpirmahing papalitan ng pag-import ang nilalaman at database ng site na ito."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Pumili ng archive na ii-import: i-upload ito, mag-paste ng link, o pumili mula sa folder ng pag-import."
 
@@ -1658,49 +1664,53 @@ msgstr "Hindi kilalang tool."
 msgid "AI agents (MCP)"
 msgstr "Mga agent ng AI (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Hayaang gumawa para sa iyo ang mga AI assistant tulad ng Claude, Cursor o VS Code sa site na ito sa pamamagitan ng MCP (Model Context Protocol). Nagsa-sign in sila bilang WordPress user (ang Claude at ChatGPT sa pamamagitan ng pag-apruba sa kanila rito, ang iba gamit ang isang password ng app) at maaari lamang nilang gawin kung ano ang pinapayagang gawin ng user na iyon."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Pahintulutan ang mga AI assistant tulad ng Claude, Cursor o VS Code na gumawa sa site na ito para sa iyo sa pamamagitan ng MCP (Model Context Protocol). Nagla-log in sila bilang isang user ng WordPress gamit ang isang password ng application at magagawa lamang kung ano ang pinapayagang gawin ng user na iyon."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Kailangan ng mga AI agent ng WordPress 6.9 o mas bago. I-update ang WordPress upang magamit ang mga ito."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "Payagan ang mga AI agent (MCP)"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "Naka-off: ang mga Tool sa ibaba at ang kanilang mga REST route ay hindi nakarehistro."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "Kapag naka-off ito, hindi magagamit ng mga AI agent ang anumang tool ng plugin na ito sa site na ito."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "Address ng koneksyon (MCP endpoint)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "Gumawa ng application password para sa iyong user"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Idagdag ito sa mga Setting ng MCP ng iyong AI app, gamit ang iyong username at ang password na iyon:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: ilagay ang parehong entry sa ilalim ng \"servers\" sa .vscode/mcp.json, hindi sa ilalim ng \"mcpServers\"."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Mga Tool na maaaring gamitin ng isang AI agent dito (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "Gabay ng gumagamit: Mga AI agent at MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Mga doc ng developer: mga kakayahan, REST, at MCP"
 
@@ -1910,11 +1920,11 @@ msgstr "Hindi nakakonekta ang Google Drive. Ikonekta itong muli sa tab ng Storag
 msgid "The storage service did not start the upload."
 msgstr "Hindi sinimulan ng serbisyo ng imbakan ang pag-upload."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "Nagpadala ang serbisyo ng storage ng sagot na hindi mabasa."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "Hindi mabasa ang isang pansamantalang backup file."
 

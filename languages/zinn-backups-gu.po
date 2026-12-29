@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "%1$d ફાઇલો %2$s પર લખાઈ"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "બેકઅપ"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "કાર્ય પ્રગતિમાં છે…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "પૂર્ણ થયેલ"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "નિષ્ફળ"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "રદ કરેલ"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "રદ કરો"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "પુનઃસ્થાપિત કરો"
@@ -295,369 +295,375 @@ msgid "Saved."
 msgstr "સાચવ્યું."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "તૈયાર"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "જોડાયેલ નથી"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "આ ગંતવ્યને પ્લગઇનમાંથી દૂર કરીએ? તેમાં સંગ્રહિત બેકઅપ કાઢી નાખવામાં આવશે નહીં."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "પુનઃસ્થાપિત કરેલી સાઇટ જોવા માટે પૃષ્ઠ ફરીથી લોડ કરો."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "સ્ટોરેજ"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "આયાત અને સ્થળાંતર કરો"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "સેટિંગ્સ"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "વિભાગો"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Google Drive કનેક્ટ થયેલ છે."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "Google Drive કનેક્ટ કરી શકાયું નથી."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "વિગતો"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "હમણાં બેકઅપ લો"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "બેકઅપ તમારા પોતાના સ્ટોરેજમાં જાય છે, આ સર્વર પર નહીં. પહેલા <a href=\"%s\">તમારું સ્ટોરેજ કનેક્ટ કરો</a>."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "શું બેકઅપ લેવું"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "ફાઇલો અને ડેટાબેઝ"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "માત્ર ડેટાબેઝ"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "માત્ર ફાઇલો"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "નોંધ (વૈકલ્પિક)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "આગળનો ભાગ બનતાં પહેલાં દરેક ભાગ તમારા સ્ટોરેજ પર અપલોડ કરવામાં આવે છે અને આ સર્વર પરથી દૂર કરવામાં આવે છે, જેથી બેકઅપ તમારા હોસ્ટિંગ પર ક્યારેય જગ્યા રોકતું નથી."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "તમારા બેકઅપ"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "રિફ્રેશ કરો"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "આ બેકઅપ પુનઃસ્થાપિત કરો"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "પાસફ્રેઝ"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "હું સમજુ છું કે આ ક્રિયા આ સાઇટની ફાઇલો અને ડેટાબેઝને બેકઅપ સાથે બદલે છે. uploads ફોલ્ડરમાં રહેલી જે ફાઇલો બેકઅપમાં નથી તેને ડિલીટ કરવામાં આવે છે (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS સેટ કરેલ છે); બેકઅપમાં ન હોય તેવી અન્ય ફાઇલો રાખવામાં આવે છે."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "હું સમજુ છું કે આ આ સાઇટની ફાઇલો અને ડેટાબેઝને બેકઅપ સાથે બદલે છે. જે ફાઇલો બેકઅપમાં નથી તે રાખવામાં આવે છે."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "જો આ સાઇટ ક્યારેય ડાઉન થઈ જાય, તો પણ તમે WordPress વિના બૅકઅપ ખોલી શકો છો: તમારા સ્ટોરેજમાંથી બૅકઅપ ફોલ્ડરની કૉપિ કરો અને કોઈપણ કમ્પ્યુટર પર PHP સાથે એકલા એક્સટ્રેક્ટર %1$s ચલાવો, ઉદાહરણ તરીકે %2$s. તે એન્ક્રિપ્ટેડ અને વધારાના બૅકઅપને સંભાળે છે."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "તાજેતરની પ્રવૃત્તિ"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "બેકઅપ"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "પુનઃસ્થાપિત કરો / આયાત કરો"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s ફાઇલ બાકાત રાખવામાં આવી"
 msgstr[1] "%s ફાઇલો બાકાત રખાઈ"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "આ ફાઇલો વાંચી શકાઈ નથી, તેથી તે આ બેકઅપમાં નથી. સામાન્ય રીતે તેમની પરવાનગીઓ WordPress ને તેમને વાંચતા અટકાવે છે, અથવા બેકઅપ ચાલતું હતું તે દરમિયાન તેમને કાઢી નાખવામાં આવી હતી. વેબ સર્વર દ્વારા તેમને વાંચવા યોગ્ય બનાવવા માટે તમારા હોસ્ટને કહો (અથવા તમારા ફાઇલ મેનેજરનો ઉપયોગ કરો), પછી ફરીથી બેકઅપ લો."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "અને બીજી %s ફાઇલ."
 msgstr[1] "અને વધુ %s ફાઇલો."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "ચાલી રહ્યું છે"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "તમારો સંગ્રહ"
 msgstr[1] "તમારા સંગ્રહ સ્થાનો"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "હજુ સુધી કોઈ સંગ્રહસ્થાન નથી. તમારા બેકઅપ ક્યાં જવા જોઈએ તે નીચે પસંદ કરો."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "તૈયાર"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "હજુ સુધી પરીક્ષણ થયેલ નથી"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "જોડાયેલ નથી"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "કનેક્ટ કરો"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "પરીક્ષણ"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "સંપાદિત કરો"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "દૂર કરો"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "સ્ટોરેજ ઉમેરો"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "બૅકઅપ એક સ્ટોરેજ સ્થાન પર જાય છે. અન્ય ઉપયોગ કરવા માટે, ઉપર આપેલામાં ફેરફાર કરો અથવા તેને દૂર કરો."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "સ્ટોરેજનો પ્રકાર"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "નામ (તમારા માટે)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "પ્રદાતા"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "Cloudflare એકાઉન્ટ આઈડી"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "એન્ડપોઇન્ટ સરનામું"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "પ્રદેશ"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "બકેટ"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "ઍક્સેસ કી આઈડી"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "ગુપ્ત ઍક્સેસ કી"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "સાચવેલી કી રાખવા માટે ખાલી છોડો"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2 માટે: Cloudflare ડેશબોર્ડમાં R2 ખોલો, બકેટ બનાવો, પછી “Manage R2 API tokens” → તે બકેટ માટે Object Read & Write સાથે ટોકન બનાવો, અને access key id અને secret અહીં કૉપિ કરો."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Dropbox ઍપ કી"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "files.content.read, files.content.write અને files.metadata.read પરવાનગીઓ સાથે dropbox.com/developers/apps પર એક ઍપ બનાવો (Scoped access, App folder), અને તેની App key અહીં કૉપિ કરો. સાચવો, પછી Connect દબાવો."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "OAuth ક્લાયન્ટ આઈડી"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "OAuth ક્લાયંટ રહસ્ય"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "સાચવેલ ગુપ્ત રાખવા માટે ખાલી છોડો"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console માં, Google Drive API સક્ષમ કરો, પછી આ સરનામાંને અધિકૃત પુનઃદિશામાન URI તરીકે રાખીને \"Web application\" પ્રકારનું OAuth ક્લાયંટ બનાવો:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "સાચવો, પછી કનેક્ટ કરો પર દબાવો. પ્લગઇન ફક્ત તે જ ફાઇલો જુએ છે જે તે પોતે બનાવે છે."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "સ્ટોરેજની અંદરનું ફોલ્ડર (વૈકલ્પિક)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "સ્ટોરેજ બચાવો"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "અન્ય પ્લગઇન અથવા હોસ્ટમાંથી બેકઅપ આયાત કરો"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate દ્વારા બનાવેલ બેકઅપમાંથી અથવા તેના .sql ડમ્પ સાથેની WordPress સાઇટના કોઈપણ zip/tar આર્કાઇવમાંથી સાઇટ લાવો. સામગ્રી wp-content માં જાય છે અને ડેટાબેઝ આ સાઇટના ડેટાબેઝને બદલે છે; સરનામાં આપમેળે આ સાઇટના સરનામાંમાં બદલાઈ જાય છે."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "તમારા કમ્પ્યુટરમાંથી અપલોડ કરો"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "બૅકઅપની દરેક ફાઇલ એક સાથે પસંદ કરો (UpdraftPlus કેટલીક ફાઇલો બનાવે છે). મોટી ફાઇલો નાના ટુકડાઓમાં મોકલવામાં આવે છે, તેથી તમારા હોસ્ટની અપલોડ મર્યાદા લાગુ પડતી નથી."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "અથવા લિંક્સમાંથી (Google Drive, Dropbox અથવા કોઈપણ ડાઉનલોડ સરનામું)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "દર લાઇન દીઠ એક લિંક. Google Drive અને Dropbox માટે, ફાઇલને \"લિંક ધરાવતી કોઈપણ વ્યક્તિ\" સાથે શેર કરો અને તે લિંક પેસ્ટ કરો; ત્યારપછી શેરિંગ ફરીથી બંધ કરો."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "અથવા આ સર્વર પર પહેલેથી જ રહેલી ફાઇલ"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "FTP અથવા તમારા હોસ્ટના ફાઇલ મેનેજર દ્વારા %s માં આર્કાઇવ્સ અપલોડ કરો અને આ પૃષ્ઠ ફરીથી લોડ કરો."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "અથવા બીજી સાઇટ પરથી ડિપ્લોય કોડ"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "જો બીજી સાઇટે તમને Zinn® Backups ડિપ્લોય કોડ આપ્યો હોય, તો તેની સ્ટોરેજ કી શેર કર્યા વિના તે બૅકઅપને આ સાઇટ પર કૉપિ કરવા માટે તેને અહીં પેસ્ટ કરો. કોડ થોડા કલાકો માટે કામ કરે છે; તેને પાસવર્ડની જેમ ગણો."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "પાસફ્રેઝ (માત્ર જો તે બેકઅપ એન્ક્રિપ્ટ થયેલું હોય તો જ)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "આયાત કરો"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "હું સમજું છું કે આયાત આ સાઇટની સામગ્રી અને ડેટાબેઝને બદલે છે. તે પછી, આયાત કરેલી સાઇટના એકાઉન્ટ વડે સાઇન ઇન કરો."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® હોસ્ટિંગ પર સ્થળાંતર કરી રહ્યાં છો?"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® તમારા જૂના હોસ્ટ પરથી તમારી સાઇટ તમારા માટે સ્થાનાંતરિત કરી શકે છે. જો તમારો જૂનો હોસ્ટ તમને FTP, SSH અથવા કંટ્રોલ-પેનલ ઍક્સેસ ન આપે, તો જૂની સાઇટ પર Zinn® Migrate ઇન્સ્ટોલ કરો; તે એક આર્કાઇવ બનાવે છે જેને તમે અહીં આયાત કરી શકો છો અથવા Zinn® ને આપી શકો છો."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "બેકઅપમાં શું શામેલ હોય છે"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPressની પોતાની ફાઇલો (wp-admin, wp-includes) શામેલ કરો. સામાન્ય રીતે જરૂર હોતી નથી: WordPress હંમેશા ફરીથી ઇન્સ્ટોલ કરી શકાય છે."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "આ ફોલ્ડર્સ અથવા ફાઇલોને પણ બાકાત રાખો (લાઇન દીઠ એક, WordPress ફોલ્ડરના સંબંધમાં)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "હંમેશાં બાકાત રાખવામાં આવે છે: કૅશ, અપડેટ માટેની કામચલાઉ જગ્યા અને અન્ય બૅકઅપ પ્લગઇન્સના પોતાના આર્કાઇવ ફોલ્ડર્સ:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "દરેક ભાગનું માપ (MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "પ્લગઇન બંધ હોય ત્યારે પણ બેકઅપ ચાલુ રાખો"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "જ્યાં સુધી તમે તેને ચાલુ ન કરો ત્યાં સુધી બંધ રહેશે. જો આ પ્લગઇન બંધ હોય, અથવા જો પુનઃસ્થાપિત ડેટાબેઝ તેને હવે સક્રિય તરીકે સૂચિબદ્ધ ન કરતું હોય, તો પણ બૅકઅપ, પુનઃસ્થાપના અને WP-CLI આદેશોને ચાલુ રાખે છે. તે એક નાના લોડરનો ઉપયોગ કરે છે જેને તમે must-use પ્લગઇન્સ ફોલ્ડરમાં કૉપિ કરો છો."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "લોડર હજુ સુધી તેની જગ્યાએ નથી. Zinn® Backups આપમેળે જ ફરજિયાત-ઉપયોગી પ્લગઇન્સ ફોલ્ડરમાં લખતું નથી: નીચેનો કોડ આ પાથ પર એક નવી ફાઇલમાં કૉપિ કરો (WP-CLI તેને આ રીતે પ્રિન્ટ કરે છે: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "સેટિંગ્સ સાચવો"
 
@@ -766,11 +772,11 @@ msgid_plural "%s files were left out because they could not be read; see Details
 msgstr[0] "%s ફાઇલ વાંચી શકાઈ ન હોવાથી બાકાત રાખવામાં આવી હતી; વિગતો જુઓ."
 msgstr[1] "%s ફાઇલો વાંચી શકાઈ ન હોવાથી બાકાત રાખવામાં આવી હતી; વિગતો જુઓ."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "પહેલેથી અપલોડ થયેલા કેટલાક ભાગો તમારા સ્ટોરેજમાંથી દૂર કરી શકાયા નથી; તેઓ અધૂરા બેકઅપ ફોલ્ડરમાં છે અને પુનઃસ્થાપિત કરવા માટે ક્યારેય ઑફર કરવામાં આવતા નથી."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "બેકઅપ ચાલુ હતું તે દરમિયાન સંગ્રહ ગંતવ્ય દૂર કરવામાં આવ્યું હતું."
 
@@ -789,7 +795,7 @@ msgstr "Later ઇન્ક્રીમેન્ટલ બૅકઅપ આના 
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "તે ID સાથે કોઈ ગંતવ્ય નથી. જુઓ: wp zinn-backups destination list"
 
@@ -901,16 +907,16 @@ msgstr "તે ડિપ્લોય કોડ Zinn® Backups બેકઅપ �
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "ડિપ્લોય કોડની સમયસીમા સમાપ્ત થઈ ગઈ છે. બીજી સાઇટ પર નવો કોડ બનાવો."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "સર્વરે આંશિક ડાઉનલોડ સ્વીકારવાનું બંધ કરી દીધું છે. કૃપા કરીને આયાત ફરીથી શરૂ કરો."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "લિંકે ફાઇલને બદલે વેબ પૃષ્ઠ ખોલ્યું છે. Google Drive અને Dropbox માટે, ફાઇલને \"લિંક ધરાવતી કોઈપણ વ્યક્તિ\" સાથે શેર કરો અને તે લિંક પેસ્ટ કરો."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "લિંકે HTTP %d સાથે જવાબ આપ્યો."
@@ -1012,59 +1018,59 @@ msgstr "તેને બેકગ્રાઉન્ડમાં ચાલતુ�
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "આ સાઇટની ફાઇલો અને ડેટાબેઝ પુનઃપ્રાપ્તિ દ્વારા બદલાઈ જશે તેની ખાતરી કરવા માટે બોક્સમાં નિશાની કરો."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "પહેલા ગંતવ્ય સાચવો."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "કનેક્ટ થયું: એક ટેસ્ટ ફાઇલ લખાઈ અને દૂર કરવામાં આવી."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "પહેલા તમારા Dropbox ઍપની ઍપ કી દાખલ કરો (ફોર્મની બાજુમાં આપેલા પગલાં જુઓ)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "આ પ્રકારનું સ્ટોરેજ સાઇન ઇન કરતું નથી."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "સાઇન-ઇનની સમયસીમા સમાપ્ત થઈ ગઈ છે. ફરીથી કનેક્ટ કરો પર ક્લિક કરો."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Dropbox કનેક્ટ થયેલ છે."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "સેટિંગ્સ સાચવવામાં આવી. પૃષ્ઠભૂમિ લોડર: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "સેટિંગ્સ સચવાઈ ગયા."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "અન્ય બેકઅપ, પુનઃસ્થાપિત અથવા આયાત ચાલી રહી છે. તે પૂર્ણ થાય ત્યાં સુધી રાહ જુઓ અથવા તેને રદ કરો."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "અપલોડ યોગ્ય રીતે શરૂ થયું ન હતું. ફરીથી પ્રારંભ કરો."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "ભાગ પહોંચ્યો નથી. તમારું સર્વર અપલોડનું કદ મર્યાદિત કરી શકે છે; ફરીથી પ્રયાસ કરો."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "આયાત આ સાઇટની સામગ્રી અને ડેટાબેઝને બદલે છે તેની પુષ્ટિ કરવા માટે બોક્સને ટિક કરો."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "આયાત કરવા માટે એક આર્કાઇવ પસંદ કરો: તેને અપલોડ કરો, લિંક પેસ્ટ કરો અથવા આયાત ફોલ્ડરમાંથી એક પસંદ કરો."
 
@@ -1658,49 +1664,53 @@ msgstr "અજ્ઞાત ટૂલ."
 msgid "AI agents (MCP)"
 msgstr "AI એજન્ટ્સ (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor અથવા VS Code જેવા AI સહાયકોને MCP (Model Context Protocol) દ્વારા તમારા માટે આ સાઇટ પર કામ કરવા દો. તેઓ WordPress વપરાશકર્તા તરીકે સાઇન ઇન કરે છે (અહીં મંજૂરી આપીને Claude અને ChatGPT, અન્ય એપ્લિકેશન પાસવર્ડ સાથે) અને તે વપરાશકર્તાને જે કરવાની પરવાનગી છે તે જ કરી શકે છે."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Claude, Cursor અથવા VS Code જેવા AI સહાયકોને MCP (Model Context Protocol) દ્વારા તમારા માટે આ સાઇટ પર કામ કરવા દો. તેઓ એપ્લિકેશન પાસવર્ડ સાથે WordPress વપરાશકર્તા તરીકે સાઇન ઇન કરે છે અને તે વપરાશકર્તાને જે કરવાની મંજૂરી હોય તે જ કરી શકે છે."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI એજન્ટો માટે WordPress 6.9 કે પછીનું વર્ઝન જરૂરી છે. તેમનો ઉપયોગ કરવા માટે WordPress અપડેટ કરો."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI એજન્ટ્સ (MCP) ને મંજૂરી આપો"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "બંધ: નીચેના સાધનો અને તેના REST રૂટ્સ બિલકુલ નોંધાયેલા નથી."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "જ્યારે આ બંધ હોય, ત્યારે AI એજન્ટો આ સાઇટ પર આ પ્લગઇનના કોઈપણ ટૂલનો ઉપયોગ કરી શકતા નથી."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "કનેક્શન સરનામું (MCP એન્ડપોઇન્ટ)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "તમારા વપરાશકર્તા માટે એપ્લિકેશન પાસવર્ડ બનાવો"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "તમારા વપરાશકર્તા નામ અને તે પાસવર્ડ સાથે આને તમારી AI એપના MCP સેટિંગ્સમાં ઉમેરો:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: તે જ એન્ટ્રીને .vscode/mcp.json માં \"સર્વર્સ\" હેઠળ મૂકો, \"mcpServers\" હેઠળ નહીં."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI એજન્ટ અહીં વાપરી શકે તેવા સાધનો (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "વપરાશકર્તા માર્ગદર્શિકા: AI એજન્ટો અને MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "ડેવલપર દસ્તાવેજો: ક્ષમતાઓ, REST અને MCP"
 
@@ -1910,11 +1920,11 @@ msgstr "Google Drive કનેક્ટેડ નથી. સ્ટોરેજ �
 msgid "The storage service did not start the upload."
 msgstr "સ્ટોરેજ સેવાએ અપલોડ શરૂ કર્યું નથી."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "સ્ટોરેજ સેવાએ એવો પ્રતિસાદ મોકલ્યો છે જેને વાંચી શકાયો નથી."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "કામચલાઉ બેકઅપ ફાઇલ વાંચી શકાઈ નથી."
 

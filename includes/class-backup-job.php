@@ -487,6 +487,9 @@ final class Backup_Job extends Job {
 			);
 		}
 		$this->finish( $message );
+		foreach ( (array) $this->state['destinations'] as $id ) {
+			Settings::note_check( (string) $id, '' );
+		}
 		/**
 		 * Fires when a backup is safely stored. Zinn® Backups Pro applies retention here.
 		 *
@@ -503,6 +506,20 @@ final class Backup_Job extends Job {
 	 * @return void
 	 */
 	public function cleanup(): void {
+		if ( 'failed' === ( $this->state['status'] ?? '' ) ) {
+			// Did the storage cause it? The Storage tab must not go on saying "Ready" if so.
+			foreach ( (array) ( $this->state['destinations'] ?? array() ) as $id ) {
+				$record = Settings::destination( (string) $id );
+				if ( null === $record ) {
+					continue;
+				}
+				try {
+					Destinations::check( $record );
+				} catch ( \Throwable $e ) {
+					unset( $e ); // Kept with the destination, shown in its row.
+				}
+			}
+		}
 		$uploaded = (array) ( $this->state['uploaded'] ?? array() );
 		if ( $uploaded ) {
 			try {

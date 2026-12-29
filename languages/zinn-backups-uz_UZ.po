@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "%1$d fayl %2$s manziliga yozildi"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Zaxira nusxalar"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "Bajarilmoqda…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "Tugallandi"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "Muvaffaqiyatsiz"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "Bekor qilindi"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "Bekor qilish"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "Qayta tiklash"
@@ -295,369 +295,375 @@ msgid "Saved."
 msgstr "Saqlandi."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "Tayyor"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "Ulanmagan"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "Ushbu manzil plaginidan olib tashlansinmi? Unda saqlangan zaxira nusxalar oʻchirilmaydi."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "Qayta tiklangan saytni ko‘rish uchun sahifani qayta yuklang."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "Xotira"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "Import qilish va koʻchirish"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "Sozlamalar"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "Boʻlimlar"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Google Drive ulangan."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "Google Drive ulanmadi."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "Tafsilotlar"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "Hozir zaxiralang"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "Zaxira nusxalar ushbu serverga emas, oʻzingizning xotirangizga yuboriladi. Avval <a href=\"%s\">xotirangizni ulang</a>."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "Nimalarni zaxiralash kerak"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "Fayllar va maʼlumotlar bazasi"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "Faqat maʼlumotlar bazasi"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "Faqat fayllar"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "Eslatma (ixtiyoriy)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "Keyingi qism yaratilishidan oldin har bir qism xotirangizga yuklanadi va ushbu serverdan o‘chiriladi, shuning uchun zaxira nusxasi hech qachon xostingingizda joy egallamaydi."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "Zaxira nusxalaringiz"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "Yangilash"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "Ushbu zaxira nusxani tiklash"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "Parol iborasi"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "Tushunishimcha, bu mazkur sayt fayllari va maʼlumotlar bazasini zaxira nusxadagilar bilan almashtiradi. uploads jildidagi zaxira nusxada mavjud boʻlmagan fayllar OʻCHIRILADI (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS oʻrnatilgan); zaxira nusxada mavjud boʻlmagan boshqa fayllar saqlab qolinadi."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Tushunaman, bu ushbu sayt fayllari va maʼlumotlar bazasini zaxira nusxadagilar bilan almashtiradi. Zaxira nusxada boʻlmagan fayllar saqlab qolinadi."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "Agar ushbu sayt qachonlardir ishlamay qolsa, siz WordPress-siz ham zaxira nusxasini ochishingiz mumkin: zaxira nusxasi papkasini xotirangizdan nusxalang va mustaqil ekstraktor %1$sni istalgan kompyuterda PHP bilan ishga tushiring, masalan %2$s. U shifrlangan va bosqichma-bosqich zaxira nusxalarini qoʻllab-quvvatlaydi."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "So‘nggi faoliyat"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Zaxira nusxa"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "Tiklash / import qilish"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s fayl qoldirildi"
 msgstr[1] "%s ta fayl qoldirildi"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Ushbu fayllarni oʻqib boʻlmadi, shuning uchun ular ushbu zaxira nusxasida mavjud emas. Odatda ularning ruxsatlari WordPress ularni oʻqishiga toʻsqinlik qiladi yoki zaxiralash jarayonida ular oʻchirib tashlangan boʻladi. Ularni veb-server oʻqiy oladigan qilish uchun hostingingizga murojaat qiling (yoki fayl menejeringizdan foydalaning), soʻngra yana zaxira nusxasini yarating."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "Va yana %s ta fayl."
 msgstr[1] "Va yana %s ta fayl."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "Ishlamoqda"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Sizning xotirangiz"
 msgstr[1] "Saqlash manzillaringiz"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Hozircha xotira yoʻq. Zaxira nusxalaringiz qayerga borishini quyida tanlang."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "Tayyor"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "Hali sinovdan o‘tkazilmagan"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "Ulanmagan"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "Ulanish"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "Sinov"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "Tahrirlash"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "Olib tashlash"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "Xotira qoʻshish"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Zaxira nusxalari bitta saqlash manziliga yuboriladi. Boshqasidan foydalanish uchun yuqoridagisini tahrirlang yoki olib tashlang."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "Xotira turi"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "Nomi (siz uchun)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "Provayder"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "Cloudflare hisob ID-si"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "Yakuniy nuqta manzili"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "Mintaqa"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "Bucket"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "Kirish kaliti identifikatori"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "Maxfiy kirish kaliti"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "Saqlangan kalitni saqlab qolish uchun boʻsh qoldiring"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2 uchun: Cloudflare boshqaruv panelida R2 boʻlimini oching, savat (bucket) yarating, soʻngra “Manage R2 API tokens” → ushbu savat uchun Object Read & Write ruxsatiga ega token yarating va bu yerga kirish kaliti identifikatori (access key id) hamda maxfiy kalitni nusxalang."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Dropbox ilova kaliti"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "dropbox.com/developers/apps (Scoped access, App folder) sahifasida files.content.read, files.content.write va files.metadata.read ruxsatlariga ega ilova yarating va uning App key kodini bu yerga nusxalang. Saqlang, soʻngra Ulanish tugmasini bosing."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "OAuth mijoz identifikatori"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "OAuth mijoz siri"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "Saqlangan sirni saqlab qolish uchun boʻsh qoldiring"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console’da Google Drive API’ni yoqing, soʻngra ushbu manzilni ruxsat berilgan qayta yoʻnaltirish URI sifatida koʻrsatib, “Veb-ilova” turidagi OAuth mijozini yarating:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Saqlang, soʻngra Ulanish tugmasini bosing. Plagin faqat oʻzi yaratgan fayllarni koʻradi."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "Xotira ichidagi jild (ixtiyoriy)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "Xotirani tejang"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "Boshqa plagin yoki xostdan zaxira nusxasini import qiling"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate yoki oʻzining .sql damplari bilan birga WordPress saytining har qanday zip/tar arxivi orqali yaratilgan zaxira nusxadan saytni kiriting. Tarkib wp-content ichiga joylashadi va maʼlumotlar bazasi ushbu saytnikini almashtiradi; manzillar avtomatik ravishda ushbu saytnikiga oʻzgartiriladi."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "Kompyuteringizdan yuklang"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Zaxiraning barcha fayllarini birdaniga tanlang (UpdraftPlus bir nechtasini yaratadi). Katta fayllar kichik qismlarda yuboriladi, shuning uchun xostingizning yuklash cheklovi qoʻllanilmaydi."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "Yoki havolalardan (Google Drive, Dropbox yoki har qanday yuklab olish manzili)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Har bir qatorda bitta havola. Google Drive va Dropbox uchun faylni \"havolaga ega boʻlgan har qanday odam\" bilan ulashing va ushbu havolani joylashtiring; keyin ulashishni yana oʻchirib qoʻying."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "Yoki ushbu serverda allaqachon mavjud bo‘lgan fayl"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Arxivlarni FTP yoki hostingizning fayl menejeri orqali %s ga yuklang va ushbu sahifani qayta yuklang."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "Yoki boshqa saytdan joylashtirish kodi"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Agar boshqa sayt sizga Zinn® Backups joylashtirish kodini bergan boʻlsa, uning xotira kalitlarini ulashmagan holda ushbu zaxira nusxasini bu saytga koʻchirish uchun uni bu yerga joylashtiring. Kod bir necha soat davomida ishlaydi; unga parol kabi munosabatda boʻling."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Parol iborasi (faqat oʻsha zaxira nusxa shifrlangan boʻlsa)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "Import qilish"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Import ushbu sayt tarkibi va maʼlumotlar bazasini almashtirishini tushunaman. Shundan soʻng, import qilingan saytdagi hisob bilan kiring."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® hostingiga oʻtyapsizmi?"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital® saytingizni eski hostingingizdan koʻchirib berishi mumkin. Agar eski hostingingiz sizga FTP, SSH yoki boshqaruv paneliga kirish huquqini bermasa, eski saytga Zinn® Migrate dasturini oʻrnating; u bu yerga import qilishingiz yoki Zinn® xizmatiga topshirishingiz mumkin boʻlgan bitta arxiv yaratadi."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "Zaxira nusxasiga nimalar kiradi"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPress’ning o‘z fayllarini (wp-admin, wp-includes) kiriting. Odatda kerak emas: WordPress’ni har doim qayta o‘rnatish mumkin."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Shuningdek, ushbu jildlar yoki fayllarni chiqarib tashlang (har bir qatorda bittadan, WordPress jildiga nisbatan)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Har doim chiqarib tashlanadi: keshlar, yangilashning vaqtinchalik joyi va boshqa zaxira nusxa plaginlarining oʻz arxiv jildlari:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "Har bir qismning hajmi (MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Plagin o‘chirilgan bo‘lsa ham zaxira nusxalarini yaratishni davom ettirish"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Siz yoqmaguningizcha oʻchiq boʻladi. Agar ushbu plagin oʻchirib qoʻyilsa yoki qayta tiklangan maʼlumotlar bazasi uni faol sifatida roʻyxatga olmasa ham, zaxira nusxalarini yaratish, qayta tiklash va WP-CLI buyruqlarining ishlashini taʼminlaydi. U must-use plaginlari jildiga siz nusxalaydigan kichik yuklagichdan foydalanadi."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Yuklagich hali oʻz oʻrnida emas. Zinn® Backups majburiy plaginlar jildiga oʻzi yozmaydi: quyidagi kodni ushbu yoʻldagi yangi faylga nusxalang (WP-CLI uni quyidagicha chiqaradi: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "Sozlamalarni saqlash"
 
@@ -766,11 +772,11 @@ msgid_plural "%s files were left out because they could not be read; see Details
 msgstr[0] "%s fayli o‘qib bo‘lmadi, shu sababli qoldirib ketildi; Tafsilotlarni ko‘ring."
 msgstr[1] "%s ta fayl o‘qib bo‘lmagani uchun qoldirib ketildi; Tafsilotlar bo‘limiga qarang."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "Allaqachon yuklangan baʼzi qismlarni xotirangizdan olib tashlab boʻlmadi; ular toʻliq boʻlmagan zaxira nusxa jildida joylashgan va qayta tiklash uchun hech qachon taklif qilinmaydi."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "Zaxira nusxalash jarayoni davom etayotganda saqlash manzili olib tashlandi."
 
@@ -789,7 +795,7 @@ msgstr "Later bosqichli zaxira nusxalari ushbu nusxa asosida yaratilgan. Avval u
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Bunday identifikatorga ega manzil yo‘q. Qarang: wp zinn-backups destination list"
 
@@ -901,16 +907,16 @@ msgstr "Ushbu joylashtirish kodi Zinn® Backups zaxira nusxasiga ishora qilmaydi
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Oʻrnatish kodining amal qilish muddati tugadi. Boshqa saytda yangi kod yarating."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "Server qisman yuklab olishlarni qabul qilishni toʻxtatdi. Importni qaytadan boshlang."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "Havola fayl oʻrniga veb-sahifani ochdi. Google Drive va Dropbox uchun faylni \"havolaga ega har qanday foydalanuvchi\" bilan ulashing va ushbu havolani joylashtiring."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "Havola HTTP %d bilan javob berdi."
@@ -1012,59 +1018,59 @@ msgstr "Orqa fonda ishlashini toʻxtating"
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Tiklash jarayoni ushbu sayt fayllari va maʼlumotlar bazasini almashtirishini tasdiqlash uchun katakchani belgilang."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "Avval manzilni saqlang."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "Ulandi: sinov fayli yozildi va oʻchirildi."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Avval Dropbox ilovangizning ilova kalitini kiriting (shakl yonidagi bosqichlarga qarang)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "Ushbu turdagi xotira tizimga kirmaydi."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "Kirish muddati tugadi. Yana Ulanish tugmasini bosing."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Dropbox ulandi."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Sozlamalar saqlandi. Orqa fon yuklovchisi: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "Sozlamalar saqlandi."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Boshqa zaxira nusxalash, tiklash yoki import jarayoni davom etmoqda. U tugashini kuting yoki uni bekor qiling."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "Yuklash toʻgʻri boshlanmadi. Qaytadan boshlang."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Qism yetib kelmadi. Serveringiz yuklash hajmini cheklashi mumkin; qayta urinib koʻring."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Import ushbu sayt tarkibini va maʼlumotlar bazasini almashtirishini tasdiqlash uchun katakchani belgilang."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Import qilish uchun arxivni tanlang: uni yuklang, havolani qoʻying yoki import jildidan birini tanlang."
 
@@ -1658,49 +1664,53 @@ msgstr "Nomaʼlum vosita."
 msgid "AI agents (MCP)"
 msgstr "SI agentlari (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor yoki VS Code kabi sunʼiy intellekt yordamchilariga MCP (Model Context Protocol) orqali ushbu saytda siz uchun ishlashiga ruxsat bering. Ular WordPress foydalanuvchisi sifatida tizimga kiradi (Claude va ChatGPT bu yerda tasdiqlash orqali, boshqalar esa ilova paroli yordamida) va faqat oʻsha foydalanuvchiga ruxsat berilgan amallarnigina bajara oladi."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Claude, Cursor yoki VS Code kabi sunʼiy intellekt yordamchilariga MCP (Model Context Protocol) orqali siz uchun ushbu saytda ishlashga ruxsat bering. Ular ilova paroli yordamida WordPress foydalanuvchisi sifatida tizimga kiradilar va faqat ushbu foydalanuvchiga ruxsat berilgan amallarnigina bajara oladilar."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Sun'iy intellekt agentlari uchun WordPress 6.9 yoki undan keyingi versiyasi talab qilinadi. Ulardan foydalanish uchun WordPress-ni yangilang."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "Sunʼiy intellekt agentlariga (MCP) ruxsat berish"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "Oʻchiq: quyidagi asboblar va ularning REST marshrutlari umuman roʻyxatdan oʻtmagan."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "Bu o‘chiq bo‘lsa, AI agentlari ushbu saytda ushbu plaginning hech qanday vositasidan foydalana olmaydi."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "Ulanish manzili (MCP oxirgi nuqtasi)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "Foydalanuvchingiz uchun ilova parolini yarating"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Buni foydalanuvchi nomingiz va oʻsha parol bilan AI ilovangizning MCP sozlamalariga qoʻshing:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: ayni yozuvni .vscode/mcp.json faylidagi \"mcpServers\" ostiga emas, \"servers\" ostiga qoʻying."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI agenti bu yerda foydalanishi mumkin boʻlgan asboblar (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "Foydalanuvchi qoʻllanmasi: Sunʼiy intellekt agentlari va MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Dasturchi hujjatlari: imkoniyatlar, REST va MCP"
 
@@ -1910,11 +1920,11 @@ msgstr "Google Drive ulanmagan. Uni Xotira varagʻida qayta ulang."
 msgid "The storage service did not start the upload."
 msgstr "Xotira xizmati yuklashni boshlamadi."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "Xotira xizmati o‘qib bo‘lmaydigan javob yubordi."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "Vaqtinchalik zaxira nusxa faylini oʻqib boʻlmadi."
 

@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "%1$d개 파일이 %2$s에 쓰여졌습니다"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "백업"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "작업 중…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "완료됨"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "실패함"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "취소됨"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "취소"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "복원"
@@ -295,366 +295,372 @@ msgid "Saved."
 msgstr "저장되었습니다."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "준비됨"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "연결되지 않음"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "이 대상을 플러그인에서 제거하시겠습니까? 여기에 저장된 백업은 삭제되지 않습니다."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "복원된 사이트를 확인하려면 페이지를 새로고침하세요."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "저장 공간"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "가져오기 및 마이그레이션"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "설정"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "섹션"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Google Drive가 연결되었습니다."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "Google Drive에 연결할 수 없습니다."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "세부 정보"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "지금 백업"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "백업은 이 서버가 아닌 자체 스토리지로 저장됩니다. 먼저 <a href=\"%s\">스토리지를 연결하세요</a>."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "백업할 항목"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "파일 및 데이터베이스"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "데이터베이스만"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "파일만"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "메모 (선택 사항)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "다음 파트가 생성되기 전에 각 파트가 귀하의 스토리지로 업로드되고 이 서버에서 제거되므로 백업이 호스팅 공간을 차지하지 않습니다."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "백업"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "새로고침"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "이 백업 복원"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "암호 구문"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "이 작업으로 이 사이트의 파일과 데이터베이스가 백업본의 것으로 대체됨을 이해합니다. 백업에 포함되지 않은 uploads 폴더의 파일은 삭제되며(ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS 설정됨), 백업에 포함되지 않은 다른 파일은 유지됩니다."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "이 작업으로 이 사이트의 파일과 데이터베이스가 백업의 파일과 데이터베이스로 대체됨을 이해합니다. 백업에 없는 파일은 유지됩니다."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "이 사이트가 다운되더라도 WordPress 없이 백업을 열 수 있습니다. 저장 공간에서 백업 폴더를 복사한 다음 아무 컴퓨터에서나 PHP로 독립형 추출기 %1$s을(를) 실행하세요(예: %2$s). 암호화된 백업 및 증분 백업을 지원합니다."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "최근 활동"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "백업"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "복원 / 가져오기"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s개 파일 제외됨"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "이 파일들을 읽을 수 없어 이번 백업에 포함되지 않았습니다. 일반적으로 파일 권한으로 인해 WordPress에서 읽지 못하도록 차단되었거나 백업이 실행되는 동안 삭제되었을 수 있습니다. 호스팅 업체에 문의하거나(또는 파일 관리자를 사용하여) 웹 서버가 파일을 읽을 수 있도록 조치한 후 다시 백업해 주세요."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "외 %s개 파일."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "실행 중"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "내 스토리지"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "아직 저장 공간이 없습니다. 아래에서 백업이 저장될 위치를 선택하세요."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "준비됨"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "아직 테스트되지 않음"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "연결되지 않음"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "연결"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "테스트"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "편집"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "제거"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "스토리지 추가"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "백업은 하나의 저장 위치로 전송됩니다. 다른 위치를 사용하려면 위의 항목을 수정하거나 제거하십시오."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "스토리지 종류"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "이름(사용자 지정)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "공급자"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "Cloudflare 계정 ID"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "엔드포인트 주소"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "리전"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "버킷"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "액세스 키 ID"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "비밀 액세스 키"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "저장된 키를 유지하려면 비워 두세요"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Cloudflare R2의 경우: Cloudflare 대시보드에서 R2를 열고 버킷을 생성한 다음, “Manage R2 API tokens” → 해당 버킷에 대한 Object Read & Write 권한이 있는 토큰을 생성하고, access key id 및 secret을 여기에 복사하십시오."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Dropbox 앱 키"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "dropbox.com/developers/apps에서 files.content.read, files.content.write 및 files.metadata.read 권한을 가진 앱을 생성하고(Scoped access, App folder), 해당 App key를 여기에 복사하세요. 저장한 다음 Connect를 누르세요."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "OAuth 클라이언트 ID"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "OAuth 클라이언트 시크릿"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "저장된 보안 비밀을 유지하려면 비워 두세요"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Google Cloud Console에서 Google Drive API를 사용 설정한 다음, 이 주소를 승인된 리디렉션 URI로 사용하는 \"Web application\" 유형의 OAuth 클라이언트를 만드세요:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "저장한 후 연결을 누르세요. 플러그인은 자신이 생성한 파일만 볼 수 있습니다."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "저장소 내 폴더(선택 사항)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "저장 공간 절약"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "다른 플러그인 또는 호스트에서 백업 가져오기"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "UpdraftPlus, All-in-One WP Migration(.wpress), Duplicator(zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate 또는 .sql 덤프가 포함된 WordPress 사이트의 zip/tar 아카이브로 생성된 백업에서 사이트를 가져오세요. 콘텐츠는 wp-content로 이동하고 데이터베이스는 이 사이트의 데이터베이스를 대체하며, 주소는 이 사이트의 주소로 자동 변경됩니다."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "컴퓨터에서 업로드"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "백업의 모든 파일을 한 번에 선택하십시오(UpdraftPlus는 여러 개를 생성합니다). 대용량 파일은 작은 조각으로 전송되므로 호스트의 업로드 제한이 적용되지 않습니다."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "또는 링크에서 (Google Drive, Dropbox 또는 임의의 다운로드 주소)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "한 줄에 하나의 링크. Google Drive 및 Dropbox의 경우 파일을 \"링크가 있는 모든 사용자\"와 공유하고 해당 링크를 붙여넣으세요. 완료된 후 공유를 다시 끄세요."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "또는 이미 이 서버에 있는 파일"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "FTP 또는 호스트의 파일 관리자를 통해 아카이브를 %s(으)로 업로드한 다음 이 페이지를 새로고침하세요."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "또는 다른 사이트의 배포 코드"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "다른 사이트에서 Zinn® Backups 배포 코드를 제공받은 경우, 여기에 붙여넣어 스토리지 키를 공유하지 않고 해당 백업을 이 사이트에 복사하세요. 코드는 몇 시간 동안 유효합니다. 비밀번호처럼 취급하세요."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "암호문 (해당 백업이 암호화된 경우에만)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "가져오기"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "가져오기를 수행하면 이 사이트의 콘텐츠와 데이터베이스가 대체된다는 점을 이해합니다. 완료된 후에는 가져온 사이트의 계정으로 로그인하세요."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "Zinn® 호스팅으로 이전하시나요?"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Zinn Digital®이 이전 호스트에서 사이트를 대신 이전해 드릴 수 있습니다. 이전 호스트에서 FTP, SSH 또는 제어판 액세스를 제공하지 않는 경우 이전 사이트에 Zinn® Migrate를 설치하세요. 여기로 가져오거나 Zinn®에 전달할 수 있는 단일 아카이브가 생성됩니다."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "백업에 포함되는 항목"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "WordPress 자체 파일 포함(wp-admin, wp-includes). 일반적으로 필요하지 않음: WordPress는 언제든지 다시 설치할 수 있습니다."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "이 폴더 또는 파일도 제외하세요(한 줄에 하나씩, WordPress 폴더 기준 상대 경로)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "항상 제외됨: 캐시, 업데이트 임시 공간, 다른 백업 플러그인의 자체 아카이브 폴더:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "각 부분의 크기(MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "플러그인이 꺼져 있을 때도 백업 계속 실행"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "직접 켜지 않는 한 꺼져 있습니다. 이 플러그인이 꺼져 있거나 복원된 데이터베이스에 더 이상 활성 상태로 표시되지 않더라도 백업, 복원 및 WP-CLI 명령이 계속 실행되도록 유지합니다. must-use 플러그인 폴더에 복사하는 작은 로더를 사용합니다."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "로더가 아직 준비되지 않았습니다. Zinn® Backups는 필수 플러그인 폴더에 직접 쓰지 않습니다. 아래 코드를 이 경로의 새 파일에 복사하세요(WP-CLI는 다음 명령어로 이를 출력합니다: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "설정 저장"
 
@@ -759,11 +765,11 @@ msgid "%s file was left out because it could not be read; see Details."
 msgid_plural "%s files were left out because they could not be read; see Details."
 msgstr[0] "읽을 수 없으므로 %s 파일을 제외했습니다. 세부 정보를 확인하세요."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "이미 업로드된 일부 항목을 저장소에서 제거할 수 없습니다. 해당 항목은 불완전한 백업 폴더에 있으며 복원용으로 제공되지 않습니다."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "백업이 실행되는 동안 스토리지 대상이 제거되었습니다."
 
@@ -782,7 +788,7 @@ msgstr "Later 증분 백업은 이 백업을 기반으로 작성되었습니다.
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "해당 ID를 가진 대상이 없습니다. 다음을 참조하세요: wp zinn-backups destination list"
 
@@ -894,16 +900,16 @@ msgstr "해당 배포 코드는 Zinn® Backups 백업을 가리키지 않습니�
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "배포 코드가 만료되었습니다. 다른 사이트에서 새 코드를 생성하세요."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "서버가 부분 다운로드 처리를 중단했습니다. 가져오기를 다시 시작하세요."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "링크가 파일 대신 웹페이지를 열었습니다. Google Drive 및 Dropbox의 경우 파일을 \"링크가 있는 모든 사용자\"로 공유하고 해당 링크를 붙여넣으세요."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "링크가 HTTP %d(으)로 응답했습니다."
@@ -1005,59 +1011,59 @@ msgstr "백그라운드에서 실행되지 않도록 중지"
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "복원 시 이 사이트의 파일과 데이터베이스가 대체됨을 확인하려면 확인란을 선택하세요."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "대상을 먼저 저장하세요."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "연결됨: 테스트 파일이 작성된 후 삭제되었습니다."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "먼저 Dropbox 앱의 앱 키를 입력하세요(양식 옆의 단계 참조)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "이러한 유형의 스토리지는 로그인하지 않습니다."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "로그인 시간이 만료되었습니다. 다시 연결을 누르세요."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Dropbox가 연결되었습니다."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "설정이 저장되었습니다. 백그라운드 로더: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "설정이 저장되었습니다."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "다른 백업, 복원 또는 가져오기가 실행 중입니다. 완료될 때까지 기다리거나 취소하세요."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "업로드가 제대로 시작되지 않았습니다. 다시 시작해 주세요."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "청크가 도착하지 않았습니다. 서버에서 업로드 크기를 제한할 수 있습니다. 다시 시도해 주세요."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "가져오기가 이 사이트의 콘텐츠와 데이터베이스를 대체함을 확인하려면 확인란을 선택하세요."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "가져올 아카이브를 선택하세요. 업로드하거나 링크를 붙여넣거나 가져오기 폴더에서 선택하세요."
 
@@ -1650,49 +1656,53 @@ msgstr "알 수 없는 도구."
 msgid "AI agents (MCP)"
 msgstr "AI 에이전트 (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Claude, Cursor 또는 VS Code와 같은 AI 어시스턴트가 MCP(Model Context Protocol)를 통해 귀하를 위해 이 사이트에서 작업할 수 있도록 허용하세요. 이들은 WordPress 사용자로 로그인하며(Claude 및 ChatGPT는 여기에서 승인하여 로그인, 기타 도구는 애플리케이션 비밀번호로 로그인), 해당 사용자에게 허용된 작업만 수행할 수 있습니다."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Claude, Cursor 또는 VS Code와 같은 AI 어시스턴트가 MCP(Model Context Protocol)를 통해 귀하를 위해 이 사이트에서 작업할 수 있도록 허용하세요. 이들은 애플리케이션 비밀번호를 사용하여 WordPress 사용자로 로그인하며 해당 사용자에게 허용된 작업만 수행할 수 있습니다."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "AI 에이전트를 사용하려면 WordPress 6.9 이상이 필요합니다. 사용하려면 WordPress를 업데이트하세요."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "AI 에이전트(MCP) 허용"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "꺼짐: 아래 도구 및 해당 REST 경로는 전혀 등록되지 않았습니다."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "이 옵션이 꺼져 있으면 AI 에이전트가 이 사이트에서 이 플러그인의 어떤 도구도 사용할 수 없습니다."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "연결 주소(MCP 엔드포인트)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "사용자를 위한 애플리케이션 비밀번호 생성"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "사용자 이름과 해당 비밀번호를 사용하여 이를 AI 앱의 MCP 설정에 추가하세요:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: .vscode/mcp.json에서 동일한 항목을 \"mcpServers\" 아래가 아닌 \"servers\" 아래에 넣으십시오."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "AI 에이전트가 여기서 사용할 수 있는 도구 (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "사용자 가이드: AI 에이전트 및 MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "개발자 문서: 기능, REST 및 MCP"
 
@@ -1902,11 +1912,11 @@ msgstr "Google Drive가 연결되어 있지 않습니다. 저장공간 탭에서
 msgid "The storage service did not start the upload."
 msgstr "스토리지 서비스에서 업로드를 시작하지 않았습니다."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "저장소 서비스에서 읽을 수 없는 응답을 보냈습니다."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "임시 백업 파일을 읽을 수 없습니다."
 

@@ -197,7 +197,7 @@ msgid "%1$d files written to %2$s"
 msgstr "%1$d αρχεία εγγράφηκαν στο %2$s"
 
 #: includes/class-admin.php:69
-#: includes/class-admin.php:174
+#: includes/class-admin.php:176
 #: includes/mcp/class-abilities.php:61
 msgid "Backups"
 msgstr "Αντίγραφα ασφαλείας"
@@ -211,29 +211,29 @@ msgid "Working…"
 msgstr "Επεξεργασία…"
 
 #: includes/class-admin.php:111
-#: includes/class-admin.php:402
+#: includes/class-admin.php:404
 msgid "Finished"
 msgstr "Ολοκληρώθηκε"
 
 #: includes/class-admin.php:112
-#: includes/class-admin.php:403
+#: includes/class-admin.php:405
 msgid "Failed"
 msgstr "Απέτυχε"
 
 #: includes/class-admin.php:113
-#: includes/class-admin.php:404
+#: includes/class-admin.php:406
 msgid "Cancelled"
 msgstr "Ακυρώθηκε"
 
 #: includes/class-admin.php:114
-#: includes/class-admin.php:271
-#: includes/class-admin.php:319
+#: includes/class-admin.php:273
+#: includes/class-admin.php:321
 msgid "Cancel"
 msgstr "Άκυρο"
 
 #: includes/class-admin.php:115
-#: includes/class-admin.php:313
-#: includes/class-admin.php:319
+#: includes/class-admin.php:315
+#: includes/class-admin.php:321
 #: includes/class-restore-job.php:139
 msgid "Restore"
 msgstr "Επαναφορά"
@@ -295,369 +295,375 @@ msgid "Saved."
 msgstr "Αποθηκεύτηκε."
 
 #: includes/class-admin.php:130
+#: includes/class-admin.php:434
+msgid "Ready"
+msgstr "Έτοιμο"
+
+#: includes/class-admin.php:131
+#: includes/class-admin.php:436
+msgid "Not connected"
+msgstr "Δεν έχει συνδεθεί"
+
+#: includes/class-admin.php:132
 msgid "Remove this destination from the plugin? The backups stored in it are not deleted."
 msgstr "Να αφαιρεθεί αυτός ο προορισμός από το πρόσθετο; Τα αντίγραφα ασφαλείας που είναι αποθηκευμένα σε αυτόν δεν διαγράφονται."
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:133
 msgid "Reload the page to see the restored site."
 msgstr "Επαναφορτώστε τη σελίδα για να δείτε τον ιστότοπο που έχει αποκατασταθεί."
 
-#: includes/class-admin.php:175
+#: includes/class-admin.php:177
 msgid "Storage"
 msgstr "Αποθηκευτικός χώρος"
 
-#: includes/class-admin.php:176
+#: includes/class-admin.php:178
 msgid "Import & migrate"
 msgstr "Εισαγωγή & μεταφορά"
 
-#: includes/class-admin.php:177
+#: includes/class-admin.php:179
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
-#: includes/class-admin.php:203
+#: includes/class-admin.php:205
 msgid "Sections"
 msgstr "Ενότητες"
 
-#: includes/class-admin.php:251
+#: includes/class-admin.php:253
 msgid "Google Drive is connected."
 msgstr "Το Google Drive είναι συνδεδεμένο."
 
-#: includes/class-admin.php:255
+#: includes/class-admin.php:257
 msgid "Google Drive could not be connected."
 msgstr "Δεν ήταν δυνατή η σύνδεση του Google Drive."
 
-#: includes/class-admin.php:270
+#: includes/class-admin.php:272
 msgid "Details"
 msgstr "Λεπτομέρειες"
 
-#: includes/class-admin.php:283
-#: includes/class-admin.php:302
+#: includes/class-admin.php:285
+#: includes/class-admin.php:304
 msgid "Back up now"
 msgstr "Δημιουργία αντιγράφου ασφαλείας τώρα"
 
 #. translators: %s: link to the Storage tab.
-#: includes/class-admin.php:288
+#: includes/class-admin.php:290
 #, php-format
 msgid "Backups go to your own storage, not this server. <a href=\"%s\">Connect your storage</a> first."
 msgstr "Τα αντίγραφα ασφαλείας πηγαίνουν στον δικό σας χώρο αποθήκευσης, όχι σε αυτόν τον διακομιστή. <a href=\"%s\">Συνδέστε τον χώρο αποθήκευσής σας</a> πρώτα."
 
-#: includes/class-admin.php:296
+#: includes/class-admin.php:298
 msgid "What to back up"
 msgstr "Τι να συμπεριληφθεί στο αντίγραφο ασφαλείας"
 
-#: includes/class-admin.php:297
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:299
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files and database"
 msgstr "Αρχεία και βάση δεδομένων"
 
-#: includes/class-admin.php:298
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:300
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Database only"
 msgstr "Μόνο βάση δεδομένων"
 
-#: includes/class-admin.php:299
-#: includes/class-admin.php:313
-#: includes/class-admin.php:513
+#: includes/class-admin.php:301
+#: includes/class-admin.php:315
+#: includes/class-admin.php:524
 msgid "Files only"
 msgstr "Μόνο αρχεία"
 
-#: includes/class-admin.php:301
+#: includes/class-admin.php:303
 msgid "Note (optional)"
 msgstr "Σημείωση (προαιρετικό)"
 
-#: includes/class-admin.php:304
+#: includes/class-admin.php:306
 msgid "Each part is uploaded to your storage and removed from this server before the next one is made, so the backup never takes up room on your hosting."
 msgstr "Κάθε μέρος μεταφορτώνεται στον αποθηκευτικό σας χώρο και αφαιρείται από αυτόν τον διακομιστή πριν δημιουργηθεί το επόμενο, επομένως το αντίγραφο ασφαλείας δεν καταλαμβάνει ποτέ χώρο στη φιλοξενία σας."
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Your backups"
 msgstr "Τα αντίγραφα ασφαλείας σας"
 
-#: includes/class-admin.php:307
+#: includes/class-admin.php:309
 msgid "Refresh"
 msgstr "Ανανέωση"
 
-#: includes/class-admin.php:311
+#: includes/class-admin.php:313
 msgid "Restore this backup"
 msgstr "Επαναφορά αυτού του αντιγράφου ασφαλείας"
 
-#: includes/class-admin.php:314
+#: includes/class-admin.php:316
 msgid "Passphrase"
 msgstr "Συνθηματική φράση"
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:318
 msgid "I understand this replaces this site’s files and database with the backup’s. Files in the uploads folder that are not in the backup are DELETED (ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS is set); other files that are not in the backup are kept."
 msgstr "Κατανοώ ότι αυτό αντικαθιστά τα αρχεία και τη βάση δεδομένων αυτού του ιστότοπου με αυτά του αντιγράφου ασφαλείας. Τα αρχεία στον φάκελο uploads που δεν περιλαμβάνονται στο αντίγραφο ασφαλείας ΔΙΑΓΡΑΦΟΝΤΑΙ (έχει οριστεί το ZINN_BACKUPS_RESTORE_DELETE_LEFTOVER_UPLOADS)· τα υπόλοιπα αρχεία που δεν περιλαμβάνονται στο αντίγραφο ασφαλείας διατηρούνται."
 
-#: includes/class-admin.php:317
+#: includes/class-admin.php:319
 msgid "I understand this replaces this site’s files and database with the backup’s. Files that are not in the backup are kept."
 msgstr "Κατανοώ ότι αυτό αντικαθιστά τα αρχεία και τη βάση δεδομένων αυτού του ιστότοπου με εκείνα του αντιγράφου ασφαλείας. Τα αρχεία που δεν περιλαμβάνονται στο αντίγραφο ασφαλείας διατηρούνται."
 
 #. translators: 1: the extractor's file path inside the plugin, 2: an example command.
-#: includes/class-admin.php:327
+#: includes/class-admin.php:329
 #, php-format
 msgid "If this site ever goes down, you can still open a backup without WordPress: copy the backup folder from your storage and run the standalone extractor %1$s with PHP on any computer, for example %2$s. It handles encrypted and incremental backups."
 msgstr "Εάν αυτός ο ιστότοπος τεθεί ποτέ εκτός λειτουργίας, μπορείτε ακόμα να ανοίξετε ένα αντίγραφο ασφαλείας χωρίς το WordPress: αντιγράψτε τον φάκελο του αντιγράφου ασφαλείας από τον αποθηκευτικό σας χώρο και εκτελέστε το αυτόνομο πρόγραμμα εξαγωγής %1$s με PHP σε οποιονδήποτε υπολογιστή, για παράδειγμα %2$s. Υποστηρίζει κρυπτογραφημένα και σταδιακά αντίγραφα ασφαλείας."
 
-#: includes/class-admin.php:337
+#: includes/class-admin.php:339
 msgid "Recent activity"
 msgstr "Πρόσφατη δραστηριότητα"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 #: includes/class-backup-job.php:104
 msgid "Backup"
 msgstr "Αντίγραφο ασφαλείας"
 
-#: includes/class-admin.php:343
+#: includes/class-admin.php:345
 msgid "Restore / import"
 msgstr "Επαναφορά / εισαγωγή"
 
 #. translators: %s: number of files.
-#: includes/class-admin.php:370
+#: includes/class-admin.php:372
 #, php-format
 msgid "%s file left out"
 msgid_plural "%s files left out"
 msgstr[0] "%s αρχείο παραλείφθηκε"
 msgstr[1] "%s αρχεία παραλείφθηκαν"
 
-#: includes/class-admin.php:374
+#: includes/class-admin.php:376
 msgid "These files could not be read, so they are not in this backup. Usually their permissions stop WordPress reading them, or they were deleted while the backup ran. Ask your host (or use your file manager) to make them readable by the web server, then back up again."
 msgstr "Αυτά τα αρχεία δεν ήταν δυνατό να διαβαστούν, επομένως δεν περιλαμβάνονται σε αυτό το αντίγραφο ασφαλείας. Συνήθως τα δικαιώματά τους εμποδίζουν το WordPress να τα διαβάσει ή διαγράφηκαν κατά την εκτέλεση της δημιουργίας αντιγράφου ασφαλείας. Ζητήστε από τον πάροχο φιλοξενίας σας (ή χρησιμοποιήστε τη διαχείριση αρχείων σας) να τα καταστήσει αναγνώσιμα από τον διακομιστή ιστού και, στη συνέχεια, δημιουργήστε ξανά αντίγραφο ασφαλείας."
 
 #. translators: %s: number of further files not listed.
-#: includes/class-admin.php:386
+#: includes/class-admin.php:388
 #, php-format
 msgid "And %s more file."
 msgid_plural "And %s more files."
 msgstr[0] "Και %s ακόμη αρχείο."
 msgstr[1] "Και ακόμη %s αρχεία."
 
-#: includes/class-admin.php:405
+#: includes/class-admin.php:407
 msgid "Running"
 msgstr "Σε εκτέλεση"
 
-#: includes/class-admin.php:417
+#: includes/class-admin.php:419
 msgid "Your storage"
 msgid_plural "Your storage destinations"
 msgstr[0] "Ο αποθηκευτικός σας χώρος"
 msgstr[1] "Οι προορισμοί αποθήκευσής σας"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:421
 msgid "No storage yet. Choose where your backups go below."
 msgstr "Δεν υπάρχει αποθηκευτικός χώρος ακόμα. Επιλέξτε παρακάτω πού θα πηγαίνουν τα αντίγραφα ασφαλείας σας."
 
-#: includes/class-admin.php:429
-msgid "Ready"
-msgstr "Έτοιμο"
+#: includes/class-admin.php:435
+msgid "Not tested yet"
+msgstr "Δεν έχει δοκιμαστεί ακόμη"
 
-#: includes/class-admin.php:429
-msgid "Not connected"
-msgstr "Δεν έχει συνδεθεί"
-
-#: includes/class-admin.php:430
+#: includes/class-admin.php:439
 msgid "Connect"
 msgstr "Σύνδεση"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Test"
 msgstr "Δοκιμή"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:441
 msgid "Edit"
 msgstr "Επεξεργασία"
 
-#: includes/class-admin.php:433
+#: includes/class-admin.php:442
 msgid "Remove"
 msgstr "Αφαίρεση"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:450
 msgid "Add storage"
 msgstr "Προσθήκη χώρου αποθήκευσης"
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:454
 msgid "Backups go to one storage destination. To use a different one, edit or remove the one above."
 msgstr "Τα αντίγραφα ασφαλείας πηγαίνουν σε έναν προορισμό αποθήκευσης. Για να χρησιμοποιήσετε διαφορετικό, επεξεργαστείτε ή αφαιρέστε τον παραπάνω."
 
-#: includes/class-admin.php:454
+#: includes/class-admin.php:465
 msgid "Kind of storage"
 msgstr "Είδος αποθηκευτικού χώρου"
 
-#: includes/class-admin.php:459
+#: includes/class-admin.php:470
 msgid "Name (for you)"
 msgstr "Όνομα (για εσάς)"
 
-#: includes/class-admin.php:461
+#: includes/class-admin.php:472
 msgid "Provider"
 msgstr "Πάροχος"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:477
 msgid "Cloudflare account id"
 msgstr "ID λογαριασμού Cloudflare"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:478
 msgid "Endpoint address"
 msgstr "Διεύθυνση τελικού σημείου"
 
-#: includes/class-admin.php:468
+#: includes/class-admin.php:479
 msgid "Region"
 msgstr "Περιοχή"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:480
 msgid "Bucket"
 msgstr "Κάδος"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:481
 msgid "Access key id"
 msgstr "Αναγνωριστικό κλειδιού πρόσβασης"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Secret access key"
 msgstr "Μυστικό κλειδί πρόσβασης"
 
-#: includes/class-admin.php:471
+#: includes/class-admin.php:482
 msgid "Leave empty to keep the saved key"
 msgstr "Αφήστε το κενό για να διατηρήσετε το αποθηκευμένο κλειδί"
 
-#: includes/class-admin.php:472
+#: includes/class-admin.php:483
 msgid "For Cloudflare R2: in the Cloudflare dashboard open R2, create a bucket, then “Manage R2 API tokens” → create a token with Object Read & Write for that bucket, and copy the access key id and secret here."
 msgstr "Για το Cloudflare R2: στον πίνακα ελέγχου του Cloudflare ανοίξτε το R2, δημιουργήστε ένα bucket, έπειτα «Manage R2 API tokens» → δημιουργήστε ένα διακριτικό (token) με Object Read & Write για αυτό το bucket, και αντιγράψτε εδώ το access key id και το secret."
 
-#: includes/class-admin.php:475
+#: includes/class-admin.php:486
 msgid "Dropbox app key"
 msgstr "Κλειδί εφαρμογής Dropbox"
 
-#: includes/class-admin.php:476
+#: includes/class-admin.php:487
 msgid "Create an app at dropbox.com/developers/apps (Scoped access, App folder) with the files.content.read, files.content.write and files.metadata.read permissions, and copy its App key here. Save, then press Connect."
 msgstr "Δημιουργήστε μια εφαρμογή στο dropbox.com/developers/apps (Scoped access, App folder) με τα δικαιώματα files.content.read, files.content.write και files.metadata.read και αντιγράψτε το App key της εδώ. Αποθηκεύστε και, στη συνέχεια, πατήστε Connect."
 
-#: includes/class-admin.php:478
+#: includes/class-admin.php:489
 msgid "OAuth client id"
 msgstr "ID πελάτη OAuth"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "OAuth client secret"
 msgstr "Μυστικό πελάτη OAuth"
 
-#: includes/class-admin.php:479
+#: includes/class-admin.php:490
 msgid "Leave empty to keep the saved secret"
 msgstr "Αφήστε το κενό για να διατηρήσετε το αποθηκευμένο μυστικό"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "In Google Cloud Console, enable the Google Drive API, then create an OAuth client of type “Web application” with this address as an authorised redirect URI:"
 msgstr "Στο Google Cloud Console, ενεργοποιήστε το Google Drive API και, στη συνέχεια, δημιουργήστε έναν πελάτη OAuth τύπου «Web application» με αυτή τη διεύθυνση ως εξουσιοδοτημένο URI ανακατεύθυνσης:"
 
-#: includes/class-admin.php:480
+#: includes/class-admin.php:491
 msgid "Save, then press Connect. The plugin only sees the files it creates."
 msgstr "Αποθηκεύστε και, στη συνέχεια, πατήστε Σύνδεση. Το πρόσθετο βλέπει μόνο τα αρχεία που δημιουργεί το ίδιο."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:493
 msgid "Folder inside the storage (optional)"
 msgstr "Φάκελος εντός του χώρου αποθήκευσης (προαιρετικό)"
 
-#: includes/class-admin.php:483
+#: includes/class-admin.php:494
 msgid "Save storage"
 msgstr "Εξοικονόμηση χώρου αποθήκευσης"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:504
 msgid "Import a backup from another plugin or host"
 msgstr "Εισαγωγή αντιγράφου ασφαλείας από άλλο πρόσθετο ή πάροχο φιλοξενίας"
 
-#: includes/class-admin.php:494
+#: includes/class-admin.php:505
 msgid "Bring a site in from a backup made by UpdraftPlus, All-in-One WP Migration (.wpress), Duplicator (zip), BackWPup, WPvivid, Jetpack VaultPress Backup, BlogVault, Zinn® Migrate, or any zip/tar archive of a WordPress site with its .sql dump. The content goes into wp-content and the database replaces this site’s; addresses are changed to this site’s automatically."
 msgstr "Εισαγάγετε έναν ιστότοπο από ένα αντίγραφο ασφαλείας που δημιουργήθηκε από το UpdraftPlus, το All-in-One WP Migration (.wpress), το Duplicator (zip), το BackWPup, το WPvivid, το Jetpack VaultPress Backup, το BlogVault, το Zinn® Migrate ή οποιοδήποτε αρχείο zip/tar ενός ιστότοπου WordPress με το .sql dump του. Το περιεχόμενο μεταφέρεται στο wp-content και η βάση δεδομένων αντικαθιστά αυτήν του παρόντος ιστότοπου· οι διευθύνσεις αλλάζουν αυτόματα σε αυτές του παρόντος ιστότοπου."
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Upload from your computer"
 msgstr "Μεταφόρτωση από τον υπολογιστή σας"
 
-#: includes/class-admin.php:496
+#: includes/class-admin.php:507
 msgid "Choose every file of the backup at once (UpdraftPlus makes several). Large files are sent in small pieces, so your host’s upload limit does not apply."
 msgstr "Επιλέξτε όλα τα αρχεία του αντιγράφου ασφαλείας ταυτόχρονα (το UpdraftPlus δημιουργεί αρκετά). Τα μεγάλα αρχεία αποστέλλονται σε μικρά κομμάτια, επομένως το όριο μεταφόρτωσης του παρόχου φιλοξενίας σας δεν ισχύει."
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "Or from links (Google Drive, Dropbox or any download address)"
 msgstr "Ή από συνδέσμους (Google Drive, Dropbox ή οποιαδήποτε διεύθυνση λήψης)"
 
-#: includes/class-admin.php:497
+#: includes/class-admin.php:508
 msgid "One link per line. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link; turn sharing off again afterwards."
 msgstr "Ένας σύνδεσμος ανά γραμμή. Για το Google Drive και το Dropbox, μοιραστείτε το αρχείο με «οποιονδήποτε διαθέτει τον σύνδεσμο» και επικολλήστε αυτόν τον σύνδεσμο· απενεργοποιήστε ξανά την κοινή χρήση στη συνέχεια."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:510
 msgid "Or a file already on this server"
 msgstr "Ή ένα αρχείο που υπάρχει ήδη σε αυτόν τον διακομιστή"
 
 #. translators: %s: folder path.
-#: includes/class-admin.php:507
+#: includes/class-admin.php:518
 #, php-format
 msgid "Upload archives by FTP or your host’s file manager into %s and reload this page."
 msgstr "Μεταφορτώστε συμπιεσμένα αρχεία μέσω FTP ή της διαχείρισης αρχείων του παρόχου σας στο %s και ανανεώστε αυτή τη σελίδα."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Or a deploy code from another site"
 msgstr "Ή ένας κωδικός ανάπτυξης από άλλον ιστότοπο"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "If another site gave you a Zinn® Backups deploy code, paste it here to copy that backup onto this site without sharing its storage keys. A code works for a few hours; treat it like a password."
 msgstr "Εάν ένας άλλος ιστότοπος σας έδωσε έναν κωδικό ανάπτυξης Zinn® Backups, επικολλήστε τον εδώ για να αντιγράψετε αυτό το αντίγραφο ασφαλείας σε αυτόν τον ιστότοπο χωρίς να μοιραστείτε τα κλειδιά αποθήκευσής του. Ο κωδικός ισχύει για λίγες ώρες· αντιμετωπίστε τον όπως έναν κωδικό πρόσβασης."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:523
 msgid "Passphrase (only if that backup is encrypted)"
 msgstr "Συνθηματικό (μόνο εάν αυτό το αντίγραφο ασφαλείας είναι κρυπτογραφημένο)"
 
-#: includes/class-admin.php:513
-#: includes/class-admin.php:515
+#: includes/class-admin.php:524
+#: includes/class-admin.php:526
 msgid "Import"
 msgstr "Εισαγωγή"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:525
 msgid "I understand the import replaces this site’s content and database. After it, sign in with an account from the imported site."
 msgstr "Κατανοώ ότι η εισαγωγή αντικαθιστά το περιεχόμενο και τη βάση δεδομένων αυτού του ιστότοπου. Στη συνέχεια, συνδεθείτε με έναν λογαριασμό από τον εισαγόμενο ιστότοπο."
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Moving to Zinn® hosting?"
 msgstr "Μεταφέρεστε στη φιλοξενία Zinn®;"
 
-#: includes/class-admin.php:517
+#: includes/class-admin.php:528
 msgid "Zinn Digital® can move your site for you from your old host. If your old host gives you no FTP, SSH or control-panel access, install Zinn® Migrate on the old site; it makes one archive you can import here or hand to Zinn®."
 msgstr "Το Zinn Digital® μπορεί να μεταφέρει τον ιστότοπό σας από τον παλιό σας πάροχο για εσάς. Εάν ο παλιός σας πάροχος δεν σας παρέχει πρόσβαση FTP, SSH ή πίνακα ελέγχου, εγκαταστήστε το Zinn® Migrate στον παλιό ιστότοπο· δημιουργεί ένα αρχείο που μπορείτε να εισαγάγετε εδώ ή να παραδώσετε στο Zinn®."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:538
 msgid "What goes into a backup"
 msgstr "Τι περιλαμβάνεται σε ένα αντίγραφο ασφαλείας"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:539
 msgid "Include WordPress’s own files (wp-admin, wp-includes). Usually not needed: WordPress can always be reinstalled."
 msgstr "Συμπερίληψη των αρχείων του ίδιου του WordPress (wp-admin, wp-includes). Συνήθως δεν απαιτείται: το WordPress μπορεί πάντα να επανεγκατασταθεί."
 
-#: includes/class-admin.php:529
+#: includes/class-admin.php:540
 msgid "Also leave out these folders or files (one per line, relative to the WordPress folder)"
 msgstr "Επίσης, παραλείψτε αυτούς τους φακέλους ή τα αρχεία (ένα ανά γραμμή, σε σχέση με τον φάκελο του WordPress)"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:541
 msgid "Always left out: caches, update scratch space, and other backup plugins’ own archive folders:"
 msgstr "Εξαιρούνται πάντα: προσωρινές μνήμες, προσωρινός χώρος ενημερώσεων και οι φάκελοι αρχειοθέτησης άλλων πρόσθετων αντιγράφων ασφαλείας:"
 
-#: includes/class-admin.php:531
+#: includes/class-admin.php:542
 msgid "Size of each part (MB)"
 msgstr "Μέγεθος κάθε μέρους (MB)"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:543
 #: includes/class-plugin.php:151
 #: includes/class-site-health.php:151
 msgid "Keep backups running when the plugin is switched off"
 msgstr "Διατήρηση της εκτέλεσης αντιγράφων ασφαλείας όταν το πρόσθετο είναι απενεργοποιημένο"
 
-#: includes/class-admin.php:533
+#: includes/class-admin.php:544
 msgid "Off unless you turn it on. Keeps backups, restores and WP-CLI commands running if this plugin is switched off, or if a restored database no longer lists it as active. It uses a small loader that you copy into the must-use plugins folder."
 msgstr "Απενεργοποιημένο εκτός εάν το ενεργοποιήσετε. Διατηρεί τα αντίγραφα ασφαλείας, τις επαναφορές και τις εντολές WP-CLI σε εκτέλεση εάν αυτό το πρόσθετο απενεργοποιηθεί ή εάν μια επαναφερμένη βάση δεδομένων δεν το εμφανίζει πλέον ως ενεργό. Χρησιμοποιεί ένα μικρό πρόγραμμα φόρτωσης που αντιγράφετε στον φάκελο των υποχρεωτικών προσθέτων (must-use)."
 
-#: includes/class-admin.php:539
+#: includes/class-admin.php:550
 msgid "The loader is not in place yet. Zinn® Backups does not write into the must-use plugins folder itself: copy the code below into a new file at this path (WP-CLI prints it with: wp zinn-backups loader install)."
 msgstr "Το πρόγραμμα φόρτωσης δεν είναι ακόμη στη θέση του. Το Zinn® Backups δεν εγγράφει το ίδιο στον φάκελο των υποχρεωτικών προσθέτων: αντιγράψτε τον παρακάτω κώδικα σε ένα νέο αρχείο σε αυτήν τη διαδρομή (το WP-CLI τον εκτυπώνει με: wp zinn-backups loader install)."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:560
 msgid "Save settings"
 msgstr "Αποθήκευση ρυθμίσεων"
 
@@ -766,11 +772,11 @@ msgid_plural "%s files were left out because they could not be read; see Details
 msgstr[0] "Το αρχείο %s παραλείφθηκε επειδή δεν ήταν δυνατή η ανάγνωσή του· δείτε τις Λεπτομέρειες."
 msgstr[1] "%s αρχεία παραλείφθηκαν επειδή δεν ήταν δυνατή η ανάγνωσή τους· δείτε τις Λεπτομέρειες."
 
-#: includes/class-backup-job.php:515
+#: includes/class-backup-job.php:532
 msgid "Some parts already uploaded could not be removed from your storage; they are in an incomplete backup folder and are never offered for restore."
 msgstr "Ορισμένα μέρη που έχουν ήδη μεταφορτωθεί δεν ήταν δυνατό να αφαιρεθούν από τον αποθηκευτικό σας χώρο· βρίσκονται σε έναν φάκελο μη ολοκληρωμένου αντιγράφου ασφαλείας και δεν προτείνονται ποτέ για επαναφορά."
 
-#: includes/class-backup-job.php:532
+#: includes/class-backup-job.php:549
 msgid "A storage destination was removed while the backup was running."
 msgstr "Ένας προορισμός αποθήκευσης καταργήθηκε ενώ η δημιουργία αντιγράφου ασφαλείας βρισκόταν σε εξέλιξη."
 
@@ -789,7 +795,7 @@ msgstr "Τα σταδιακά αντίγραφα ασφαλείας του Later
 
 #: includes/class-cli.php:315
 #: includes/class-connection-keys.php:182
-#: includes/class-settings.php:250
+#: includes/class-settings.php:273
 msgid "No destination with that id. See: wp zinn-backups destination list"
 msgstr "Δεν υπάρχει προορισμός με αυτό το αναγνωριστικό. Δείτε: wp zinn-backups destination list"
 
@@ -901,16 +907,16 @@ msgstr "Αυτός ο κωδικός δημοσίευσης δεν οδηγεί 
 msgid "The deploy code has expired. Make a new code on the other site."
 msgstr "Ο κωδικός δημοσίευσης έχει λήξει. Δημιουργήστε έναν νέο κωδικό στον άλλο ιστότοπο."
 
-#: includes/class-downloader.php:83
+#: includes/class-downloader.php:87
 msgid "The server stopped honouring partial downloads. Start the import again."
 msgstr "Ο διακομιστής σταμάτησε να υποστηρίζει μερικές λήψεις. Ξεκινήστε ξανά την εισαγωγή."
 
-#: includes/class-downloader.php:87
+#: includes/class-downloader.php:91
 msgid "The link opened a web page instead of a file. For Google Drive and Dropbox, share the file with “anyone with the link” and paste that link."
 msgstr "Ο σύνδεσμος άνοιξε μια ιστοσελίδα αντί για ένα αρχείο. Για το Google Drive και το Dropbox, κάντε κοινή χρήση του αρχείου με την επιλογή «οποιοσδήποτε διαθέτει τον σύνδεσμο» και επικολλήστε αυτόν τον σύνδεσμο."
 
 #. translators: %d: HTTP status code.
-#: includes/class-downloader.php:96
+#: includes/class-downloader.php:100
 #, php-format
 msgid "The link answered with HTTP %d."
 msgstr "Ο σύνδεσμος απάντησε με HTTP %d."
@@ -1012,59 +1018,59 @@ msgstr "Διακόψτε την εκτέλεσή του στο παρασκήν�
 msgid "Tick the box to confirm that the restore replaces this site’s files and database."
 msgstr "Επιλέξτε το πλαίσιο για να επιβεβαιώσετε ότι η επαναφορά αντικαθιστά τα αρχεία και τη βάση δεδομένων αυτού του ιστότοπου."
 
-#: includes/class-plugin.php:421
-#: includes/class-plugin.php:440
+#: includes/class-plugin.php:431
+#: includes/class-plugin.php:450
 msgid "Save the destination first."
 msgstr "Αποθηκεύστε πρώτα τον προορισμό."
 
-#: includes/class-plugin.php:424
+#: includes/class-plugin.php:434
 msgid "Connected: a test file was written and removed."
 msgstr "Συνδέθηκε: ένα δοκιμαστικό αρχείο εγγράφηκε και αφαιρέθηκε."
 
-#: includes/class-plugin.php:456
+#: includes/class-plugin.php:466
 msgid "Enter the app key of your Dropbox app first (see the steps beside the form)."
 msgstr "Εισαγάγετε πρώτα το κλειδί εφαρμογής της εφαρμογής Dropbox σας (δείτε τα βήματα δίπλα στη φόρμα)."
 
-#: includes/class-plugin.php:469
+#: includes/class-plugin.php:479
 msgid "This kind of storage does not sign in."
 msgstr "Αυτός ο τύπος αποθήκευσης δεν συνδέεται."
 
-#: includes/class-plugin.php:486
+#: includes/class-plugin.php:496
 msgid "The sign-in expired. Press Connect again."
 msgstr "Η σύνδεση έληξε. Πατήστε ξανά Σύνδεση."
 
-#: includes/class-plugin.php:492
+#: includes/class-plugin.php:502
 msgid "Dropbox is connected."
 msgstr "Το Dropbox είναι συνδεδεμένο."
 
 #. translators: %s: what is left to do for the must-use loader, or why it could not be removed.
-#: includes/class-plugin.php:566
+#: includes/class-plugin.php:576
 #, php-format
 msgid "Settings saved. The background loader: %s"
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν. Ο φορτωτής παρασκηνίου: %s"
 
-#: includes/class-plugin.php:568
+#: includes/class-plugin.php:578
 msgid "Settings saved."
 msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
 
-#: includes/class-plugin.php:584
+#: includes/class-plugin.php:594
 #: includes/class-runner.php:70
 msgid "Another backup, restore or import is running. Wait for it to finish, or cancel it."
 msgstr "Μια άλλη διαδικασία αντιγράφου ασφαλείας, επαναφοράς ή εισαγωγής βρίσκεται σε εξέλιξη. Περιμένετε να ολοκληρωθεί ή ακυρώστε την."
 
-#: includes/class-plugin.php:610
+#: includes/class-plugin.php:620
 msgid "The upload was not started properly. Start again."
 msgstr "Η μεταφόρτωση δεν ξεκίνησε σωστά. Ξεκινήστε ξανά."
 
-#: includes/class-plugin.php:614
+#: includes/class-plugin.php:624
 msgid "The chunk did not arrive. Your server may limit upload sizes; try again."
 msgstr "Το τμήμα δεν έφτασε. Ο διακομιστής σας ενδέχεται να περιορίζει τα μεγέθη μεταφόρτωσης· δοκιμάστε ξανά."
 
-#: includes/class-plugin.php:638
+#: includes/class-plugin.php:648
 msgid "Tick the box to confirm that the import replaces this site’s content and database."
 msgstr "Επιλέξτε το πλαίσιο για να επιβεβαιώσετε ότι η εισαγωγή αντικαθιστά το περιεχόμενο και τη βάση δεδομένων αυτού του ιστότοπου."
 
-#: includes/class-plugin.php:704
+#: includes/class-plugin.php:714
 msgid "Choose an archive to import: upload it, paste a link, or pick one from the import folder."
 msgstr "Επιλέξτε ένα αρχείο συμπίεσης για εισαγωγή: μεταφορτώστε το, επικολλήστε έναν σύνδεσμο ή επιλέξτε ένα από τον φάκελο εισαγωγής."
 
@@ -1658,49 +1664,53 @@ msgstr "Άγνωστο εργαλείο."
 msgid "AI agents (MCP)"
 msgstr "Πράκτορες τεχνητής νοημοσύνης (MCP)"
 
-#: includes/mcp-kit/class-server.php:363
+#: includes/mcp-kit/class-server.php:364
 msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user (Claude and ChatGPT by approving them here, others with an application password) and can do only what that user is allowed to do."
 msgstr "Επιτρέψτε σε βοηθούς τεχνητής νοημοσύνης όπως οι Claude, Cursor ή VS Code να εργαστούν σε αυτόν τον ιστότοπο για εσάς μέσω του MCP (Model Context Protocol). Συνδέονται ως χρήστης WordPress (το Claude και το ChatGPT με έγκρισή τους εδώ, άλλοι με έναν κωδικό πρόσβασης εφαρμογής) και μπορούν να κάνουν μόνο ό,τι επιτρέπεται σε αυτόν τον χρήστη."
 
-#: includes/mcp-kit/class-server.php:365
+#: includes/mcp-kit/class-server.php:366
+msgid "Let AI assistants such as Claude, Cursor or VS Code work on this site for you through MCP (Model Context Protocol). They sign in as a WordPress user with an application password and can do only what that user is allowed to do."
+msgstr "Επιτρέψτε σε βοηθούς AI όπως το Claude, το Cursor ή το VS Code να εργαστούν σε αυτόν τον ιστότοπο για εσάς μέσω του MCP (Model Context Protocol). Συνδέονται ως χρήστης του WordPress με έναν κωδικό πρόσβασης εφαρμογής και μπορούν να κάνουν μόνο ό,τι επιτρέπεται σε αυτόν τον χρήστη."
+
+#: includes/mcp-kit/class-server.php:369
 msgid "AI agents need WordPress 6.9 or later. Update WordPress to use them."
 msgstr "Οι πράκτορες τεχνητής νοημοσύνης απαιτούν το WordPress 6.9 ή νεότερη έκδοση. Ενημερώστε το WordPress για να τους χρησιμοποιήσετε."
 
-#: includes/mcp-kit/class-server.php:371
+#: includes/mcp-kit/class-server.php:375
 msgid "Allow AI agents (MCP)"
 msgstr "Να επιτρέπονται οι πράκτορες τεχνητής νοημοσύνης (MCP)"
 
-#: includes/mcp-kit/class-server.php:373
-msgid "Off: the tools below and their REST routes are not registered at all."
-msgstr "Ανενεργό: τα παρακάτω εργαλεία και οι διαδρομές REST τους δεν έχουν καταχωρηθεί καθόλου."
+#: includes/mcp-kit/class-server.php:377
+msgid "When this is off, AI agents cannot use any tool of this plugin on this site."
+msgstr "Όταν αυτό είναι απενεργοποιημένο, οι πράκτορες AI δεν μπορούν να χρησιμοποιήσουν κανένα εργαλείο αυτού του προσθέτου σε αυτόν τον ιστότοπο."
 
-#: includes/mcp-kit/class-server.php:378
+#: includes/mcp-kit/class-server.php:382
 msgid "Connection address (MCP endpoint)"
 msgstr "Διεύθυνση σύνδεσης (τελικό σημείο MCP)"
 
-#: includes/mcp-kit/class-server.php:384
+#: includes/mcp-kit/class-server.php:388
 msgid "Create an application password for your user"
 msgstr "Δημιουργήστε έναν κωδικό πρόσβασης εφαρμογής για τον χρήστη σας"
 
-#: includes/mcp-kit/class-server.php:385
+#: includes/mcp-kit/class-server.php:389
 msgid "Add this to your AI app’s MCP settings, with your username and that password:"
 msgstr "Προσθέστε αυτό στις ρυθμίσεις MCP της AI εφαρμογής σας, με το όνομα χρήστη σας και αυτόν τον κωδικό πρόσβασης:"
 
-#: includes/mcp-kit/class-server.php:387
+#: includes/mcp-kit/class-server.php:391
 msgid "VS Code: put the same entry under \"servers\" in .vscode/mcp.json, not under \"mcpServers\"."
 msgstr "VS Code: τοποθετήστε την ίδια καταχώριση κάτω από το «servers» στο .vscode/mcp.json, όχι κάτω από το «mcpServers»."
 
 #. translators: %d: how many tools an AI agent can use.
-#: includes/mcp-kit/class-server.php:391
+#: includes/mcp-kit/class-server.php:395
 #, php-format
 msgid "Tools an AI agent can use here (%d):"
 msgstr "Εργαλεία που μπορεί να χρησιμοποιήσει ένας πράκτορας AI εδώ (%d):"
 
-#: includes/mcp-kit/class-server.php:402
+#: includes/mcp-kit/class-server.php:406
 msgid "User guide: AI agents and MCP"
 msgstr "Οδηγός χρήστη: Πράκτορες τεχνητής νοημοσύνης και MCP"
 
-#: includes/mcp-kit/class-server.php:405
+#: includes/mcp-kit/class-server.php:409
 msgid "Developer docs: abilities, REST and MCP"
 msgstr "Έγγραφα για προγραμματιστές: δυνατότητες, REST και MCP"
 
@@ -1910,11 +1920,11 @@ msgstr "Το Google Drive δεν είναι συνδεδεμένο. Συνδέσ
 msgid "The storage service did not start the upload."
 msgstr "Η υπηρεσία αποθήκευσης δεν ξεκίνησε το ανέβασμα."
 
-#: includes/storage/class-s3.php:352
+#: includes/storage/class-s3.php:354
 msgid "The storage service sent a reply that could not be read."
 msgstr "Η υπηρεσία αποθήκευσης έστειλε μια απάντηση που δεν ήταν δυνατό να διαβαστεί."
 
-#: includes/storage/class-s3.php:380
+#: includes/storage/class-s3.php:382
 msgid "A temporary backup file could not be read."
 msgstr "Δεν ήταν δυνατή η ανάγνωση ενός προσωρινού αρχείου αντιγράφου ασφαλείας."
 
