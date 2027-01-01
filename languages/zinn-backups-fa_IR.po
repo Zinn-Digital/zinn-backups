@@ -1199,59 +1199,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s پس از دانلود با جمع مقابله‌ای (checksum) خود مطابقت نداشت. ممکن است نسخه موجود در فضای ذخیره‌سازی آسیب دیده باشد."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s دریافت نشد. لطفاً آن را دوباره بارگذاری کنید."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "شناسایی شد: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "%1$s پرونده به wp-content وارد شدند (%2$s نادیده گرفته شدند: کش‌ها، drop-inها و پوشه‌های سایر افزونه‌های پشتیبان‌گیری)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "بایگانی حاوی نسخه پشتیبان پایگاه داده نیست، بنابراین فقط پرونده‌ها درون‌ریزی شدند."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "پایگاه داده در %d جدول موقت بازیابی شد."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s هیچ جدول WordPress ندارد و نادیده گرفته شد."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "پایگاه دادهٔ نسخهٔ پشتیبان هیچ جدول مربوط به WordPress ندارد، بنابراین چیزی جایگزین نشد."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "این نسخه پشتیبان مربوط به یک شبکه چندسایتی است. بازیابی یک شبکه در یک سایت تکی پشتیبانی نمی‌شود."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "در حال انتقال محتوا از %1$s به %2$s."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "بازیابی کامل شد. اگر از سیستم خارج شده‌اید، با یک حساب از سایت بازیابی‌شده وارد شوید."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "بازیابی کامل شد."
 
@@ -1490,8 +1490,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "میزبانی رایگان برنامه: مخزن Git یا کانتینری را با دامنه اختصاصی خود در یک نشانی HTTPS زنده مستقر کنید."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "میزبانی برنامه: یک مخزن Git یا کانتینر را در یک نشانی HTTPS زنده آنلاین کنید. نخستین برنامه شما رایگان است."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

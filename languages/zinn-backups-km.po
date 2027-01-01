@@ -1191,59 +1191,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s មិនត្រូវគ្នានឹង checksum របស់វាទេបន្ទាប់ពីទាញយក។ ច្បាប់ចម្លងនៅក្នុងទំហំផ្ទុកអាចនឹងខូច។"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s មិនបានមកដល់ទេ។ សូមផ្ទុកវាឡើងម្តងទៀត។"
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "បានទទួលស្គាល់៖ %s។"
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "បាននាំចូលឯកសារ %1$s ទៅក្នុង wp-content (ទុកចោល %2$s៖ ឃ្លាំងសម្ងាត់ (caches), drop-ins និងថតកម្មវិធីជំនួយបម្រុងទុកផ្សេងទៀត)។"
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "ប័ណ្ណសារមិនមានទិន្នន័យមូលដ្ឋានទិន្នន័យ (database dump) ទេ ដូច្នេះមានតែឯកសារប៉ុណ្ណោះដែលត្រូវបាននាំចូល។"
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "មូលដ្ឋានទិន្នន័យត្រូវបានស្ដារទៅក្នុងតារាងបណ្ដោះអាសន្នចំនួន %d។"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s មិនមានតារាង WordPress នៅខាងក្នុងនោះទេ ហើយត្រូវបានរំលង។"
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "មូលដ្ឋានទិន្នន័យនៃឯកសារបម្រុងទុកមិនមានតារាង WordPress ទេ ដូច្នេះគ្មានអ្វីត្រូវបានជំនួសឡើយ។"
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "ការបម្រុងទុកនេះគឺមកពីបណ្តាញពហុគេហទំព័រ (multisite)។ មិនគាំទ្រការស្តារបណ្តាញឡើងវិញទៅក្នុងគេហទំព័រទោលទេ។"
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "កំពុងផ្លាស់ទីមាតិកាពី %1$s ទៅ %2$s។"
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "ការស្តារឡើងវិញបានបញ្ចប់។ ប្រសិនបើអ្នកត្រូវបានចាកចេញ សូមចូលដោយប្រើគណនីពីគេហទំព័រដែលបានស្តារឡើងវិញ។"
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "ការស្តារឡើងវិញបានបញ្ចប់។"
 
@@ -1482,8 +1482,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "សេវាបង្ហោះកម្មវិធីដោយឥតគិតថ្លៃ៖ ដាក់ឱ្យដំណើរការឃ្លាំង Git ឬកុងតឺន័រទៅកាន់អាសយដ្ឋាន HTTPS ផ្ទាល់ជាមួយដូម៉ែនផ្ទាល់ខ្លួនរបស់អ្នក។"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "សេវាបង្ហោះកម្មវិធី៖ ដាក់ឃ្លាំងផ្ទុក Git ឬកុងតឺន័រលើអ៊ីនធឺណិតនៅអាសយដ្ឋាន HTTPS ផ្ទាល់។ កម្មវិធីដំបូងរបស់អ្នកគឺឥតគិតថ្លៃ។"
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

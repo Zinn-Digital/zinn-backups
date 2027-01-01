@@ -1199,59 +1199,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s kwam na het downloaden niet overeen met de controlesom. De kopie in de opslag is mogelijk beschadigd."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s is niet aangekomen. Upload het opnieuw."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "Herkend: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "%1$s bestanden geïmporteerd naar wp-content (%2$s weggelaten: caches, drop-ins en mappen van andere back-upplugins)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "Het archief bevat geen database-dump, dus er zijn alleen bestanden geïmporteerd."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "Database hersteld in %d tijdelijke tabellen."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s bevat geen WordPress-tabellen en is overgeslagen."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "De database van de back-up bevat geen WordPress-tabellen, dus er is niets vervangen."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "Deze back-up is van een multisite-netwerk. Het herstellen van een netwerk naar een enkele site wordt niet ondersteund."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "Inhoud verplaatsen van %1$s naar %2$s."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "Herstel voltooid. Als je bent uitgelogd, log dan in met een account van de herstelde site."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "Herstel voltooid."
 
@@ -1490,8 +1490,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Gratis app-hosting: implementeer een Git-repo of -container naar een live HTTPS-adres met je eigen domein."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "App hosting: zet een Git-repo of container online op een live HTTPS-adres. Je eerste app is gratis."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

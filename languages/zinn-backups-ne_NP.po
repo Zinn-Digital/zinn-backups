@@ -1199,59 +1199,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "डाउनलोड गरेपछि %s यसको चेकसमसँग मिलेन। भण्डारणमा रहेको प्रतिलिपि क्षतिग्रस्त हुन सक्छ।"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s आइपुगेन। कृपया यसलाई फेरि अपलोड गर्नुहोस्।"
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "पहिचान गरियो: %s।"
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "wp-content मा %1$s फाइलहरू आयात गरियो (%2$s छुटाइएका छन्: क्यासहरू, ड्रप-इनहरू र अन्य ब्याकअप प्लगइनहरूका फोल्डरहरू)।"
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "संग्रहमा कुनै डाटाबेस डम्प छैन, त्यसैले फाइलहरू मात्र आयात गरियो।"
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "डेटाबेस %d अस्थायी तालिकाहरूमा पुनर्स्थापित गरियो।"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s मा कुनै पनि WordPress तालिकाहरू छैनन् र यसलाई छोडियो।"
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "ब्याकअपको डाटाबेसमा कुनै पनि WordPress तालिकाहरू छैनन्, त्यसैले केही पनि प्रतिस्थापन गरिएन।"
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "यो ब्याकअप मल्टिसाइज नेटवर्कको हो। नेटवर्कलाई एकल साइटमा पुनर्स्थापना गर्न समर्थित छैन।"
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "%1$s बाट %2$s मा सामग्री सार्दै।"
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "पुनर्स्थापना पूरा भयो। यदि तपाईं साइन आउट हुनुभएको छ भने, पुनर्स्थापित साइटको खाताबाट साइन इन गर्नुहोस्।"
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "पुनर्स्थापना पूरा भयो।"
 
@@ -1490,8 +1490,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "निःशुल्क एप होस्टिङ: तपाईंको आफ्नै डोमेनसँग प्रत्यक्ष HTTPS ठेगानामा Git भण्डार वा कन्टेनर प्रयोग गर्नुहोस्।"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "एप होस्टिङ: प्रत्यक्ष HTTPS ठेगानामा Git भण्डार वा कन्टेनर अनलाइन राख्नुहोस्। तपाईंको पहिलो एप निःशुल्क छ।"
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

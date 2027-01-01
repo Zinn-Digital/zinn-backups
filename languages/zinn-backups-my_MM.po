@@ -1191,59 +1191,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s သည် ဒေါင်းလုဒ်လုပ်ပြီးနောက် ၎င်း၏ checksum နှင့် မကိုက်ညီပါ။ သိုလှောင်ခန်းထဲရှိ မိတ္တူသည် ပျက်စီးနေပုံရသည်။"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s မရောက်ရှိပါ။ ၎င်းကို နောက်တစ်ကြိမ် ပြန်လည်အပ်လုဒ်လုပ်ပါ။"
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "အသိအမှတ်ပြုထားသည်- %s။"
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "%1$s ဖိုင်များကို wp-content ထဲသို့ ထည့်သွင်းပြီးပါပြီ (%2$s ချန်လှပ်ထားသည်- ကက်ရှ်များ၊ drop-ins များနှင့် အခြားသော အရန်ကူးယူသည့် ပလပ်အင် ဖိုင်တွဲများ)။"
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "မော်ကွန်းတိုက်တွင် ဒေတာဘေ့စ် ဒမ့်ပ် မပါဝင်သောကြောင့် ဖိုင်များကိုသာ ထည့်သွင်းခဲ့ပါသည်။"
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "ဒေတာဘေ့စ်ကို ယာယီဇယား %d ခုသို့ ပြန်လည်ရယူပြီးပါပြီ။"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s တွင် မည်သည့် WordPress ဇယားမျှ မပါဝင်သဖြင့် ကျော်သွားခဲ့သည်။"
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "အရန်သိမ်းဆည်းမှု၏ ဒေတာဘေ့စ်တွင် WordPress ဇယားများ မပါရှိသောကြောင့် မည်သည့်အရာကိုမျှ အစားထိုးမထားပါ။"
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "ဤအရန်ကူးယူမှုသည် multisite ကွန်ရက်တစ်ခု၏ အရန်ကူးယူမှု ဖြစ်သည်။ ကွန်ရက်တစ်ခုကို ဆိုက်တစ်ခုတည်းသို့ ပြန်လည်ရယူခြင်းအား မပံ့ပိုးပါ။"
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "အကြောင်းအရာကို %1$s မှ %2$s သို့ ရွှေ့နေသည်။"
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "ပြန်လည်ရယူခြင်း ပြီးပါပြီ။ သင် အကောင့်ထွက်ထားပါက ပြန်လည်ရယူထားသော ဝဘ်ဆိုက်မှ အကောင့်တစ်ခုဖြင့် အကောင့်ဝင်ပါ။"
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "ပြန်လည်ရယူခြင်း ပြီးပါပြီ။"
 
@@ -1482,8 +1482,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "အခမဲ့ အက်ပ် ဟို့စ်တင်း- သင့်ကိုယ်ပိုင် ဒိုမိန်းဖြင့် Git သိုလှောင်ခန်း သို့မဟုတ် ကွန်တိန်နာကို တိုက်ရိုက် HTTPS လိပ်စာသို့ အသုံးချပါ။"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "အက်ပ် ဟို့စ်တင်း- တိုက်ရိုက် HTTPS လိပ်စာတွင် Git repo သို့မဟုတ် ကွန်တိန်နာကို အွန်လိုင်းတင်ပါ။ သင်၏ ပထမဆုံး အက်ပ် သည် အခမဲ့ဖြစ်သည်။"
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

@@ -1191,59 +1191,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s 下载后与校验和不匹配。存储中的副本可能已损坏。"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s未送达。请重新上传。"
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "已识别：%s。"
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "已将 %1$s 个文件导入至 wp-content（已忽略 %2$s 个：缓存、drop-in 和其他备份插件的文件夹）。"
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "存档中没有数据库转储，因此仅导入了文件。"
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "数据库已恢复至 %d 个临时表中。"
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s 中没有 WordPress 数据表，已跳过。"
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "备份的数据库中没有 WordPress 数据表，因此未替换任何内容。"
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "此备份属于多站点网络。不支持将网络恢复至单个站点。"
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "正在将内容从 %1$s 移动到 %2$s。"
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "恢复完成。如果您已退出登录，请使用已恢复网站的帐户登录。"
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "恢复完成。"
 
@@ -1482,8 +1482,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "免费应用网站托管：使用您自己的域名将 Git 仓库或容器部署到实时 HTTPS 地址。"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "应用网站托管：在可访问的 HTTPS 地址上将 Git 仓库或容器上线。您的第一个应用是免费的。"
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

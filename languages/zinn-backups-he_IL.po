@@ -1208,59 +1208,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s לא תאם לסיכום הביקורת שלו לאחר ההורדה. ייתכן שהעותק באחסון פגום."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "הקובץ %s לא הגיע. נא להעלות אותו שוב."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "זוהה: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "יובאו %1$s קבצים ל-wp-content (%2$s הושמטו: מטמונים, drop-ins ותיקיות של תוספי גיבוי אחרים)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "הארכיון אינו מכיל גיבוי של מסד הנתונים, ולכן יובאו קבצים בלבד."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "מסד הנתונים שוחזר ל-%d טבלאות זמניות."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "ב-%s אין טבלאות של WordPress והוא דולג."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "מסד הנתונים של הגיבוי אינו מכיל טבלאות WordPress, ולכן שום דבר לא הוחלף."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "גיבוי זה הוא של רשת אתרים (multisite). שחזור רשת לאתר בודד אינו נתמך."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "מעביר את התוכן מ-%1$s אל %2$s."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "השחזור הושלם. אם נותקת, יש להתחבר באמצעות חשבון מהאתר ששוחזר."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "השחזור הושלם."
 
@@ -1499,8 +1499,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "אחסון אפליקציות בחינם: פרוס מאגר Git או קונטיינר לכתובת HTTPS חיה עם דומיין משלך."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "אחסון אפליקציה: העלו מאגר Git או קונטיינר לרשת בכתובת HTTPS חיה. האפליקציה הראשונה שלכם בחינם."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

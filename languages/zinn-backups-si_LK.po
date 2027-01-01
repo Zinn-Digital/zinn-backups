@@ -1199,59 +1199,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "බාගැනීමෙන් පසු %s එහි checksum එක සමඟ නොගැළපුණි. ගබඩාවේ ඇති පිටපතට හානි සිදුවී තිබිය හැක."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s නොපැමිණියේය. කරුණාකර එය නැවත උඩුගත කරන්න."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "හඳුනාගන්නා ලදී: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "wp-content වෙත ගොනු %1$s ක් ආයාත කරන ලදී (%2$s ක් ඉවත් කරන ලදී: කැෂේ, drop-ins සහ අනෙකුත් බැකප් ප්ලගීන වල ෆෝල්ඩර)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "සංරක්ෂිතයේ දත්ත සමුදා ඩම්ප් එකක් නොමැත, එබැවින් ගොනු පමණක් ආයාත කරන ලදී."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "දත්ත සමුදාය තාවකාලික වගු %d කට ප්‍රතිසාධනය කරන ලදී."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s තුළ කිසිදු WordPress වගු නොමැති අතර එය මඟ හරින ලදී."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "උපස්ථයේ දත්ත සමුදාය තුළ WordPress වගු නොමැත, එබැවින් කිසිවක් ප්‍රතිස්ථාපනය නොවිණි."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "මෙම උපස්ථය බහු-අඩවි ජාලයකට (multisite network) අයත් වේ. ජාලයක් තනි අඩවියකට ප්‍රතිසාධනය කිරීම සඳහා සහය නොදක්වයි."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "අන්තර්ගතය %1$s සිට %2$s වෙත ගෙනයමින් පවතී."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "ප්‍රතිසාධනය සම්පූර්ණයි. ඔබ ඉවත් වී ඇත්නම්, ප්‍රතිසාධනය කළ අඩවියේ ගිණුමකින් පුරන්න."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "ප්‍රතිසාධනය සම්පූර්ණයි."
 
@@ -1490,8 +1490,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "නොමිලේ යෙදුම් සත්කාරකත්වය: ඔබගේම වසම සමඟ සජීවී HTTPS ලිපිනයකට Git ගබඩාවක් හෝ බහාලුමක් යොදවන්න."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "යෙදුම සත්කාරකත්වය: සජීවී HTTPS ලිපිනයක Git ගබඩාවක් හෝ බහාලුමක් අන්තර්ජාලයට එක් කරන්න. ඔබගේ පළමු යෙදුම නොමිලේ."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

@@ -1207,59 +1207,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s nie zgadza się ze swoją sumą kontrolną po pobraniu. Kopia w magazynie może być uszkodzona."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "Element %s nie dotarł. Prześlij go ponownie."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "Rozpoznano: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "Zaimportowano %1$s plików do wp-content (pominięto %2$s: pamięci podręczne, drop-iny i foldery innych wtyczek do tworzenia kopii zapasowych)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "Archiwum nie zawiera zrzutu bazy danych, dlatego zaimportowano tylko pliki."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "Baza danych została przywrócona do %d tabel tymczasowych."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s nie zawiera tabel WordPress i został pominięty."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "Baza danych kopii zapasowej nie zawiera tabel WordPress, więc nic nie zostało zastąpione."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "Ta kopia zapasowa pochodzi z sieci witryn (multisite). Przywracanie sieci do pojedynczej witryny nie jest obsługiwane."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "Przenoszenie zawartości z %1$s do %2$s."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "Przywracanie ukończone. Jeśli wylogowano cię, zaloguj się za pomocą konta z przywróconej witryny."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "Przywracanie zakończone."
 
@@ -1498,8 +1498,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Darmowy hosting aplikacji: wdróż repozytorium Git lub kontener na aktywny adres HTTPS z własną domeną."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Hosting aplikacji: umieść repozytorium Git lub kontener online pod aktywnym adresem HTTPS. Twoja pierwsza aplikacja jest darmowa."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

@@ -1199,59 +1199,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s нь татаж авсны дараа шалгах нийлбэртэйгээ таарсангүй. Хадгалах санд байгаа хуулбар гэмтсэн байж болзошгүй."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s ирсэнгүй. Үүнийг дахин байршуулна уу."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "Танигдсан: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "wp-content руу %1$s файл импортлосон (%2$s-г орхисон: кэшүүд, drop-in-ууд болон бусад нөөцлөх залгаасуудын хавтаснууд)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "Архивт өгөгдлийн сангийн хуулбар байхгүй тул зөвхөн файлуудыг импортолсон."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "Өгөгдлийн санг %d түр хүснэгтэд сэргээсэн."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s нь дотроо ямар ч WordPress хүснэгт агуулаагүй тул алгаслаа."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "Нөөцлөлтийн өгөгдлийн санд WordPress хүснэгтүүд байхгүй тул юу ч солигдоогүй."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "Энэхүү нөөц хуулбар нь сүлжээ сайтынх (multisite) юм. Сүлжээг нэг сайтад сэргээхийг дэмжихгүй."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "Агуулгыг %1$s-ээс %2$s руу зөөж байна."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "Сэргээж дууслаа. Хэрэв та системээс гарсан бол сэргээсэн сайтын бүртгэлээр нэвтэрнэ үү."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "Сэргээж дууслаа."
 
@@ -1490,8 +1490,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Үнэгүй апп хостинг: өөрийн домэйн бүхий шууд HTTPS хаяг руу Git репозитор эсвэл чингэлэг байрлуулаарай."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Апп хостинг: Git репозитор эсвэл контейнерийг ажиллаж буй HTTPS хаяг дээр онлайнаар байршуулна уу. Таны эхний апп үнэгүй."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

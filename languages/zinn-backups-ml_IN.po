@@ -1199,59 +1199,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "ഡൗൺലോഡ് ചെയ്‌ത ശേഷം %s അതിന്റെ ചെക്ക്‌സവുമായി പൊരുത്തപ്പെട്ടില്ല. സംഭരണത്തിലുള്ള പകർപ്പ് കേടായേക്കാം."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s എത്തിച്ചേർന്നില്ല. ദയവായി ഇത് വീണ്ടും അപ്‌ലോഡ് ചെയ്യുക."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "തിരിച്ചറിഞ്ഞു: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "wp-content-ലേക്ക് %1$s ഫയലുകൾ ഇമ്പോർട്ട് ചെയ്തു (%2$s ഒഴിവാക്കി: കാഷെകൾ, ഡ്രോപ്പ്-ഇന്നുകൾ, മറ്റ് ബാക്കപ്പ് പ്ലഗിനുകളുടെ ഫോൾഡറുകൾ)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "ആർക്കൈവിൽ ഡാറ്റാബേസ് ഡംപ് ഇല്ലാത്തതിനാൽ ഫയലുകൾ മാത്രമാണ് ഇമ്പോർട്ട് ചെയ്തത്."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "ഡാറ്റാബേസ് %d താൽക്കാലിക പട്ടികകളിലേക്ക് പുനഃസ്ഥാപിച്ചു."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s-ൽ WordPress പട്ടികകളൊന്നുമില്ല, അതിനാൽ ഒഴിവാക്കി."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "ബാക്കപ്പിന്റെ ഡാറ്റാബേസിൽ WordPress ടേബിളുകൾ ഒന്നുമില്ല, അതിനാൽ ഒന്നും മാറ്റിസ്ഥാപിച്ചിട്ടില്ല."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "ഈ ബാക്കപ്പ് ഒരു മൾട്ടിസൈറ്റ് നെറ്റ്‌വർക്കിന്റേതാണ്. ഒരു നെറ്റ്‌വർക്ക് ഒരൊറ്റ സൈറ്റിലേക്ക് പുനഃസ്ഥാപിക്കുന്നത് പിന്തുണയ്ക്കുന്നില്ല."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "%1$s-ൽ നിന്ന് %2$s-ലേക്ക് ഉള്ളടക്കം മാറ്റുന്നു."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "പുനഃസ്ഥാപിക്കൽ പൂർത്തിയായി. നിങ്ങൾ സൈൻ ഔട്ട് ചെയ്തിട്ടുണ്ടെങ്കിൽ, പുനഃസ്ഥാപിച്ച സൈറ്റിലെ അക്കൗണ്ട് ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "പുനഃസ്ഥാപിക്കൽ പൂർത്തിയായി."
 
@@ -1490,8 +1490,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "സൗജന്യ ആപ്പ് ഹോസ്റ്റിംഗ്: നിങ്ങളുടെ സ്വന്തം ഡൊമെയ്ൻ ഉപയോഗിച്ച് ഒരു ലൈവ് HTTPS വിലാസത്തിലേക്ക് ഒരു Git ശേഖരണമോ കണ്ടെയ്നറോ വിന്യസിക്കുക."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "ആപ്പ് ഹോസ്റ്റിംഗ്: ഒരു തത്സമയ HTTPS വിലാസത്തിൽ ഒരു Git റിപ്പോ അല്ലെങ്കിൽ കണ്ടെയ്നർ ഓൺലൈനിൽ എത്തിക്കുക. നിങ്ങളുടെ ആദ്യത്തെ ആപ്പ് സൗജന്യമാണ്."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

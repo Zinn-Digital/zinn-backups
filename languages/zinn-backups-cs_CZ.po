@@ -1215,59 +1215,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "Soubor %s se po stažení neshodoval se svým kontrolním součtem. Kopie v úložišti může být poškozena."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "Položka %s nedorazila. Nahrajte ji prosím znovu."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "Rozpoznáno: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "Do wp-content bylo importováno %1$s souborů (%2$s vynecháno: mezipaměti, drop-iny a složky ostatních zálohovacích pluginů)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "Archiv neobsahuje žádný výpis databáze, proto byly importovány pouze soubory."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "Databáze byla obnovena do %d dočasných tabulek."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s neobsahuje žádné tabulky WordPress a byl přeskočen."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "Databáze zálohy neobsahuje žádné tabulky WordPress, takže nebylo nic nahrazeno."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "Tato záloha pochází ze sítě webů (multisite). Obnovení sítě na samostatný web není podporováno."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "Přesouvání obsahu z %1$s do %2$s."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "Obnovení bylo dokončeno. Pokud jste byli odhlášeni, přihlaste se pomocí účtu z obnoveného webu."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "Obnovení dokončeno."
 
@@ -1506,8 +1506,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Bezplatný hosting pro aplikace: nasaďte Git repozitář nebo kontejner na živou HTTPS adresu s vlastní doménou."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Hosting aplikace: uveďte Git repozitář nebo kontejner online na živé adrese HTTPS. Vaše první aplikace je zdarma."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

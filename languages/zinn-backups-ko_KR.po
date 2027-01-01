@@ -1191,59 +1191,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s의 다운로드 후 체크섬이 일치하지 않았습니다. 저장소에 있는 복사본이 손상되었을 수 있습니다."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s이(가) 도착하지 않았습니다. 다시 업로드해 주세요."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "인식됨: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "wp-content에 %1$s개 파일을 가져왔습니다(%2$s개 제외됨: 캐시, 드롭인 및 기타 백업 플러그인 폴더)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "아카이브에 데이터베이스 덤프가 없으므로 파일만 가져왔습니다."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "데이터베이스가 %d개의 임시 테이블로 복원되었습니다."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s에 WordPress 테이블이 없어 건너뛰었습니다."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "백업 데이터베이스에 WordPress 테이블이 없으므로 아무것도 대체되지 않았습니다."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "이 백업은 다중 사이트(멀티사이트) 네트워크의 백업입니다. 네트워크를 단일 사이트로 복원하는 것은 지원되지 않습니다."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "콘텐츠를 %1$s에서 %2$s(으)로 이동하는 중입니다."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "복원이 완료되었습니다. 로그아웃된 경우 복원된 사이트의 계정으로 로그인하세요."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "복원이 완료되었습니다."
 
@@ -1482,8 +1482,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "무료 앱 호스팅: 자체 도메인을 사용하여 라이브 HTTPS 주소에 Git 저장소 또는 컨테이너를 배포하세요."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "앱 호스팅: 실시간 HTTPS 주소로 Git 저장소나 컨테이너를 온라인에 게시하세요. 첫 번째 앱은 무료입니다."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"

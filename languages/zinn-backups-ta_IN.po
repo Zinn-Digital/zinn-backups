@@ -1199,59 +1199,59 @@ msgid "%s did not match its checksum after downloading. The copy in storage may 
 msgstr "%s பதிவிறக்கிய பிறகு அதன் செக்சம்முடன் பொருந்தவில்லை. சேமிப்பகத்தில் உள்ள நகல் சேதமடைந்திருக்கலாம்."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:541
+#: includes/class-restore-job.php:582
 #, php-format
 msgid "%s did not arrive. Upload it again."
 msgstr "%s வந்து சேரவில்லை. தயவுசெய்து அதை மீண்டும் பதிவேற்றவும்."
 
 #. translators: %s: list of backup formats.
-#: includes/class-restore-job.php:563
+#: includes/class-restore-job.php:604
 #, php-format
 msgid "Recognised: %s."
 msgstr "அடையாளம் காணப்பட்டது: %s."
 
 #. translators: 1: number of files, 2: number of files skipped.
-#: includes/class-restore-job.php:590
+#: includes/class-restore-job.php:631
 #, php-format
 msgid "Imported %1$s files into wp-content (%2$s left out: caches, drop-ins and other backup plugins’ folders)."
 msgstr "wp-content இல் %1$s கோப்புகள் இறக்குமதி செய்யப்பட்டன (%2$s தவிர்க்கப்பட்டன: தற்காலிகச் சேமிப்புகள் (caches), drop-ins மற்றும் பிற காப்புநகல் செருகுநிரல்களின் கோப்புறைகள்)."
 
-#: includes/class-restore-job.php:636
+#: includes/class-restore-job.php:677
 msgid "The archive has no database dump, so only files were imported."
 msgstr "காப்பகத்தில் தரவுத்தள டம்ப் இல்லை, எனவே கோப்புகள் மட்டுமே இறக்குமதி செய்யப்பட்டன."
 
 #. translators: %d: number of tables.
-#: includes/class-restore-job.php:646
+#: includes/class-restore-job.php:687
 #, php-format
 msgid "Database restored into %d temporary tables."
 msgstr "தரவுத்தளம் %d தற்காலிக அட்டவணைகளில் மீட்டமைக்கப்பட்டது."
 
 #. translators: %s: file name.
-#: includes/class-restore-job.php:663
+#: includes/class-restore-job.php:704
 #, php-format
 msgid "%s has no WordPress tables in it and was skipped."
 msgstr "%s-ல் எந்த WordPress அட்டவணைகளும் இல்லை, எனவே தவிர்க்கப்பட்டது."
 
-#: includes/class-restore-job.php:701
+#: includes/class-restore-job.php:742
 #: includes/class-table-swap.php:237
 msgid "The backup’s database has no WordPress tables, so nothing was replaced."
 msgstr "காப்புப்பிரதியின் தரவுத்தளத்தில் WordPress அட்டவணைகள் எதுவும் இல்லை, எனவே எதுவும் மாற்றப்படவில்லை."
 
-#: includes/class-restore-job.php:706
+#: includes/class-restore-job.php:747
 msgid "This backup is of a multisite network. Restoring a network into a single site is not supported."
 msgstr "இந்த காப்புநகல் ஒரு பலதள வலைப்பின்னலைச் (multisite network) சார்ந்தது. ஒரு வலைப்பின்னலை ஒற்றைத் தளத்தில் மீட்டமைப்பது ஆதரிக்கப்படவில்லை."
 
 #. translators: 1: old address, 2: this site's address.
-#: includes/class-restore-job.php:731
+#: includes/class-restore-job.php:772
 #, php-format
 msgid "Moving the content from %1$s to %2$s."
 msgstr "%1$s இலிருந்து %2$s இற்கு உள்ளடக்கத்தை நகர்த்துகிறது."
 
-#: includes/class-restore-job.php:859
+#: includes/class-restore-job.php:900
 msgid "Restore complete. If you are signed out, sign in with an account from the restored site."
 msgstr "மீட்டமைப்பு முடிந்தது. நீங்கள் வெளியேறியிருந்தால், மீட்டமைக்கப்பட்ட தளத்தின் கணக்கைக் கொண்டு உள்நுழையவும்."
 
-#: includes/class-restore-job.php:860
+#: includes/class-restore-job.php:901
 msgid "Restore complete."
 msgstr "மீட்டமைத்தல் முடிந்தது."
 
@@ -1490,8 +1490,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-backups-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "இலவச செயலி ஹோஸ்டிங்: உங்கள் சொந்த டொமைனுடன் நேரடி HTTPS முகவரிக்கு Git களஞ்சியம் அல்லது கொள்கலனைப் பயன்படுத்துங்கள்."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "செயலி ஹோஸ்டிங்: நேரலை HTTPS முகவரியில் Git களஞ்சியம் அல்லது கொள்கலனை ஆன்லைனில் வைக்கவும். உங்களுடைய முதல் செயலி இலவசம்."
 
 #: includes/class-zinn-backups-promo.php:680
 msgid "Zinn® cloud servers"
